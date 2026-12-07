@@ -1,0 +1,413 @@
+=============================================
+UPSGlam - Backend Java
+Variables de entorno cargadas correctamente
+Credenciales protegidas
+Accion: test
+=============================================
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Maven/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< ec.edu.ups:upsglam-backend >---------------------
+[INFO] Building UPSGlam Backend 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ upsglam-backend ---
+[INFO] Deleting C:\dev\UPSGlam\backend-java\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ upsglam-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ upsglam-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 50 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ upsglam-backend ---
+[INFO] skip non existing resourceDirectory C:\dev\UPSGlam\backend-java\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ upsglam-backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 14 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ upsglam-backend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ec.edu.ups.upsglam.client.SupabaseDatabaseClientTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.560 s -- in ec.edu.ups.upsglam.client.SupabaseDatabaseClientTest
+[INFO] Running ec.edu.ups.upsglam.client.SupabaseHistoryClientTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in ec.edu.ups.upsglam.client.SupabaseHistoryClientTest
+[INFO] Running ec.edu.ups.upsglam.client.SupabaseStorageClientTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in ec.edu.ups.upsglam.client.SupabaseStorageClientTest
+[INFO] Running ec.edu.ups.upsglam.controller.JobHistoryControllerTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Oficina\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.498 s -- in ec.edu.ups.upsglam.controller.JobHistoryControllerTest
+[INFO] Running ec.edu.ups.upsglam.controller.SystemControllerTest
+13:39:03.252 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 9.0.3.Final
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.664 s -- in ec.edu.ups.upsglam.controller.SystemControllerTest
+[INFO] Running ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+13:39:03.591 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest]: GpuProcessingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:39:03.625 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+13:39:03.644 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest]: GpuProcessingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:39:03.645 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+==========================================
+UPSGlam - Integracion Java CUDA
+Fecha UTC: 2026-12-04T18:39:03.655725900Z
+Imagen: original.jpg
+Bytes originales: 47481
+SHA-256 original: b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c
+==========================================
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-04T13:39:03.803-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : Starting GpuProcessingIntegrationTest using Java 25.0.5.1 with PID 15256 (started by Oficina in C:\dev\UPSGlam\backend-java)
+2026-12-04T13:39:03.803-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T13:39:04.538-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : Started GpuProcessingIntegrationTest in 0.866 seconds (process running for 3.282)
+[PASS] Filtro CUDA: ups
+request_id=08b2ba5e-ca03-4f44-bfd2-f62dc3d0cdbf
+user_id=20d41847-06e0-4305-9cbe-1937363721cb
+filter=ups
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=0.575487971
+processing_ms=76.552833000
+java_elapsed_ms=381.542200000
+output_bytes=466143
+output_sha256=73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a
+reference_sha256=73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a
+identical_hash=true
+different_pixels=0
+validation=PASS
+logo_width=103
+logo_height=31
+offset_x=304
+offset_y=700
+opacity=0.850000
+
+[PASS] Filtro CUDA: laplacian
+request_id=c6531c9d-7583-42d0-87d2-4e41c70bb519
+user_id=7f6952c2-7a7f-40e4-a338-09a2498e9981
+filter=laplacian
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=1.861760020
+processing_ms=66.427561000
+java_elapsed_ms=98.114200000
+output_bytes=610247
+output_sha256=b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9
+reference_sha256=b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: gaussian
+request_id=c07a3ba7-fbd4-4187-b7fd-3e852af65d4a
+user_id=20d41847-06e0-4305-9cbe-1937363721cb
+filter=gaussian
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=1.820160031
+processing_ms=84.792803999
+java_elapsed_ms=109.070900000
+output_bytes=416007
+output_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+reference_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: sharpen
+request_id=aa94b584-2bcd-4992-b175-e348027201ff
+user_id=7f6952c2-7a7f-40e4-a338-09a2498e9981
+filter=sharpen
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=1.983136058
+processing_ms=61.289985000
+java_elapsed_ms=92.640800000
+output_bytes=643234
+output_sha256=1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507
+reference_sha256=1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: mean
+request_id=9d216b36-6554-4700-975c-3d4970f8b137
+user_id=7f6952c2-7a7f-40e4-a338-09a2498e9981
+filter=mean
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.148799896
+processing_ms=77.773016001
+java_elapsed_ms=106.558200000
+output_bytes=406877
+output_sha256=36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549
+reference_sha256=36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: sepia
+request_id=c6ba8fbc-f70c-48c3-9822-47a7014c4f7c
+user_id=20d41847-06e0-4305-9cbe-1937363721cb
+filter=sepia
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.127583981
+processing_ms=70.070790000
+java_elapsed_ms=94.363000000
+output_bytes=434415
+output_sha256=97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa
+reference_sha256=97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.097 s -- in ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+[INFO] Running ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest
+2026-12-04T13:39:05.676-05:00  INFO 15256 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest]: SupabasePersistenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T13:39:05.678-05:00  INFO 15256 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest
+2026-12-04T13:39:05.679-05:00  INFO 15256 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest]: SupabasePersistenceIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T13:39:05.680-05:00  INFO 15256 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (file:/C:/Users/Oficina/.m2/repository/io/netty/netty-common/4.2.20.Final/netty-common-4.2.20.Final.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+==========================================
+UPSGlam - Integracion Java Supabase CUDA
+Fecha UTC: 2026-12-04T18:39:05.684071300Z
+user_id=431d9f46-6039-4099-b16f-f53f57d99987
+job_id=51c4cdf9-2515-470d-81ca-3535dcee2352
+image_id=db707c00-b4ed-4ce4-aae8-b75ce98ea4fc
+failed_job_id=fe30b2f5-d306-49c8-87ee-c205319b9923
+rejected_job_id=ac2dba58-fb67-494e-a965-dc93022f4d94
+==========================================
+[PASS] INT-01 - Solicitud PENDING registrada
+[PASS] INT-02 - Imagen original almacenada
+[PASS] INT-03 - Metadatos originales persistidos
+[PASS] INT-04 - Estado PROCESSING registrado
+[PASS] INT-05 - Kernel CUDA ejecutado en NVIDIA GeForce RTX 3070
+[PASS] INT-06 - Resultado y metricas validados
+[PASS] INT-07 - Resultado PNG almacenado
+[PASS] INT-08 - Estado SUCCESS registrado
+[PASS] INT-09 - Metricas CUDA persistidas correctamente
+project=UPSGlam
+timestamp=2026-12-04T18:39:10.452597200Z
+job_id=51c4cdf9-2515-470d-81ca-3535dcee2352
+user_id=431d9f46-6039-4099-b16f-f53f57d99987
+image_id=db707c00-b4ed-4ce4-aae8-b75ce98ea4fc
+filter=gaussian
+status=SUCCESS
+gpu_name=NVIDIA GeForce RTX 3070
+width=415
+height=739
+block=[16, 16, 1]
+grid=[26, 47, 1]
+total_threads=312832
+kernel_ms=1.903264045715332
+processing_ms=80.80932299981214
+original_sha256=b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c
+output_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+downloaded_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+output_bytes=416007
+original_path=431d9f46-6039-4099-b16f-f53f57d99987/db707c00-b4ed-4ce4-aae8-b75ce98ea4fc/original.jpg
+output_path=431d9f46-6039-4099-b16f-f53f57d99987/51c4cdf9-2515-470d-81ca-3535dcee2352/result.png
+validation=PASS
+
+[PASS] INT-10 - Descarga e integridad verificadas
+[PASS] INT-11 - Propietario incorrecto rechazado
+[PASS] INT-12 - Estado terminal protegido
+[PASS] INT-13 - Estado FAILED persistido sin metricas falsas
+[PASS] INT-14 - Estado REJECTED persistido
+[CLEANUP OK] processed
+[CLEANUP OK] original
+[CLEANUP OK] job 51c4cdf9-2515-470d-81ca-3535dcee2352
+[CLEANUP OK] job fe30b2f5-d306-49c8-87ee-c205319b9923
+[CLEANUP OK] job ac2dba58-fb67-494e-a965-dc93022f4d94
+[CLEANUP OK] image db707c00-b4ed-4ce4-aae8-b75ce98ea4fc
+cleanup_errors=0
+[PASS] INT-15 - Registros temporales eliminados
+==========================================
+Casos aprobados: 15/15
+Validacion: CORRECTA
+==========================================
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.542 s -- in ec.edu.ups.upsglam.integration.SupabasePersistenceIntegrationTest
+[INFO] Running ec.edu.ups.upsglam.service.JobHistoryServiceTest
+2026-12-04T13:39:14.284-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=f2bb1e42-5ec6-4abd-a7a1-321d47d1d5d7 user_id=c8989f43-ca8f-4d2c-bb2f-b09d16fb49b3 code=RESULT_INTEGRITY_ERROR
+2026-12-04T13:39:14.287-05:00  WARN 15256 --- [upsglam-backend] [           main] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=0d7c8739-8d67-4755-8708-9419d9b9fb2a user_id=82628a01-aeca-4864-9909-e54acd19328a code=RESULT_INTEGRITY_ERROR
+2026-12-04T13:39:14.289-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_SUCCESS job_id=0c148291-97ed-4aba-92b7-e35783eecbc4 user_id=0015fb47-3f2b-417d-886f-2efffa2703f6 bytes=68
+2026-12-04T13:39:14.290-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_SUCCESS job_id=0c148291-97ed-4aba-92b7-e35783eecbc4 user_id=0015fb47-3f2b-417d-886f-2efffa2703f6 bytes=68
+2026-12-04T13:39:14.291-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=6ee3d190-4040-4939-ad50-b023248365aa user_id=c9314ac5-b9d8-4db0-8857-312563d22be4 code=RESULT_INTEGRITY_ERROR
+2026-12-04T13:39:14.292-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=203aec28-4c7f-449d-8333-91bab0e6ae31 user_id=7b9a7301-cc6d-4fb7-9b63-2058723b91f0 code=RESULT_INTEGRITY_ERROR
+2026-12-04T13:39:14.293-05:00  WARN 15256 --- [upsglam-backend] [           main] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=8b45eda7-3c84-478c-8ce0-4accdf770a2e user_id=844341f3-fe47-4089-b704-ba49e6d4db98 code=JOB_NOT_FOUND
+2026-12-04T13:39:14.296-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_SUCCESS job_id=12021626-4e1b-40f0-8277-70f9b34d3381 user_id=f9363805-73dd-4848-a752-39b1bab25396 bytes=68
+2026-12-04T13:39:14.300-05:00  WARN 15256 --- [upsglam-backend] [           main] e.e.u.upsglam.service.JobHistoryService  : RESULT_DOWNLOAD_ERROR job_id=a98839f6-dbf5-443d-9d99-97a50aa94a41 user_id=3ba974c7-a683-4dc0-ac29-ade21c613fd3 code=STORAGE_UNAVAILABLE
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.081 s -- in ec.edu.ups.upsglam.service.JobHistoryServiceTest
+[INFO] Running ec.edu.ups.upsglam.service.ProcessingAdmissionServiceTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in ec.edu.ups.upsglam.service.ProcessingAdmissionServiceTest
+[INFO] Running ec.edu.ups.upsglam.service.ProcessingOrchestrationServiceTest
+2026-12-04T13:39:14.430-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=ce014573-71b4-4b78-b689-e4e5db3bb36d user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.434-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=ce014573-71b4-4b78-b689-e4e5db3bb36d user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=DATABASE_UNAVAILABLE http_status=503 pending_attempted=true
+2026-12-04T13:39:14.435-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=ce014573-71b4-4b78-b689-e4e5db3bb36d user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.438-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=d72561dc-7c2e-4e80-9469-7e50fd380d03 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.439-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=d72561dc-7c2e-4e80-9469-7e50fd380d03 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.439-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=d72561dc-7c2e-4e80-9469-7e50fd380d03 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=STORAGE_UNAVAILABLE http_status=503 pending_attempted=true
+2026-12-04T13:39:14.439-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=d72561dc-7c2e-4e80-9469-7e50fd380d03 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.443-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=f4646451-d6fa-46b2-b0a4-25773e316f42 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.443-05:00  WARN 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_REJECTED job_id=f4646451-d6fa-46b2-b0a4-25773e316f42 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 code=SERVICE_BUSY
+2026-12-04T13:39:14.445-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=8faafbe2-1984-41b2-a0a9-a14183ab2aed user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.446-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=8faafbe2-1984-41b2-a0a9-a14183ab2aed user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.446-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=8faafbe2-1984-41b2-a0a9-a14183ab2aed user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.447-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_SUCCESS job_id=8faafbe2-1984-41b2-a0a9-a14183ab2aed user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian gpu=NVIDIA GeForce RTX 3070 width=415 height=739 block=[16, 16, 1] grid=[26, 47, 1] total_threads=312832 kernel_ms=1.5 processing_ms=80.0 output_bytes=4 status=SUCCESS
+2026-12-04T13:39:14.450-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=410e3783-a0e2-4fe4-9496-9076f8120403 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.451-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=410e3783-a0e2-4fe4-9496-9076f8120403 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=REJECTED code=UNSUPPORTED_FORMAT http_status=415 pending_attempted=false
+2026-12-04T13:39:14.453-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=b644ad1d-939c-4b72-8cda-e01c78669e41 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.454-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=b644ad1d-939c-4b72-8cda-e01c78669e41 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.454-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=b644ad1d-939c-4b72-8cda-e01c78669e41 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.454-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=b644ad1d-939c-4b72-8cda-e01c78669e41 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=GPU_SERVICE_ERROR http_status=502 pending_attempted=true
+2026-12-04T13:39:14.454-05:00 ERROR 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_UNCONFIRMED job_id=b644ad1d-939c-4b72-8cda-e01c78669e41 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 requested_status=FAILED error_type=SupabaseServiceException
+2026-12-04T13:39:14.457-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=8277cdd1-3bf0-48b1-9b96-5dc514109d0c user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.457-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=8277cdd1-3bf0-48b1-9b96-5dc514109d0c user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.457-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=8277cdd1-3bf0-48b1-9b96-5dc514109d0c user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.458-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=8277cdd1-3bf0-48b1-9b96-5dc514109d0c user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=STORAGE_UNAVAILABLE http_status=503 pending_attempted=true
+2026-12-04T13:39:14.458-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=8277cdd1-3bf0-48b1-9b96-5dc514109d0c user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.460-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=54830b66-0100-48b3-bb76-1acafb443b3b user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.461-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=54830b66-0100-48b3-bb76-1acafb443b3b user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.462-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=54830b66-0100-48b3-bb76-1acafb443b3b user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.465-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=54830b66-0100-48b3-bb76-1acafb443b3b user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=GPU_DIMENSION_MISMATCH http_status=502 pending_attempted=true
+2026-12-04T13:39:14.466-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=54830b66-0100-48b3-bb76-1acafb443b3b user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.468-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=6be65e57-0068-4a92-95d0-db5b0335bdb4 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.468-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=6be65e57-0068-4a92-95d0-db5b0335bdb4 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.468-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=6be65e57-0068-4a92-95d0-db5b0335bdb4 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.469-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_SUCCESS job_id=6be65e57-0068-4a92-95d0-db5b0335bdb4 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian gpu=NVIDIA GeForce RTX 3070 width=415 height=739 block=[16, 16, 1] grid=[26, 47, 1] total_threads=312832 kernel_ms=1.5 processing_ms=80.0 output_bytes=4 status=SUCCESS
+2026-12-04T13:39:14.472-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=0246137e-eb07-490d-bbe9-e3323c47e83f user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.473-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=0246137e-eb07-490d-bbe9-e3323c47e83f user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.473-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=0246137e-eb07-490d-bbe9-e3323c47e83f user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.474-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_SUCCESS job_id=0246137e-eb07-490d-bbe9-e3323c47e83f user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian gpu=NVIDIA GeForce RTX 3070 width=415 height=739 block=[16, 16, 1] grid=[26, 47, 1] total_threads=312832 kernel_ms=1.5 processing_ms=80.0 output_bytes=4 status=SUCCESS
+2026-12-04T13:39:14.475-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=b7d131e0-4703-4241-87ff-a947499e8fd0 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.476-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=b7d131e0-4703-4241-87ff-a947499e8fd0 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.476-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=b7d131e0-4703-4241-87ff-a947499e8fd0 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.476-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=b7d131e0-4703-4241-87ff-a947499e8fd0 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=REJECTED code=GPU_BUSY http_status=429 pending_attempted=true
+2026-12-04T13:39:14.476-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=b7d131e0-4703-4241-87ff-a947499e8fd0 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=REJECTED
+2026-12-04T13:39:14.480-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=d6baceab-bb05-4a0a-b549-ee88ca9720ae user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.480-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=d6baceab-bb05-4a0a-b549-ee88ca9720ae user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.480-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=d6baceab-bb05-4a0a-b549-ee88ca9720ae user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.481-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_SUCCESS job_id=d6baceab-bb05-4a0a-b549-ee88ca9720ae user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian gpu=NVIDIA GeForce RTX 3070 width=415 height=739 block=[16, 16, 1] grid=[26, 47, 1] total_threads=312832 kernel_ms=1.5 processing_ms=80.0 output_bytes=4 status=SUCCESS
+2026-12-04T13:39:14.482-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=1466db28-7194-4d96-8d29-bc5ba23db0ab user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.482-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=1466db28-7194-4d96-8d29-bc5ba23db0ab user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.482-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=1466db28-7194-4d96-8d29-bc5ba23db0ab user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.483-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=1466db28-7194-4d96-8d29-bc5ba23db0ab user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=DATABASE_UNAVAILABLE http_status=503 pending_attempted=true
+2026-12-04T13:39:14.483-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=1466db28-7194-4d96-8d29-bc5ba23db0ab user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.485-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=545d3690-a2c1-4fd5-b61b-5ae64a144272 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.486-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PENDING job_id=545d3690-a2c1-4fd5-b61b-5ae64a144272 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian width=415 height=739
+2026-12-04T13:39:14.486-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_PROCESSING job_id=545d3690-a2c1-4fd5-b61b-5ae64a144272 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 filter=gaussian
+2026-12-04T13:39:14.486-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=545d3690-a2c1-4fd5-b61b-5ae64a144272 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED code=GPU_SERVICE_ERROR http_status=502 pending_attempted=true
+2026-12-04T13:39:14.486-05:00  INFO 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=TERMINAL_STATE_SAVED job_id=545d3690-a2c1-4fd5-b61b-5ae64a144272 user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=FAILED
+2026-12-04T13:39:14.488-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.s.ProcessingOrchestrationService : event=REQUEST_RECEIVED job_id=ccf72c67-756c-482f-9ff8-eed812fee1af user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3
+2026-12-04T13:39:14.489-05:00  WARN 15256 --- [upsglam-backend] [oundedElastic-2] e.e.u.u.s.ProcessingOrchestrationService : event=JOB_ERROR job_id=ccf72c67-756c-482f-9ff8-eed812fee1af user_id=20b30b19-ed94-4e8e-8d27-c92b3fdb0ad3 status=REJECTED code=INVALID_FILTER http_status=422 pending_attempted=false
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.178 s -- in ec.edu.ups.upsglam.service.ProcessingOrchestrationServiceTest
+[INFO] Running ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+2026-12-04T13:39:14.490-05:00  INFO 15256 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.UpsGlamBackendApplicationTests]: UpsGlamBackendApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T13:39:14.495-05:00  INFO 15256 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+2026-12-04T13:39:14.496-05:00  INFO 15256 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.UpsGlamBackendApplicationTests]: UpsGlamBackendApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T13:39:14.496-05:00  INFO 15256 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-04T13:39:14.512-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : Starting UpsGlamBackendApplicationTests using Java 25.0.5.1 with PID 15256 (started by Oficina in C:\dev\UPSGlam\backend-java)
+2026-12-04T13:39:14.513-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T13:39:14.827-05:00  INFO 15256 --- [upsglam-backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-04T13:39:14.864-05:00  INFO 15256 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : Started UpsGlamBackendApplicationTests in 0.365 seconds (process running for 13.608)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.379 s -- in ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+[INFO] Running ec.edu.ups.upsglam.validation.FilterInputValidatorTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in ec.edu.ups.upsglam.validation.FilterInputValidatorTest
+[INFO] Running ec.edu.ups.upsglam.validation.GpuResponseValidatorTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.032 s -- in ec.edu.ups.upsglam.validation.GpuResponseValidatorTest
+[INFO] Running ec.edu.ups.upsglam.validation.ImageInputValidatorTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.060 s -- in ec.edu.ups.upsglam.validation.ImageInputValidatorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 152, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18.718 s
+[INFO] Finished at: 2026-12-04T13:39:15-05:00
+[INFO] ------------------------------------------------------------------------

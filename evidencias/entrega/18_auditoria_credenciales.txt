@@ -1,0 +1,7 @@
+
+===== AUDITORIA DE CREDENCIALES =====
+Archivos examinados: 639
+Credenciales comparadas: 6
+Coincidencias: 0
+Errores de lectura: 0
+RESULTADO: CORRECTO

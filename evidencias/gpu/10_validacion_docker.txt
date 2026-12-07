@@ -1,0 +1,1350 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+============================================================
+UPSGlam - Validacion del filtro Media
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+Prueba: matriz_conocida_3x3
+Entrada canal R:
+[[10. 20. 30.]
+ [40. 50. 60.]
+ [70. 80. 90.]]
+Resultado CPU canal R:
+[[23.333334 30.       36.666668]
+ [43.333332 50.       56.666668]
+ [63.333332 70.       76.666664]]
+Resultado GPU canal R:
+[[23.333334 30.       36.666668]
+ [43.333332 50.       56.666668]
+ [63.333332 70.       76.666664]]
+{
+  "filter": "mean",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.869376003742218,
+  "test": "matriz_conocida_3x3",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "status": "PASS"
+}
+
+Prueba: imagen_constante
+{
+  "filter": "mean",
+  "width": 19,
+  "height": 17,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    2,
+    2,
+    1
+  ],
+  "total_threads": 1024,
+  "kernel_ms": 0.005119999870657921,
+  "test": "imagen_constante",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "mean",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.08191999793052673,
+  "test": "imagen_aleatoria",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "status": "PASS"
+}
+
+Prueba: pixel_unico
+{
+  "filter": "mean",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.030719999223947525,
+  "test": "pixel_unico",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "status": "PASS"
+}
+
+============================================================
+Pruebas aprobadas: 4/4
+Validacion: True
+============================================================
+============================================================
+UPSGlam - Validacion Nitidez y Laplaciano
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+============================================================
+FILTRO: SHARPEN
+Mascara:
+[[ 0. -1.  0.]
+ [-1.  5. -1.]
+ [ 0. -1.  0.]]
+
+Prueba: matriz_conocida_3x3
+Entrada canal R:
+[[10. 20. 30.]
+ [40. 50. 60.]
+ [70. 80. 90.]]
+Resultado CPU canal R:
+[[-30. -10.  10.]
+ [ 30.  50.  70.]
+ [ 90. 110. 130.]]
+Resultado GPU canal R:
+[[-30. -10.  10.]
+ [ 30.  50.  70.]
+ [ 90. 110. 130.]]
+{
+  "filter": "sharpen",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.14233599603176117,
+  "test": "matriz_conocida_3x3",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -30.0,
+  "output_max": 150.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_constante
+{
+  "filter": "sharpen",
+  "width": 19,
+  "height": 17,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    2,
+    2,
+    1
+  ],
+  "total_threads": 1024,
+  "kernel_ms": 0.005119999870657921,
+  "test": "imagen_constante",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 100.0,
+  "output_max": 100.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "sharpen",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.025696000084280968,
+  "test": "imagen_aleatoria",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -835.0,
+  "output_max": 1107.0,
+  "status": "PASS"
+}
+
+Prueba: pixel_unico
+{
+  "filter": "sharpen",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03891199827194214,
+  "test": "pixel_unico",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 10.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: impulso_central
+Entrada canal R:
+[[  0.   0.   0.]
+ [  0. 255.   0.]
+ [  0.   0.   0.]]
+Resultado CPU canal R:
+[[   0. -255.    0.]
+ [-255. 1275. -255.]
+ [   0. -255.    0.]]
+Resultado GPU canal R:
+[[   0. -255.    0.]
+ [-255. 1275. -255.]
+ [   0. -255.    0.]]
+{
+  "filter": "sharpen",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.005119999870657921,
+  "test": "impulso_central",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -255.0,
+  "output_max": 1275.0,
+  "status": "PASS"
+}
+
+SHARPEN: 5/5 pruebas aprobadas
+
+============================================================
+FILTRO: LAPLACIAN
+Mascara:
+[[ 0. -1.  0.]
+ [-1.  4. -1.]
+ [ 0. -1.  0.]]
+
+Prueba: matriz_conocida_3x3
+Entrada canal R:
+[[10. 20. 30.]
+ [40. 50. 60.]
+ [70. 80. 90.]]
+Resultado CPU canal R:
+[[-40. -30. -20.]
+ [-10.   0.  10.]
+ [ 20.  30.  40.]]
+Resultado GPU canal R:
+[[-40. -30. -20.]
+ [-10.   0.  10.]
+ [ 20.  30.  40.]]
+{
+  "filter": "laplacian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.005119999870657921,
+  "test": "matriz_conocida_3x3",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -40.0,
+  "output_max": 40.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_constante
+{
+  "filter": "laplacian",
+  "width": 19,
+  "height": 17,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    2,
+    2,
+    1
+  ],
+  "total_threads": 1024,
+  "kernel_ms": 0.07884799689054489,
+  "test": "imagen_constante",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 0.0,
+  "output_max": 0.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "laplacian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.013344000093638897,
+  "test": "imagen_aleatoria",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -835.0,
+  "output_max": 863.0,
+  "status": "PASS"
+}
+
+Prueba: pixel_unico
+{
+  "filter": "laplacian",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03494400158524513,
+  "test": "pixel_unico",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 0.0,
+  "output_max": 0.0,
+  "status": "PASS"
+}
+
+Prueba: impulso_central
+Entrada canal R:
+[[  0.   0.   0.]
+ [  0. 255.   0.]
+ [  0.   0.   0.]]
+Resultado CPU canal R:
+[[   0. -255.    0.]
+ [-255. 1020. -255.]
+ [   0. -255.    0.]]
+Resultado GPU canal R:
+[[   0. -255.    0.]
+ [-255. 1020. -255.]
+ [   0. -255.    0.]]
+{
+  "filter": "laplacian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03481600061058998,
+  "test": "impulso_central",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": -255.0,
+  "output_max": 1020.0,
+  "status": "PASS"
+}
+
+LAPLACIAN: 5/5 pruebas aprobadas
+
+============================================================
+Pruebas aprobadas: 10/10
+Validacion: True
+============================================================
+============================================================
+UPSGlam - Validacion Gaussiano y Sepia
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+============================================================
+FILTRO: GAUSSIAN
+
+Prueba: matriz_conocida_3x3
+Entrada RGB:
+[[[ 10.  20.  30.]
+  [ 20.  30.  40.]
+  [ 30.  40.  50.]]
+
+ [[ 40.  50.  60.]
+  [ 50.  60.  70.]
+  [ 60.  70.  80.]]
+
+ [[ 70.  80.  90.]
+  [ 80.  90. 100.]
+  [ 90. 100. 110.]]]
+Resultado CPU:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+Resultado GPU:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+Resultado esperado:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+{
+  "filter": "gaussian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.36556801199913025,
+  "test": "matriz_conocida_3x3",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 20.0,
+  "output_max": 100.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_constante
+{
+  "filter": "gaussian",
+  "width": 19,
+  "height": 17,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    2,
+    2,
+    1
+  ],
+  "total_threads": 1024,
+  "kernel_ms": 0.06451199948787689,
+  "test": "imagen_constante",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 100.0,
+  "output_max": 100.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "gaussian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.020479999482631683,
+  "test": "imagen_aleatoria",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 38.125,
+  "output_max": 223.875,
+  "status": "PASS"
+}
+
+Prueba: pixel_unico
+{
+  "filter": "gaussian",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.030719999223947525,
+  "test": "pixel_unico",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 10.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: impulso_central
+Entrada RGB:
+[[[  0.   0.   0.]
+  [  0.   0.   0.]
+  [  0.   0.   0.]]
+
+ [[  0.   0.   0.]
+  [255. 100.  50.]
+  [  0.   0.   0.]]
+
+ [[  0.   0.   0.]
+  [  0.   0.   0.]
+  [  0.   0.   0.]]]
+Resultado CPU:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+Resultado GPU:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+Resultado esperado:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+{
+  "filter": "gaussian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03481600061058998,
+  "test": "impulso_central",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 3.125,
+  "output_max": 63.75,
+  "status": "PASS"
+}
+
+GAUSSIAN: 5/5 pruebas aprobadas
+
+============================================================
+FILTRO: SEPIA
+
+Prueba: pixel_rgb_conocido
+Entrada RGB:
+[[[100. 150. 200.]]]
+Resultado CPU:
+[[[192.45 171.4  133.5 ]]]
+Resultado GPU:
+[[[192.45    171.40001 133.5    ]]]
+Resultado esperado:
+[[[192.45 171.4  133.5 ]]]
+{
+  "filter": "sepia",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.06358399987220764,
+  "test": "pixel_rgb_conocido",
+  "max_error": 1.52587890625e-05,
+  "tolerance": 0.0001,
+  "output_min": 133.5,
+  "output_max": 192.4499969482422,
+  "status": "PASS"
+}
+
+Prueba: imagen_blanca
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.02969600073993206,
+  "test": "imagen_blanca",
+  "max_error": 3.0517578125e-05,
+  "tolerance": 0.0001,
+  "output_min": 238.93499755859375,
+  "output_max": 344.5050048828125,
+  "status": "PASS"
+}
+
+Prueba: imagen_negra
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03891199827194214,
+  "test": "imagen_negra",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 0.0,
+  "output_max": 0.0,
+  "status": "PASS"
+}
+
+Prueba: colores_primarios
+Entrada RGB:
+[[[255.   0.   0.]
+  [  0. 255.   0.]
+  [  0.   0. 255.]]]
+Resultado CPU:
+[[[100.215  88.995  69.36 ]
+  [196.095 174.93  136.17 ]
+  [ 48.195  42.84   33.405]]]
+Resultado GPU:
+[[[100.215004  88.995     69.36    ]
+  [196.095    174.93     136.17    ]
+  [ 48.195     42.84      33.405   ]]]
+Resultado esperado:
+[[[100.215  88.995  69.36 ]
+  [196.095 174.93  136.17 ]
+  [ 48.195  42.84   33.405]]]
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03891199827194214,
+  "test": "colores_primarios",
+  "max_error": 7.62939453125e-06,
+  "tolerance": 0.0001,
+  "output_min": 33.404998779296875,
+  "output_max": 196.09500122070312,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "sepia",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.048128001391887665,
+  "test": "imagen_aleatoria",
+  "max_error": 3.0517578125e-05,
+  "tolerance": 0.0001,
+  "output_min": 3.1130001544952393,
+  "output_max": 333.21697998046875,
+  "status": "PASS"
+}
+
+SEPIA: 5/5 pruebas aprobadas
+
+============================================================
+Pruebas aprobadas: 10/10
+Validacion: True
+============================================================
+============================================================
+UPSGlam - Validacion Institucional UPS
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+Prueba: logo_opaco
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 255.]
+Resultado CPU:
+[255. 200.   0.]
+Resultado GPU:
+[255. 200.   0.]
+Resultado esperado:
+[255. 200.   0.]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.27638399600982666,
+  "test": "logo_opaco",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: opacidad_50
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 255.]
+Resultado CPU:
+[177.5 175.  100. ]
+Resultado GPU:
+[177.5 175.  100. ]
+Resultado esperado:
+[177.5 175.  100. ]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 0.5,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.04649600014090538,
+  "test": "opacidad_50",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: opacidad_cero
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 0.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.04585599899291992,
+  "test": "opacidad_cero",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: logo_transparente
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.05523199960589409,
+  "test": "logo_transparente",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: alfa_parcial
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 128.]
+Resultado CPU:
+[177.80392 175.09804  99.60784]
+Resultado GPU:
+[177.80392  175.09804   99.607834]
+Resultado esperado:
+[177.80392 175.09804  99.60784]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.0071680000983178616,
+  "test": "alfa_parcial",
+  "max_error": 7.62939453125e-06,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 99.60783386230469,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: logo_en_borde
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 2,
+  "logo_height": 2,
+  "offset_x": 2,
+  "offset_y": 2,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.027904000133275986,
+  "test": "logo_en_borde",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: coordenadas_negativas
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 2,
+  "logo_height": 2,
+  "offset_x": -1,
+  "offset_y": -1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03788800165057182,
+  "test": "coordenadas_negativas",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: logo_fuera_de_imagen
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 10,
+  "offset_y": 10,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.06451199948787689,
+  "test": "logo_fuera_de_imagen",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "ups",
+  "width": 35,
+  "height": 33,
+  "logo_width": 9,
+  "logo_height": 7,
+  "offset_x": 5,
+  "offset_y": 7,
+  "opacity": 0.65,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.03686400130391121,
+  "test": "imagen_aleatoria",
+  "max_error": 1.52587890625e-05,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+============================================================
+Pruebas aprobadas: 9/9
+Validacion: True
+============================================================
+============================================================
+UPSGlam - Validacion del motor CUDA
+============================================================
+
+Informacion GPU:
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "cuda_version": [
+    12,
+    8,
+    0
+  ],
+  "memory_bytes": 8589410304,
+  "filters": [
+    "mean",
+    "sharpen",
+    "laplacian",
+    "gaussian",
+    "sepia",
+    "ups"
+  ]
+}
+
+VALIDACION DE LOS SEIS FILTROS
+{
+  "filter": "mean",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.19894400238990784,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "sharpen",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.005119999870657921,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "laplacian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.004095999989658594,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "gaussian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.005119999870657921,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "sepia",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.020576000213623047,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "ups",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.038816001266241074,
+  "status": "SUCCESS",
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 5,
+  "offset_y": 7,
+  "opacity": 0.5,
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+
+VALIDACION DE ENTRADAS INVALIDAS
+{"test": "filtro_inexistente", "status": "PASS", "rejected": true, "message": "Filtro no permitido: invalid"}
+{"test": "imagen_vacia", "status": "PASS", "rejected": true, "message": "Dimensiones de imagen no permitidas"}
+{"test": "canales_incorrectos", "status": "PASS", "rejected": true, "message": "Se requieren 3 canales"}
+{"test": "intensidad_invalida", "status": "PASS", "rejected": true, "message": "Intensidades fuera del rango 0-255"}
+{"test": "valor_nan", "status": "PASS", "rejected": true, "message": "La imagen contiene valores no finitos"}
+{"test": "ups_sin_logo", "status": "PASS", "rejected": true, "message": "El filtro UPS requiere un logo RGBA"}
+{"test": "opacidad_invalida", "status": "PASS", "rejected": true, "message": "La opacidad debe estar entre 0 y 1"}
+{"test": "coordenada_decimal", "status": "PASS", "rejected": true, "message": "Las coordenadas deben ser enteras"}
+{"test": "dimension_excesiva", "status": "PASS", "rejected": true, "message": "Dimensiones de imagen no permitidas"}
+{"test": "parametro_no_permitido", "status": "PASS", "rejected": true, "message": "Parametros exclusivos del filtro UPS"}
+
+VALIDACION DE CONCURRENCIA
+{"test": "concurrent_1", "status": "PASS"}
+{"test": "concurrent_2", "status": "PASS"}
+{"test": "concurrent_3", "status": "PASS"}
+{"test": "concurrent_4", "status": "PASS"}
+
+VALIDACION DE RECUPERACION
+{"test": "recovery_after_rejections", "status": "PASS"}
+
+VALIDACION DEL CIERRE
+Motor cerrado correctamente: PASS
+
+============================================================
+Pruebas aprobadas: 22/22
+Validacion: True
+============================================================

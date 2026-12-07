@@ -1,0 +1,2 @@
+uid=999(upsglam) gid=999(upsglam) groups=999(upsglam)
+-rw-r--r-- 1 upsglam upsglam 43M Dec  4 23:10 /app/app.jar

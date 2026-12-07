@@ -1,0 +1,3 @@
+Comparando archivos TESTS\JMETER\ANALYSIS\requirements.lock.txt y EVIDENCIAS\ENTREGA\02_ANALYSIS_DEPENDENCIES.TXT
+FC: no se han encontrado diferencias
+

@@ -1,0 +1,21 @@
+Listado de rutas de carpetas
+El número de serie del volumen es 6071-00C0
+C:\DEV\UPSGLAM\MOBILE-FLUTTER\LIB
+|   main.dart
+|   
++---config
++---core
+|   +---constants
+|   +---errors
+|   \---utils
++---models
++---screens
+|   +---auth
+|   +---history
+|   +---home
+|   +---processing
+|   +---profile
+|   \---social
++---services
++---theme
+\---widgets

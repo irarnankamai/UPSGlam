@@ -1,0 +1,9 @@
+
+-r requirements-gpu.lock.txt
+
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
+pydantic==2.11.4
+httpx==0.28.1
+pytest==8.3.5

@@ -1,0 +1,14 @@
+Listado de rutas de carpetas
+El número de serie del volumen es 6071-00C0
+C:\DEV\UPSGLAM\SUPABASE\TESTS
+    diagnose_storage_cache.py
+    test_auth_rls.py
+    test_realtime.py
+    test_realtime_isolation.py
+    test_secure_delivery.py
+    test_social_rls.py
+    test_storage_revocation.py
+    test_storage_rls.py
+    
+No existe ninguna subcarpeta 
+

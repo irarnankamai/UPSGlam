@@ -1,0 +1,3 @@
+SHA256 hash de gpu-service\assets\input\original.jpg:
+b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c
+CertUtil: -hashfile comando completado correctamente.

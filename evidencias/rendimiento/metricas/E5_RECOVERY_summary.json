@@ -1,0 +1,20 @@
+﻿{
+    "scenario":  "E5_RECOVERY",
+    "started_utc":  "2026-12-05T02:12:37.001Z",
+    "finished_utc":  "2026-12-05T02:13:08.6430609Z",
+    "virtual_users":  1,
+    "loops":  5,
+    "expected_attempts":  5,
+    "actual_attempts":  5,
+    "auth_success":  1,
+    "successful_flows":  5,
+    "controlled_rejections":  0,
+    "unexpected_errors":  0,
+    "rejection_percent":  0,
+    "unique_successful_jobs":  5,
+    "gpu_samples":  15,
+    "docker_samples":  30,
+    "monitoring_ok":  true,
+    "jmeter_exit_code":  0,
+    "valid":  true
+}

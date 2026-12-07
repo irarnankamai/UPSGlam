@@ -1,0 +1,18 @@
+================================================
+UPSGlam - Preparacion de Apache JMeter
+================================================
+[OK] Variable disponible: SUPABASE_URL
+[OK] Variable disponible: SUPABASE_PUBLISHABLE_KEY
+[OK] Variable disponible: TEST_USER_A_EMAIL
+[OK] Variable disponible: TEST_USER_A_PASSWORD
+[OK] Variable disponible: TEST_USER_B_EMAIL
+[OK] Variable disponible: TEST_USER_B_PASSWORD
+[OK] Imagen original verificada
+[OK] Resultado gaussiano verificado
+[OK] Configuracion privada excluida de Git
+[OK] Configuracion privada generada
+[OK] Clave administrativa no incluida
+[OK] Credenciales no mostradas
+================================================
+PREPARACION COMPLETADA
+================================================

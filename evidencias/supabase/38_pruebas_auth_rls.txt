@@ -1,0 +1,123 @@
+=================================================================
+UPSGlam - Autenticacion y seguridad RLS
+=================================================================
+Fecha UTC: 2026-12-03T20:59:00.735621+00:00
+[PASS] AUTH-01 - Inicio de sesion usuario A | HTTP: 200
+[PASS] AUTH-02 - Inicio de sesion usuario B | HTTP: 200
+[PASS] AUTH-03 - Rechazo de contrasena incorrecta | HTTP: 400
+[PASS] AUTH-04 - Token A asociado al usuario correcto | HTTP: 200
+[PASS] AUTH-05 - Token B asociado al usuario correcto | HTTP: 200
+[PASS] AUTH-06 - Rechazo de token invalido | HTTP: 403
+[PASS] AUTH-07 - Usuarios y tokens independientes | HTTP: None
+[PASS] RLS-01 - Consulta anonima de perfiles rechazada | HTTP: 401
+[PASS] RLS-02 - Consulta autenticada de perfiles | HTTP: 200
+[PASS] RLS-03 - Usuario modifica su propio perfil | HTTP: 200
+[PASS] RLS-04 - Usuario no puede modificar perfil ajeno | HTTP: 200
+Perfiles originales restaurados: True
+[PASS] RLS-05 - Modificacion directa de metricas rechazada | HTTP: 403
+[PASS] RLS-06 - Insercion directa de imagenes rechazada | HTTP: 403
+[PASS] RLS-07 - Insercion directa de procesamientos rechazada | HTTP: 403
+[PASS] RLS-08 - Modificacion del identificador rechazada | HTTP: 403
+
+=================================================================
+RESUMEN DE PRUEBAS
+=================================================================
+[
+  {
+    "test": "AUTH-01",
+    "description": "Inicio de sesion usuario A",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-02",
+    "description": "Inicio de sesion usuario B",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-03",
+    "description": "Rechazo de contrasena incorrecta",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-04",
+    "description": "Token A asociado al usuario correcto",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-05",
+    "description": "Token B asociado al usuario correcto",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-06",
+    "description": "Rechazo de token invalido",
+    "http_status": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "AUTH-07",
+    "description": "Usuarios y tokens independientes",
+    "http_status": null,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-01",
+    "description": "Consulta anonima de perfiles rechazada",
+    "http_status": 401,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-02",
+    "description": "Consulta autenticada de perfiles",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-03",
+    "description": "Usuario modifica su propio perfil",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-04",
+    "description": "Usuario no puede modificar perfil ajeno",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-05",
+    "description": "Modificacion directa de metricas rechazada",
+    "http_status": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-06",
+    "description": "Insercion directa de imagenes rechazada",
+    "http_status": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-07",
+    "description": "Insercion directa de procesamientos rechazada",
+    "http_status": 403,
+    "result": "PASS"
+  },
+  {
+    "test": "RLS-08",
+    "description": "Modificacion del identificador rechazada",
+    "http_status": 403,
+    "result": "PASS"
+  }
+]
+
+Pruebas esperadas: 15
+Pruebas ejecutadas: 15
+Pruebas aprobadas: 15
+Pruebas fallidas: 0
+Validacion: True
+=================================================================

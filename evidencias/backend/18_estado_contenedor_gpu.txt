@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE             COMMAND                  CREATED        STATUS                        PORTS                      NAMES
+6e16f2dd46c1   upsglam-gpu:1.2   "/opt/nvidia/nvidia_…"   19 hours ago   Up About a minute (healthy)   127.0.0.1:8000->8000/tcp   upsglam-gpu-api

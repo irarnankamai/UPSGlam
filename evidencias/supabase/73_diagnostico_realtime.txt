@@ -1,0 +1,80 @@
+=================================================================
+UPSGlam - Pruebas Supabase Realtime
+=================================================================
+Fecha UTC: 2026-12-03T23:17:12.204839+00:00
+[PASS] RT-01 - Conexion WebSocket de A
+[PASS] RT-02 - Conexion WebSocket de B
+[PASS] RT-03 - Suscripcion autenticada de A
+["comments", "likes", "posts"]
+[PASS] RT-04 - Suscripcion autenticada de B
+["comments", "likes", "posts"]
+
+DETALLE DEL ERROR REST:
+{
+  "method": "POST",
+  "table": "posts",
+  "http_status": 403,
+  "response": {
+    "code": "42501",
+    "details": null,
+    "hint": "Grant the required privileges to the current role with: GRANT INSERT ON public.posts TO authenticated;",
+    "message": "permission denied for table posts"
+  }
+}
+[PASS] RT-14 - Limpieza y conservacion de registros
+{"social_clean": true, "records_preserved": true}
+ERROR: RuntimeError Operacion POST posts: HTTP 403
+
+=================================================================
+RESUMEN DE PRUEBAS REALTIME
+=================================================================
+[
+  {
+    "test": "RT-01",
+    "description": "Conexion WebSocket de A",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "RT-02",
+    "description": "Conexion WebSocket de B",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "RT-03",
+    "description": "Suscripcion autenticada de A",
+    "result": "PASS",
+    "detail": [
+      "comments",
+      "likes",
+      "posts"
+    ]
+  },
+  {
+    "test": "RT-04",
+    "description": "Suscripcion autenticada de B",
+    "result": "PASS",
+    "detail": [
+      "comments",
+      "likes",
+      "posts"
+    ]
+  },
+  {
+    "test": "RT-14",
+    "description": "Limpieza y conservacion de registros",
+    "result": "PASS",
+    "detail": {
+      "social_clean": true,
+      "records_preserved": true
+    }
+  }
+]
+
+Pruebas esperadas: 14
+Pruebas ejecutadas: 5
+Pruebas aprobadas: 5
+Pruebas fallidas: 0
+Validacion: False
+=================================================================

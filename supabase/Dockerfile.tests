@@ -1,0 +1,26 @@
+
+# =========================================================
+# PROYECTO: UPSGlam
+# Contenedor independiente para pruebas de Supabase
+# =========================================================
+
+FROM python:3.12-slim-bookworm
+
+LABEL org.opencontainers.image.title="UPSGlam Tests"
+LABEL org.opencontainers.image.version="1.0"
+LABEL org.opencontainers.image.description="Supabase REST and Realtime tests"
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PIP_NO_CACHE_DIR=1
+
+WORKDIR /workspace
+
+COPY requirements-test.txt /tmp/requirements-test.txt
+
+RUN python -m pip install \
+    --no-cache-dir \
+    -r /tmp/requirements-test.txt
+
+CMD ["python", "--version"]

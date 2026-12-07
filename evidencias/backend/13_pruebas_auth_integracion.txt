@@ -1,0 +1,164 @@
+=================================================================
+UPSGlam - Autenticacion del backend Java
+=================================================================
+Fecha UTC: 2026-12-04T01:12:19.574370+00:00
+Backend: http://host.docker.internal:8080
+[PASS] JAV-AUTH-01 - Disponibilidad del backend
+{"http_status": 200}
+[PASS] JAV-AUTH-02 - Autenticacion Supabase usuario A
+{"http_status": 200}
+[PASS] JAV-AUTH-03 - Autenticacion Supabase usuario B
+{"http_status": 200}
+[FAIL] JAV-AUTH-04 - Identidad usuario A en Java
+{"http_status": 500, "expected_user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "received_user_id": null}
+[FAIL] JAV-AUTH-05 - Identidad usuario B en Java
+{"http_status": 500, "expected_user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "received_user_id": null}
+[FAIL] JAV-AUTH-06 - Identidades independientes
+{"different_identities": false}
+[PASS] JAV-AUTH-07 - Rechazo de solicitud sin token
+{"http_status": 401}
+[PASS] JAV-AUTH-08 - Rechazo de token mal formado
+{"http_status": 401}
+[PASS] JAV-AUTH-09 - Rechazo de JWT invalido
+{"http_status": 401}
+[PASS] JAV-AUTH-10 - Acceso administrativo denegado a usuario A
+{"http_status": 403}
+[PASS] JAV-AUTH-11 - Acceso administrativo denegado a usuario B
+{"http_status": 403}
+[PASS] JAV-AUTH-12 - Proteccion de cache de identidad
+{"cache_control": "no-cache, no-store, max-age=0, must-revalidate"}
+[FAIL] JAV-AUTH-13 - Identidad no alterada por parametros externos
+{"http_status": 500, "identity_preserved": false}
+[FAIL] JAV-AUTH-14 - Recuperacion despues de solicitudes invalidas
+{"http_status": 500}
+
+=================================================================
+RESUMEN DE AUTENTICACION JAVA
+=================================================================
+[
+  {
+    "test": "JAV-AUTH-01",
+    "description": "Disponibilidad del backend",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "JAV-AUTH-02",
+    "description": "Autenticacion Supabase usuario A",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "JAV-AUTH-03",
+    "description": "Autenticacion Supabase usuario B",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "JAV-AUTH-04",
+    "description": "Identidad usuario A en Java",
+    "result": "FAIL",
+    "detail": {
+      "http_status": 500,
+      "expected_user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+      "received_user_id": null
+    }
+  },
+  {
+    "test": "JAV-AUTH-05",
+    "description": "Identidad usuario B en Java",
+    "result": "FAIL",
+    "detail": {
+      "http_status": 500,
+      "expected_user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759",
+      "received_user_id": null
+    }
+  },
+  {
+    "test": "JAV-AUTH-06",
+    "description": "Identidades independientes",
+    "result": "FAIL",
+    "detail": {
+      "different_identities": false
+    }
+  },
+  {
+    "test": "JAV-AUTH-07",
+    "description": "Rechazo de solicitud sin token",
+    "result": "PASS",
+    "detail": {
+      "http_status": 401
+    }
+  },
+  {
+    "test": "JAV-AUTH-08",
+    "description": "Rechazo de token mal formado",
+    "result": "PASS",
+    "detail": {
+      "http_status": 401
+    }
+  },
+  {
+    "test": "JAV-AUTH-09",
+    "description": "Rechazo de JWT invalido",
+    "result": "PASS",
+    "detail": {
+      "http_status": 401
+    }
+  },
+  {
+    "test": "JAV-AUTH-10",
+    "description": "Acceso administrativo denegado a usuario A",
+    "result": "PASS",
+    "detail": {
+      "http_status": 403
+    }
+  },
+  {
+    "test": "JAV-AUTH-11",
+    "description": "Acceso administrativo denegado a usuario B",
+    "result": "PASS",
+    "detail": {
+      "http_status": 403
+    }
+  },
+  {
+    "test": "JAV-AUTH-12",
+    "description": "Proteccion de cache de identidad",
+    "result": "PASS",
+    "detail": {
+      "cache_control": "no-cache, no-store, max-age=0, must-revalidate"
+    }
+  },
+  {
+    "test": "JAV-AUTH-13",
+    "description": "Identidad no alterada por parametros externos",
+    "result": "FAIL",
+    "detail": {
+      "http_status": 500,
+      "identity_preserved": false
+    }
+  },
+  {
+    "test": "JAV-AUTH-14",
+    "description": "Recuperacion despues de solicitudes invalidas",
+    "result": "FAIL",
+    "detail": {
+      "http_status": 500
+    }
+  }
+]
+
+Pruebas esperadas: 14
+Pruebas ejecutadas: 14
+Pruebas aprobadas: 9
+Pruebas fallidas: 5
+Pruebas pendientes: 0
+Validacion: False
+=================================================================

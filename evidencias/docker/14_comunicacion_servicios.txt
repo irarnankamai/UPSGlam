@@ -1,0 +1,1 @@
+{"status":"UP","service":"gpu-service","version":"1.2.0","gpu_ready":true}

@@ -1,0 +1,3 @@
+NAME                      IMAGE                 COMMAND                  SERVICE        CREATED          STATUS                    PORTS
+upsglam-compose-backend   upsglam-backend:1.0   "java -jar /app/app.…"   backend-java   45 minutes ago   Up 44 minutes (healthy)   127.0.0.1:8080->8080/tcp
+upsglam-compose-gpu       upsglam-gpu:1.2       "/opt/nvidia/nvidia_…"   gpu-service    45 minutes ago   Up 45 minutes (healthy)   8000/tcp

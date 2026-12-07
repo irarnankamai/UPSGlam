@@ -1,0 +1,171 @@
+=================================================================
+UPSGlam - Funciones sociales y seguridad RLS
+=================================================================
+Fecha UTC: 2026-12-03T22:01:27.032518+00:00
+Identidades verificadas: True
+[PASS] SOC-01 - Usuario A publica su imagen procesada | HTTP: 201
+[PASS] SOC-02 - Usuario B publica su imagen procesada | HTTP: 201
+[PASS] SOC-03 - Usuario A consulta publicaciones de B | HTTP: 200
+[PASS] SOC-04 - Usuario B consulta publicaciones de A | HTTP: 200
+[PASS] SOC-05 - Usuario B descarga resultado publicado de A | HTTP: 200
+[PASS] SOC-06 - Imagen original de A permanece privada | HTTP: 400
+[PASS] SOC-07 - Usuario A no publica procesamiento ajeno | HTTP: 400
+[PASS] SOC-08 - Usuario A modifica su publicacion | HTTP: 200
+[PASS] SOC-09 - Usuario B no modifica publicaciones ajenas | HTTP: 200
+[PASS] SOC-10 - Usuario B registra un like | HTTP: 201
+[PASS] SOC-11 - Se impiden likes duplicados | HTTP: 409
+[PASS] SOC-12 - Usuario A no elimina el like de B | HTTP: 200
+[PASS] SOC-13 - Usuario B elimina su like | HTTP: 200
+[PASS] SOC-14 - Usuario B crea un comentario | HTTP: 201
+[PASS] SOC-15 - Usuario B modifica su comentario | HTTP: 200
+[PASS] SOC-16 - Usuario A no modifica comentarios ajenos | HTTP: 200
+[PASS] SOC-17 - Usuario A no elimina comentarios ajenos | HTTP: 200
+[PASS] SOC-18 - Usuario B elimina su comentario | HTTP: 200
+[PASS] SOC-19 - Usuario anonimo no accede a publicaciones | HTTP: 401
+[PASS] SOC-20 - Usuario A elimina su publicacion | HTTP: 200
+[FAIL] SOC-21 - El resultado de A vuelve a ser privado | HTTP: 200
+
+Limpieza de datos sociales de prueba
+Limpieza correcta: True
+Imagenes y procesamientos conservados: True
+
+=================================================================
+RESUMEN DE PRUEBAS SOCIALES
+=================================================================
+[
+  {
+    "test": "SOC-01",
+    "description": "Usuario A publica su imagen procesada",
+    "http_status": 201,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-02",
+    "description": "Usuario B publica su imagen procesada",
+    "http_status": 201,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-03",
+    "description": "Usuario A consulta publicaciones de B",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-04",
+    "description": "Usuario B consulta publicaciones de A",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-05",
+    "description": "Usuario B descarga resultado publicado de A",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-06",
+    "description": "Imagen original de A permanece privada",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-07",
+    "description": "Usuario A no publica procesamiento ajeno",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-08",
+    "description": "Usuario A modifica su publicacion",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-09",
+    "description": "Usuario B no modifica publicaciones ajenas",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-10",
+    "description": "Usuario B registra un like",
+    "http_status": 201,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-11",
+    "description": "Se impiden likes duplicados",
+    "http_status": 409,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-12",
+    "description": "Usuario A no elimina el like de B",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-13",
+    "description": "Usuario B elimina su like",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-14",
+    "description": "Usuario B crea un comentario",
+    "http_status": 201,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-15",
+    "description": "Usuario B modifica su comentario",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-16",
+    "description": "Usuario A no modifica comentarios ajenos",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-17",
+    "description": "Usuario A no elimina comentarios ajenos",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-18",
+    "description": "Usuario B elimina su comentario",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-19",
+    "description": "Usuario anonimo no accede a publicaciones",
+    "http_status": 401,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-20",
+    "description": "Usuario A elimina su publicacion",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "SOC-21",
+    "description": "El resultado de A vuelve a ser privado",
+    "http_status": 200,
+    "result": "FAIL"
+  }
+]
+
+Pruebas esperadas: 21
+Pruebas ejecutadas: 21
+Pruebas aprobadas: 20
+Pruebas fallidas: 1
+Limpieza correcta: True
+Datos originales conservados: True
+Validacion: False
+=================================================================

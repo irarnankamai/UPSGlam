@@ -1,0 +1,156 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        2d31562 ec.edu.ups.upsglam/.MainActivity filter 3026f3
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        350cfb0 ec.edu.ups.upsglam/androidx.profileinstaller.ProfileInstallReceiver filter 9c3f4f
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        350cfb0 ec.edu.ups.upsglam/androidx.profileinstaller.ProfileInstallReceiver filter ad03e29
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        350cfb0 ec.edu.ups.upsglam/androidx.profileinstaller.ProfileInstallReceiver filter a5125ae
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        350cfb0 ec.edu.ups.upsglam/androidx.profileinstaller.ProfileInstallReceiver filter 3eb36dc
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+
+Service Resolver Table:
+  Non-Data Actions:
+      com.google.android.gms.metadata.MODULE_DEPENDENCIES:
+        593e5 ec.edu.ups.upsglam/com.google.android.gms.metadata.ModuleDependencies filter d8deeba
+          Action: "com.google.android.gms.metadata.MODULE_DEPENDENCIES"
+
+Domain verification status:
+
+Permissions:
+  Permission [ec.edu.ups.upsglam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (fc3f2b0):
+    sourcePackage=ec.edu.ups.upsglam
+    uid=10236 gids=[] type=0 prot=signature
+    perm=PermissionInfo{e802529 ec.edu.ups.upsglam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  ec.edu.ups.upsglam/androidx.startup.InitializationProvider:
+    Provider{e9880ae ec.edu.ups.upsglam/androidx.startup.InitializationProvider}
+  ec.edu.ups.upsglam/io.flutter.plugins.imagepicker.ImagePickerFileProvider:
+    Provider{2b7fe4f ec.edu.ups.upsglam/io.flutter.plugins.imagepicker.ImagePickerFileProvider}
+
+ContentProvider Authorities:
+  [ec.edu.ups.upsglam.flutter.image_provider]:
+    Provider{2b7fe4f ec.edu.ups.upsglam/io.flutter.plugins.imagepicker.ImagePickerFileProvider}
+      applicationInfo=ApplicationInfo{7ed89dc ec.edu.ups.upsglam}
+  [ec.edu.ups.upsglam.androidx-startup]:
+    Provider{e9880ae ec.edu.ups.upsglam/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c4ceae5 ec.edu.ups.upsglam}
+
+Key Set Manager:
+  [ec.edu.ups.upsglam]
+      Signing KeySets: 69
+
+Packages:
+  Package [ec.edu.ups.upsglam] (5b19a3f):
+    appId=10236
+    pccId=-1
+    pkg=Package{e6ff9ba ec.edu.ups.upsglam}
+    codePath=/data/app/~~jsPX6v85EidjtwueNM3p0g==/ec.edu.ups.upsglam-luHFN7DPTUonej_NbRfxsA==
+    resourcePath=/data/app/~~jsPX6v85EidjtwueNM3p0g==/ec.edu.ups.upsglam-luHFN7DPTUonej_NbRfxsA==
+    legacyNativeLibraryDir=/data/app/~~jsPX6v85EidjtwueNM3p0g==/ec.edu.ups.upsglam-luHFN7DPTUonej_NbRfxsA==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=24 targetSdk=36
+    minExtensionVersions=[]
+    versionName=1.0.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    queriesIntents=[Intent { act=android.intent.action.PROCESS_TEXT dat=content://*/... typ=text/plain }]
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.extensions.jar
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-12-07 07:54:14
+    lastUpdateTime=2026-12-07 07:54:14
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{3a0306b version:2, signatures:[5bbd027f], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      ec.edu.ups.upsglam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      ec.edu.ups.upsglam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      android.permission.ACCESS_LOCAL_NETWORK
+      android.permission.INTERNET
+    install permissions:
+      ec.edu.ups.upsglam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INTERNET: granted=true
+    User 0: ceDataInode=573553 deDataInode=393781 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/ec.edu.ups.upsglam
+      firstInstallTime=2026-12-04 14:01:38
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-e2MJ.frro
+        /data/resource-cache/com.android.systemui-accent-Odxa.frro
+        /data/resource-cache/com.android.systemui-dynamic-FLFt.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      gids=[3003]
+      runtime permissions:
+        android.permission.ACCESS_LOCAL_NETWORK: granted=true, flags=[ REVOKE_WHEN_REQUESTED|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.as.oss:
+      ec.edu.ups.upsglam
+    com.google.android.as:
+      ec.edu.ups.upsglam
+    com.google.android.settings.intelligence:
+      ec.edu.ups.upsglam
+    com.google.android.apps.accessibility.voiceaccess:
+      ec.edu.ups.upsglam
+    ec.edu.ups.upsglam:
+      com.google.android.googlequicksearchbox
+  queryable via interaction:
+    User 0:
+      [com.android.providers.settings,com.android.keychain,com.android.DeviceAsWebcam,com.android.location.fused,com.android.emulator.multidisplay,com.android.server.telecom,com.android.settings,com.android.dynsystem,com.android.inputdevices,android,com.android.localtransport]:
+        ec.edu.ups.upsglam
+      com.google.android.inputmethod.latin:
+        ec.edu.ups.upsglam
+      ec.edu.ups.upsglam:
+        com.google.android.providers.media.module
+  queryable via uses-library:
+
+Dexopt state:
+  [ec.edu.ups.upsglam]
+    path: /data/app/~~jsPX6v85EidjtwueNM3p0g==/ec.edu.ups.upsglam-luHFN7DPTUonej_NbRfxsA==/base.apk
+      x86_64: [status=verify] [reason=install] [primary-abi]
+        [location is /data/app/~~jsPX6v85EidjtwueNM3p0g==/ec.edu.ups.upsglam-luHFN7DPTUonej_NbRfxsA==/oat/x86_64/base.odex]

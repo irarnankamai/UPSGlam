@@ -1,0 +1,20 @@
+﻿{
+    "scenario":  "E2_MODERATE",
+    "started_utc":  "2026-12-05T01:39:05.312Z",
+    "finished_utc":  "2026-12-05T01:39:59.0317071Z",
+    "virtual_users":  2,
+    "loops":  10,
+    "expected_attempts":  20,
+    "actual_attempts":  20,
+    "auth_success":  2,
+    "successful_flows":  20,
+    "controlled_rejections":  0,
+    "unexpected_errors":  0,
+    "rejection_percent":  0,
+    "unique_successful_jobs":  20,
+    "gpu_samples":  26,
+    "docker_samples":  52,
+    "monitoring_ok":  true,
+    "jmeter_exit_code":  0,
+    "valid":  true
+}

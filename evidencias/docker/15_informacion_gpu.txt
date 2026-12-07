@@ -1,0 +1,1 @@
+{"gpu":"NVIDIA GeForce RTX 3070","compute_capability":[8,6],"cuda_version":[12,8,0],"memory_bytes":8589410304,"filters":["mean","sharpen","laplacian","gaussian","sepia","ups"]}

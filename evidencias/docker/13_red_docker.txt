@@ -1,0 +1,54 @@
+[
+    {
+        "Name": "upsglam-network",
+        "Id": "a56afb015619158c3bfeec3ef62655f7ce82430e6d3f1ef9d2cc9b5a6649fa99",
+        "Created": "2026-12-04T23:19:19.709382382Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "346b33cb2c848d50a554a573fcd35564f7c892b7d0029e0bc69cbaf0586e740a": {
+                "Name": "upsglam-compose-gpu",
+                "EndpointID": "bed1c6f36684818040017854ec1bb4ecd3bdd3080bf158b2a078acb5fdc3bd78",
+                "MacAddress": "6a:ac:d9:85:da:2b",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "843232bb010fa835bda8cd7960c2c42fa2aeb359127acbf076d52a9bcff833be": {
+                "Name": "upsglam-compose-backend",
+                "EndpointID": "597ab1572ef655bb9ddc62b0910531454fc314e3ef178d0e84e9d3eb0a22c4c9",
+                "MacAddress": "9a:57:53:01:7e:b1",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "858b36469661cbee736fec01c19e6f37944d4cdf585c65d4963dc76dd7538ebb",
+            "com.docker.compose.network": "upsglam-network",
+            "com.docker.compose.project": "upsglam",
+            "com.docker.compose.version": "2.40.0"
+        }
+    }
+]

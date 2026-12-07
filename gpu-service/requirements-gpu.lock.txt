@@ -1,0 +1,9 @@
+Mako==1.4.3
+MarkupSafe==3.0.4
+numpy==1.26.4
+pillow==11.3.0
+platformdirs==4.12.4
+pycuda==2025.1.2
+pytools==2026.1.1
+siphash24==1.9
+typing_extensions==4.16.0

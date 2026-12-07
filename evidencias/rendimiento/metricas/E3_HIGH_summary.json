@@ -1,0 +1,20 @@
+﻿{
+    "scenario":  "E3_HIGH",
+    "started_utc":  "2026-12-05T01:43:34.011Z",
+    "finished_utc":  "2026-12-05T01:44:19.8163452Z",
+    "virtual_users":  4,
+    "loops":  10,
+    "expected_attempts":  40,
+    "actual_attempts":  40,
+    "auth_success":  4,
+    "successful_flows":  19,
+    "controlled_rejections":  21,
+    "unexpected_errors":  0,
+    "rejection_percent":  52.5,
+    "unique_successful_jobs":  19,
+    "gpu_samples":  22,
+    "docker_samples":  44,
+    "monitoring_ok":  true,
+    "jmeter_exit_code":  0,
+    "valid":  true
+}

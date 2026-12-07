@@ -1,0 +1,182 @@
+============================================================
+UPSGlam - Validacion del motor CUDA
+============================================================
+
+Informacion GPU:
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "compute_capability": [
+    8,
+    6
+  ],
+  "cuda_version": [
+    12,
+    8,
+    0
+  ],
+  "memory_bytes": 8589410304,
+  "filters": [
+    "mean",
+    "sharpen",
+    "laplacian",
+    "gaussian",
+    "sepia",
+    "ups"
+  ]
+}
+
+VALIDACION DE LOS SEIS FILTROS
+{
+  "filter": "mean",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 1.3783040046691895,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "sharpen",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.043327998369932175,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "laplacian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.0727040022611618,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "gaussian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.15561600029468536,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "sepia",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.056223999708890915,
+  "status": "SUCCESS",
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+{
+  "filter": "ups",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.050175998359918594,
+  "status": "SUCCESS",
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 5,
+  "offset_y": 7,
+  "opacity": 0.5,
+  "max_error": 0.0,
+  "validation": "PASS"
+}
+
+VALIDACION DE ENTRADAS INVALIDAS
+{"test": "filtro_inexistente", "status": "PASS", "rejected": true, "message": "Filtro no permitido: invalid"}
+{"test": "imagen_vacia", "status": "PASS", "rejected": true, "message": "Dimensiones de imagen no permitidas"}
+{"test": "canales_incorrectos", "status": "PASS", "rejected": true, "message": "Se requieren 3 canales"}
+{"test": "intensidad_invalida", "status": "PASS", "rejected": true, "message": "Intensidades fuera del rango 0-255"}
+{"test": "valor_nan", "status": "PASS", "rejected": true, "message": "La imagen contiene valores no finitos"}
+{"test": "ups_sin_logo", "status": "PASS", "rejected": true, "message": "El filtro UPS requiere un logo RGBA"}
+{"test": "opacidad_invalida", "status": "PASS", "rejected": true, "message": "La opacidad debe estar entre 0 y 1"}
+{"test": "coordenada_decimal", "status": "PASS", "rejected": true, "message": "Las coordenadas deben ser enteras"}
+{"test": "dimension_excesiva", "status": "PASS", "rejected": true, "message": "Dimensiones de imagen no permitidas"}
+{"test": "parametro_no_permitido", "status": "PASS", "rejected": true, "message": "Parametros exclusivos del filtro UPS"}
+
+VALIDACION DE CONCURRENCIA
+{"test": "concurrent_1", "status": "PASS"}
+{"test": "concurrent_2", "status": "PASS"}
+{"test": "concurrent_3", "status": "PASS"}
+{"test": "concurrent_4", "status": "PASS"}
+
+VALIDACION DE RECUPERACION
+{"test": "recovery_after_rejections", "status": "PASS"}
+
+VALIDACION DEL CIERRE
+Motor cerrado correctamente: PASS
+
+============================================================
+Pruebas aprobadas: 22/22
+Validacion: True
+============================================================

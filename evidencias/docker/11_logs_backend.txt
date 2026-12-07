@@ -1,0 +1,21 @@
+upsglam-compose-backend  | Picked up JAVA_TOOL_OPTIONS: -XX:MaxRAMPercentage=75.0 -Djava.awt.headless=true
+upsglam-compose-backend  | 
+upsglam-compose-backend  |   .   ____          _            __ _ _
+upsglam-compose-backend  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+upsglam-compose-backend  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+upsglam-compose-backend  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+upsglam-compose-backend  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+upsglam-compose-backend  |  =========|_|==============|___/=/_/_/_/
+upsglam-compose-backend  | 
+upsglam-compose-backend  |  :: Spring Boot ::               (v4.0.10)
+upsglam-compose-backend  | 
+upsglam-compose-backend  | 2026-12-04T23:19:26.910Z  INFO 1 --- [upsglam-backend] [           main] e.e.u.upsglam.UpsGlamBackendApplication  : Starting UpsGlamBackendApplication v1.0.0-SNAPSHOT using Java 25.0.5.1 with PID 1 (/app/app.jar started by upsglam in /app)
+upsglam-compose-backend  | 2026-12-04T23:19:26.912Z  INFO 1 --- [upsglam-backend] [           main] e.e.u.upsglam.UpsGlamBackendApplication  : No active profile set, falling back to 1 default profile: "default"
+upsglam-compose-backend  | 2026-12-04T23:19:28.485Z  INFO 1 --- [upsglam-backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+upsglam-compose-backend  | WARNING: A restricted method in java.lang.System has been called
+upsglam-compose-backend  | WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (jar:nested:/app/app.jar/!BOOT-INF/lib/netty-common-4.2.20.Final.jar!/)
+upsglam-compose-backend  | WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+upsglam-compose-backend  | WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+upsglam-compose-backend  | 
+upsglam-compose-backend  | 2026-12-04T23:19:28.716Z  INFO 1 --- [upsglam-backend] [           main] o.s.boot.reactor.netty.NettyWebServer    : Netty started on port 8080 (http)
+upsglam-compose-backend  | 2026-12-04T23:19:28.726Z  INFO 1 --- [upsglam-backend] [           main] e.e.u.upsglam.UpsGlamBackendApplication  : Started UpsGlamBackendApplication in 2.179 seconds (process running for 2.66)

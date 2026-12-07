@@ -1,0 +1,19 @@
+==================================================
+UPSGlam - Apache JMeter con Java 17
+==================================================
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using tests/jmeter/plans/upsglam-performance.jmx
+Starting standalone test @ 2026 Dec 4 20:39:08 ECT (1796434748888)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +      9 in 00:00:21 =    0.4/s Avg:  3827 Min:  1677 Max:  5485 Err:     0 (0.00%) Active: 2 Started: 2 Finished: 0
+summary +     13 in 00:00:27 =    0.5/s Avg:  3791 Min:  3370 Max:  4046 Err:     0 (0.00%) Active: 0 Started: 2 Finished: 2
+summary =     22 in 00:00:48 =    0.5/s Avg:  3805 Min:  1677 Max:  5485 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Dec 4 20:39:56 ECT (1796434796765)
+... end of run

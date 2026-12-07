@@ -1,0 +1,39 @@
+============================================================
+UPSGlam - Validacion REST
+============================================================
+{
+  "request_id": "33333333-3333-4333-8333-333333333333",
+  "user_id": "22222222-2222-4222-8222-222222222222",
+  "status": "SUCCESS",
+  "filter": "ups",
+  "content_type": "image/png",
+  "output_bytes": 466143,
+  "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a",
+  "metrics": {
+    "filter": "ups",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 0.5703679919242859,
+    "processing_ms": 84.25794999993741,
+    "status": "SUCCESS",
+    "logo_width": 103,
+    "logo_height": 31,
+    "offset_x": 304,
+    "offset_y": 700,
+    "opacity": 0.85
+  }
+}
+Imagen generada: rest_ups.png
+SHA256 correcto: True
+Validacion: True

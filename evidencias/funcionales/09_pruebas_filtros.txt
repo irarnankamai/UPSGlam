@@ -1,0 +1,58 @@
+============================================================
+UPSGlam - Integracion Java y filtros GPU
+Fecha UTC: 2026-12-04T23:51:49.309929+00:00
+============================================================
+[PASS] JAV-GPU-01 - Autenticacion usuario A
+[PASS] JAV-GPU-02 - Autenticacion usuario B
+[PASS] JAV-GPU-03 - Acceso sin token rechazado
+[PASS] JAV-GPU-04 - Consulta autenticada usuario A
+[PASS] JAV-GPU-05 - Cantidad exacta de filtros
+[PASS] JAV-GPU-06 - Identificadores CUDA correctos
+[PASS] JAV-GPU-07 - Nombres y descripciones completos
+[PASS] JAV-GPU-08 - Consulta autenticada usuario B
+[PASS] JAV-GPU-09 - Proteccion de cache
+[PASS] JAV-GPU-10 - Token invalido rechazado
+
+Filtros recibidos desde Java:
+[
+  {
+    "id": "mean",
+    "name": "Media",
+    "description": "Suavizado uniforme"
+  },
+  {
+    "id": "sharpen",
+    "name": "Nitidez",
+    "description": "Realce de detalles"
+  },
+  {
+    "id": "laplacian",
+    "name": "Laplaciano",
+    "description": "Deteccion de bordes"
+  },
+  {
+    "id": "gaussian",
+    "name": "Gaussiano",
+    "description": "Suavizado ponderado"
+  },
+  {
+    "id": "sepia",
+    "name": "Sepia",
+    "description": "Transformacion de color"
+  },
+  {
+    "id": "ups",
+    "name": "Institucional UPS",
+    "description": "Composicion alfa institucional"
+  }
+]
+
+============================================================
+RESUMEN
+============================================================
+Pruebas esperadas: 10
+Pruebas ejecutadas: 10
+Pruebas aprobadas: 10
+Pruebas fallidas: 0
+Pruebas pendientes: 0
+Validacion: True

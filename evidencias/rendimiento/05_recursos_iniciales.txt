@@ -1,0 +1,3 @@
+CONTAINER ID   NAME                      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+843232bb010f   upsglam-compose-backend   0.16%     455.9MiB / 15.46GiB   2.88%     25.1MB / 18.9MB   124MB / 9.31MB   96
+346b33cb2c84   upsglam-compose-gpu       0.27%     141.8MiB / 15.46GiB   0.90%     54kB / 560kB      15.1MB / 0B      28

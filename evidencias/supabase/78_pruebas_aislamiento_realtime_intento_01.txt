@@ -1,0 +1,75 @@
+=================================================================
+UPSGlam - Aislamiento de eventos Realtime
+=================================================================
+Fecha UTC: 2026-12-03T23:46:47.482316+00:00
+[PASS] ISO-01 - Autenticacion de dos usuarios
+[PASS] ISO-02 - Conexion WebSocket autenticada
+[PASS] ISO-03 - Suscripcion general al esquema public
+[{"id": 74307548, "event": "*", "schema": "public"}]
+[FAIL] ISO-04 - Control positivo inicial: INSERT posts
+[PASS] ISO-08 - Restauracion del perfil y limpieza
+{"profile_restored": true, "social_clean": true}
+[PASS] ISO-09 - Conservacion de imagenes y procesamientos
+{"records_preserved": true}
+ERROR: RuntimeError
+
+=================================================================
+RESUMEN DE AISLAMIENTO REALTIME
+=================================================================
+[
+  {
+    "test": "ISO-01",
+    "description": "Autenticacion de dos usuarios",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-02",
+    "description": "Conexion WebSocket autenticada",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-03",
+    "description": "Suscripcion general al esquema public",
+    "result": "PASS",
+    "detail": [
+      {
+        "id": 74307548,
+        "event": "*",
+        "schema": "public"
+      }
+    ]
+  },
+  {
+    "test": "ISO-04",
+    "description": "Control positivo inicial: INSERT posts",
+    "result": "FAIL",
+    "detail": null
+  },
+  {
+    "test": "ISO-08",
+    "description": "Restauracion del perfil y limpieza",
+    "result": "PASS",
+    "detail": {
+      "profile_restored": true,
+      "social_clean": true
+    }
+  },
+  {
+    "test": "ISO-09",
+    "description": "Conservacion de imagenes y procesamientos",
+    "result": "PASS",
+    "detail": {
+      "records_preserved": true
+    }
+  }
+]
+
+Pruebas esperadas: 9
+Pruebas ejecutadas: 6
+Pruebas aprobadas: 5
+Pruebas fallidas: 1
+Pruebas pendientes: 3
+Validacion: False
+=================================================================

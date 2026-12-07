@@ -1,0 +1,132 @@
+=================================================================
+UPSGlam - Aislamiento de eventos Realtime
+=================================================================
+Fecha UTC: 2026-12-05T00:16:43.856231+00:00
+[PASS] ISO-01 - Autenticacion de dos usuarios
+[PASS] ISO-02 - Conexion WebSocket autenticada
+[SYSTEM] {"status": "ok", "extension": "postgres_changes"}
+Suscripcion PostgreSQL confirmada: True
+[PASS] ISO-03 - Suscripcion general al esquema public
+[{"id": 74307548, "event": "*", "schema": "public"}]
+[EVENTO REALTIME] {"schema": "public", "table": "posts", "operation": "INSERT"}
+[PASS] ISO-04 - Control positivo inicial: INSERT posts
+{"receiver": "B", "table": "posts", "operation": "INSERT", "record": {"id": "65af09a2-8c24-4c4f-955a-dc024df9449f", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Isolation-f89a18c056ed42e781064297ab74c3d5", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-05T00:16:34.870831+00:00", "updated_at": "2026-12-05T00:16:34.870831+00:00"}, "latency_ms": 1095.315}
+[PASS] ISO-05 - Modificacion temporal de profiles
+[PASS] ISO-06 - Ausencia de eventos de tablas privadas
+{"observation_seconds": 10, "observed_events": 0, "unexpected_private_events": []}
+[EVENTO REALTIME] {"schema": "public", "table": "posts", "operation": "UPDATE"}
+[PASS] ISO-07 - Control positivo posterior: UPDATE posts
+{"receiver": "B", "table": "posts", "operation": "UPDATE", "record": {"id": "65af09a2-8c24-4c4f-955a-dc024df9449f", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Isolation-f89a18c056ed42e781064297ab74c3d5-updated", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-05T00:16:34.870831+00:00", "updated_at": "2026-12-05T00:16:47.159594+00:00"}, "latency_ms": 775.236}
+[PASS] ISO-08 - Restauracion del perfil y limpieza
+{"profile_restored": true, "social_clean": true}
+[PASS] ISO-09 - Conservacion de imagenes y procesamientos
+{"records_preserved": true}
+
+=================================================================
+RESUMEN DE AISLAMIENTO REALTIME
+=================================================================
+[
+  {
+    "test": "ISO-01",
+    "description": "Autenticacion de dos usuarios",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-02",
+    "description": "Conexion WebSocket autenticada",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-03",
+    "description": "Suscripcion general al esquema public",
+    "result": "PASS",
+    "detail": [
+      {
+        "id": 74307548,
+        "event": "*",
+        "schema": "public"
+      }
+    ]
+  },
+  {
+    "test": "ISO-04",
+    "description": "Control positivo inicial: INSERT posts",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "INSERT",
+      "record": {
+        "id": "65af09a2-8c24-4c4f-955a-dc024df9449f",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Isolation-f89a18c056ed42e781064297ab74c3d5",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-05T00:16:34.870831+00:00",
+        "updated_at": "2026-12-05T00:16:34.870831+00:00"
+      },
+      "latency_ms": 1095.315
+    }
+  },
+  {
+    "test": "ISO-05",
+    "description": "Modificacion temporal de profiles",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-06",
+    "description": "Ausencia de eventos de tablas privadas",
+    "result": "PASS",
+    "detail": {
+      "observation_seconds": 10,
+      "observed_events": 0,
+      "unexpected_private_events": []
+    }
+  },
+  {
+    "test": "ISO-07",
+    "description": "Control positivo posterior: UPDATE posts",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "UPDATE",
+      "record": {
+        "id": "65af09a2-8c24-4c4f-955a-dc024df9449f",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Isolation-f89a18c056ed42e781064297ab74c3d5-updated",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-05T00:16:34.870831+00:00",
+        "updated_at": "2026-12-05T00:16:47.159594+00:00"
+      },
+      "latency_ms": 775.236
+    }
+  },
+  {
+    "test": "ISO-08",
+    "description": "Restauracion del perfil y limpieza",
+    "result": "PASS",
+    "detail": {
+      "profile_restored": true,
+      "social_clean": true
+    }
+  },
+  {
+    "test": "ISO-09",
+    "description": "Conservacion de imagenes y procesamientos",
+    "result": "PASS",
+    "detail": {
+      "records_preserved": true
+    }
+  }
+]
+
+Pruebas esperadas: 9
+Pruebas ejecutadas: 9
+Pruebas aprobadas: 9
+Pruebas fallidas: 0
+Pruebas pendientes: 0
+Validacion: True
+=================================================================

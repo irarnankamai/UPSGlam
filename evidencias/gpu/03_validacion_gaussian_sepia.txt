@@ -1,0 +1,391 @@
+============================================================
+UPSGlam - Validacion Gaussiano y Sepia
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+============================================================
+FILTRO: GAUSSIAN
+
+Prueba: matriz_conocida_3x3
+Entrada RGB:
+[[[ 10.  20.  30.]
+  [ 20.  30.  40.]
+  [ 30.  40.  50.]]
+
+ [[ 40.  50.  60.]
+  [ 50.  60.  70.]
+  [ 60.  70.  80.]]
+
+ [[ 70.  80.  90.]
+  [ 80.  90. 100.]
+  [ 90. 100. 110.]]]
+Resultado CPU:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+Resultado GPU:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+Resultado esperado:
+[[[ 20.   30.   40. ]
+  [ 27.5  37.5  47.5]
+  [ 35.   45.   55. ]]
+
+ [[ 42.5  52.5  62.5]
+  [ 50.   60.   70. ]
+  [ 57.5  67.5  77.5]]
+
+ [[ 65.   75.   85. ]
+  [ 72.5  82.5  92.5]
+  [ 80.   90.  100. ]]]
+{
+  "filter": "gaussian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.8845440149307251,
+  "test": "matriz_conocida_3x3",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 20.0,
+  "output_max": 100.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_constante
+{
+  "filter": "gaussian",
+  "width": 19,
+  "height": 17,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    2,
+    2,
+    1
+  ],
+  "total_threads": 1024,
+  "kernel_ms": 0.004095999989658594,
+  "test": "imagen_constante",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 100.0,
+  "output_max": 100.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "gaussian",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.01228800043463707,
+  "test": "imagen_aleatoria",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 38.125,
+  "output_max": 223.875,
+  "status": "PASS"
+}
+
+Prueba: pixel_unico
+{
+  "filter": "gaussian",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.0071680000983178616,
+  "test": "pixel_unico",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 10.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: impulso_central
+Entrada RGB:
+[[[  0.   0.   0.]
+  [  0.   0.   0.]
+  [  0.   0.   0.]]
+
+ [[  0.   0.   0.]
+  [255. 100.  50.]
+  [  0.   0.   0.]]
+
+ [[  0.   0.   0.]
+  [  0.   0.   0.]
+  [  0.   0.   0.]]]
+Resultado CPU:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+Resultado GPU:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+Resultado esperado:
+[[[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]
+
+ [[31.875  12.5     6.25  ]
+  [63.75   25.     12.5   ]
+  [31.875  12.5     6.25  ]]
+
+ [[15.9375  6.25    3.125 ]
+  [31.875  12.5     6.25  ]
+  [15.9375  6.25    3.125 ]]]
+{
+  "filter": "gaussian",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.035840000957250595,
+  "test": "impulso_central",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 3.125,
+  "output_max": 63.75,
+  "status": "PASS"
+}
+
+GAUSSIAN: 5/5 pruebas aprobadas
+
+============================================================
+FILTRO: SEPIA
+
+Prueba: pixel_rgb_conocido
+Entrada RGB:
+[[[100. 150. 200.]]]
+Resultado CPU:
+[[[192.45 171.4  133.5 ]]]
+Resultado GPU:
+[[[192.45    171.40001 133.5    ]]]
+Resultado esperado:
+[[[192.45 171.4  133.5 ]]]
+{
+  "filter": "sepia",
+  "width": 1,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.004095999989658594,
+  "test": "pixel_rgb_conocido",
+  "max_error": 1.52587890625e-05,
+  "tolerance": 0.0001,
+  "output_min": 133.5,
+  "output_max": 192.4499969482422,
+  "status": "PASS"
+}
+
+Prueba: imagen_blanca
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.005119999870657921,
+  "test": "imagen_blanca",
+  "max_error": 3.0517578125e-05,
+  "tolerance": 0.0001,
+  "output_min": 238.93499755859375,
+  "output_max": 344.5050048828125,
+  "status": "PASS"
+}
+
+Prueba: imagen_negra
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 3,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.04608000069856644,
+  "test": "imagen_negra",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "output_min": 0.0,
+  "output_max": 0.0,
+  "status": "PASS"
+}
+
+Prueba: colores_primarios
+Entrada RGB:
+[[[255.   0.   0.]
+  [  0. 255.   0.]
+  [  0.   0. 255.]]]
+Resultado CPU:
+[[[100.215  88.995  69.36 ]
+  [196.095 174.93  136.17 ]
+  [ 48.195  42.84   33.405]]]
+Resultado GPU:
+[[[100.215004  88.995     69.36    ]
+  [196.095    174.93     136.17    ]
+  [ 48.195     42.84      33.405   ]]]
+Resultado esperado:
+[[[100.215  88.995  69.36 ]
+  [196.095 174.93  136.17 ]
+  [ 48.195  42.84   33.405]]]
+{
+  "filter": "sepia",
+  "width": 3,
+  "height": 1,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.043007999658584595,
+  "test": "colores_primarios",
+  "max_error": 7.62939453125e-06,
+  "tolerance": 0.0001,
+  "output_min": 33.404998779296875,
+  "output_max": 196.09500122070312,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "sepia",
+  "width": 35,
+  "height": 33,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.004095999989658594,
+  "test": "imagen_aleatoria",
+  "max_error": 3.0517578125e-05,
+  "tolerance": 0.0001,
+  "output_min": 3.1130001544952393,
+  "output_max": 333.21697998046875,
+  "status": "PASS"
+}
+
+SEPIA: 5/5 pruebas aprobadas
+
+============================================================
+Pruebas aprobadas: 10/10
+Validacion: True
+============================================================

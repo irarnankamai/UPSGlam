@@ -1,0 +1,36 @@
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | ==========
+upsglam-compose-gpu  | == CUDA ==
+upsglam-compose-gpu  | ==========
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | CUDA Version 12.8.1
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+upsglam-compose-gpu  | By pulling and using the container, you accept the terms and conditions of this license:
+upsglam-compose-gpu  | https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+upsglam-compose-gpu  | 
+upsglam-compose-gpu  | {"timestamp": "2026-12-04T23:19:20.791812+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+upsglam-compose-gpu  | INFO:     Started server process [1]
+upsglam-compose-gpu  | INFO:     Waiting for application startup.
+upsglam-compose-gpu  | {"timestamp": "2026-12-04T23:19:22.429821+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+upsglam-compose-gpu  | INFO:     Application startup complete.
+upsglam-compose-gpu  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+upsglam-compose-gpu  | INFO:     127.0.0.1:48460 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:41562 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:43300 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:34466 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:54806 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:59850 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:36704 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     172.18.0.3:53478 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:47308 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     172.18.0.3:50686 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     172.18.0.3:57306 - "GET /api/v1/filters HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:60148 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:35254 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:45876 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | INFO:     127.0.0.1:41422 - "GET /health HTTP/1.1" 200 OK

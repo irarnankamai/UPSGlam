@@ -1,0 +1,138 @@
+upsglam-compose-gpu  | 2026-12-04T23:19:20.362570968Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.362604607Z ==========
+upsglam-compose-gpu  | 2026-12-04T23:19:20.362607306Z == CUDA ==
+upsglam-compose-gpu  | 2026-12-04T23:19:20.362641473Z ==========
+upsglam-compose-gpu  | 2026-12-04T23:19:20.365786364Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.365800815Z CUDA Version 12.8.1
+upsglam-compose-gpu  | 2026-12-04T23:19:20.366848085Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.366854493Z Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367608635Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367618712Z This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367620102Z By pulling and using the container, you accept the terms and conditions of this license:
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367621313Z https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367622193Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.367622981Z A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+upsglam-compose-gpu  | 2026-12-04T23:19:20.376717140Z 
+upsglam-compose-gpu  | 2026-12-04T23:19:20.791988604Z {"timestamp": "2026-12-04T23:19:20.791812+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+upsglam-compose-gpu  | 2026-12-04T23:19:20.792060954Z INFO:     Started server process [1]
+upsglam-compose-gpu  | 2026-12-04T23:19:20.792067588Z INFO:     Waiting for application startup.
+upsglam-compose-gpu  | 2026-12-04T23:19:22.430171560Z {"timestamp": "2026-12-04T23:19:22.429821+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+upsglam-compose-gpu  | 2026-12-04T23:19:22.430194302Z INFO:     Application startup complete.
+upsglam-compose-gpu  | 2026-12-04T23:19:22.430442838Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+upsglam-compose-gpu  | 2026-12-04T23:19:25.441943725Z INFO:     127.0.0.1:48460 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:19:55.537395261Z INFO:     127.0.0.1:41562 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:20:25.663607601Z INFO:     127.0.0.1:43300 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:20:55.762241787Z INFO:     127.0.0.1:34466 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:21:25.862650003Z INFO:     127.0.0.1:54806 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:21:45.634402338Z INFO:     127.0.0.1:59850 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:21:55.941247803Z INFO:     127.0.0.1:36704 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:22:04.167555221Z INFO:     172.18.0.3:53478 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:22:26.042061394Z INFO:     127.0.0.1:47308 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:22:37.298111395Z INFO:     172.18.0.3:50686 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:22:50.155130984Z INFO:     172.18.0.3:57306 - "GET /api/v1/filters HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:22:56.151302965Z INFO:     127.0.0.1:60148 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:23:26.234874850Z INFO:     127.0.0.1:35254 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:23:56.320887413Z INFO:     127.0.0.1:45876 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:24:26.410096910Z INFO:     127.0.0.1:41422 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:24:56.494852630Z INFO:     127.0.0.1:59398 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:25:03.659001734Z INFO:     172.18.0.3:43890 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:25:10.008395203Z INFO:     172.18.0.3:43904 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:25:26.588632689Z INFO:     127.0.0.1:40332 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:25:56.694234949Z INFO:     127.0.0.1:45800 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:26:26.774423508Z INFO:     127.0.0.1:44742 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:26:56.850890967Z INFO:     127.0.0.1:39102 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:27:26.936243311Z INFO:     127.0.0.1:36934 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:27:57.032403303Z INFO:     127.0.0.1:60916 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:28:27.131795926Z INFO:     127.0.0.1:38776 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:28:57.222559742Z INFO:     127.0.0.1:57316 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:29:27.309621881Z INFO:     127.0.0.1:35332 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:29:57.392934820Z INFO:     127.0.0.1:57882 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:30:27.477974678Z INFO:     127.0.0.1:35782 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:30:57.568357754Z INFO:     127.0.0.1:56964 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:02.649982976Z INFO:     172.18.0.3:54344 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:02.788966867Z {"timestamp": "2026-12-04T23:31:02.788612+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "97eb6221-a596-4926-92dd-10e7833239d9", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 4.3454718589782715, "status": "SUCCESS", "processing_ms": 96.00222099993516, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-04T23:31:02.793373021Z INFO:     172.18.0.3:54354 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:27.676398844Z INFO:     127.0.0.1:52242 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:54.923378098Z INFO:     172.18.0.3:45038 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:55.010268912Z {"timestamp": "2026-12-04T23:31:55.009916+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "425ed8ea-5485-40bf-9682-a17b9e2a56ee", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.02252800017595291, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 80.48301000007996, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+upsglam-compose-gpu  | 2026-12-04T23:31:55.015733539Z INFO:     172.18.0.3:45046 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:31:57.751106963Z INFO:     127.0.0.1:48338 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:32:27.828899811Z INFO:     127.0.0.1:46672 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:32:57.905889431Z INFO:     127.0.0.1:35696 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:33:27.993083231Z INFO:     127.0.0.1:60448 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:33:58.077089189Z INFO:     127.0.0.1:35218 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:34:28.152508384Z INFO:     127.0.0.1:45436 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:34:58.257424461Z INFO:     127.0.0.1:34600 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:35:28.332563443Z INFO:     127.0.0.1:34698 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:35:58.427747983Z INFO:     127.0.0.1:57516 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:36:28.510203240Z INFO:     127.0.0.1:46954 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:36:58.606591896Z INFO:     127.0.0.1:47226 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:37:28.709185663Z INFO:     127.0.0.1:60396 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:37:58.790922749Z INFO:     127.0.0.1:59970 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:38:28.889110191Z INFO:     127.0.0.1:33736 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:38:58.975338351Z INFO:     127.0.0.1:42244 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:39:29.070912375Z INFO:     127.0.0.1:33904 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:39:59.165171815Z INFO:     127.0.0.1:40042 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:40:29.248497118Z INFO:     127.0.0.1:38292 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:40:59.337452174Z INFO:     127.0.0.1:48108 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:41:29.445208110Z INFO:     127.0.0.1:36386 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:41:59.523528617Z INFO:     127.0.0.1:59060 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:42:29.598738717Z INFO:     127.0.0.1:44780 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:42:59.687523000Z INFO:     127.0.0.1:53290 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:43:29.764315478Z INFO:     127.0.0.1:58048 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:43:59.858020282Z INFO:     127.0.0.1:55734 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:44:29.939258107Z INFO:     127.0.0.1:55886 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:44:31.193110477Z INFO:     172.18.0.3:56784 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:45:00.022637836Z INFO:     127.0.0.1:57374 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:45:30.109281476Z INFO:     127.0.0.1:46550 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:46:00.195424794Z INFO:     127.0.0.1:57080 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:46:30.287574278Z INFO:     127.0.0.1:35174 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:46:42.638139655Z INFO:     172.18.0.3:55506 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:47:00.376839349Z INFO:     127.0.0.1:46608 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:47:30.457921249Z INFO:     127.0.0.1:38158 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:48:00.536978415Z INFO:     127.0.0.1:51302 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:48:30.620655007Z INFO:     127.0.0.1:58018 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:49:00.716869645Z INFO:     127.0.0.1:58230 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:49:30.796949149Z INFO:     127.0.0.1:45184 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:50:00.886312822Z INFO:     127.0.0.1:58594 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:50:30.983927071Z INFO:     127.0.0.1:55194 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:51:01.067884165Z INFO:     127.0.0.1:49930 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:51:31.148389992Z INFO:     127.0.0.1:51894 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:51:51.092352703Z INFO:     172.18.0.3:54362 - "GET /api/v1/filters HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:51:51.326120715Z INFO:     172.18.0.3:54362 - "GET /api/v1/filters HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:52:01.223698322Z INFO:     127.0.0.1:57970 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:52:31.085451283Z INFO:     172.18.0.3:58090 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:52:31.298910613Z INFO:     127.0.0.1:37662 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:53:01.386428137Z INFO:     127.0.0.1:41596 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:53:31.472090604Z INFO:     127.0.0.1:59176 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:54:01.559401698Z INFO:     127.0.0.1:57732 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:54:31.640949620Z INFO:     127.0.0.1:44900 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:55:01.722946041Z INFO:     127.0.0.1:39454 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:55:31.810725715Z INFO:     127.0.0.1:60044 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:01.896944662Z INFO:     127.0.0.1:34852 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:31.993242797Z INFO:     127.0.0.1:35936 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:32.722467303Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:32.808895639Z {"timestamp": "2026-12-04T23:56:32.808519+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "7491fd27-2c8d-445c-9699-86a157cff95c", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.6767040491104126, "status": "SUCCESS", "processing_ms": 81.02486200004932, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:32.812920019Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:35.776098187Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:35.847972608Z {"timestamp": "2026-12-04T23:56:35.847697+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "d9341592-c3b8-41c5-b2fb-c0ec29c178c0", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.749951958656311, "status": "SUCCESS", "processing_ms": 67.08969500004969, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:35.854317413Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:40.329882436Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:40.406477391Z {"timestamp": "2026-12-04T23:56:40.406192+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "1e1ae0ef-cbc6-4a0a-8a79-5af7722ef3eb", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.634783983230591, "status": "SUCCESS", "processing_ms": 72.22127199975148, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:40.412393412Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:43.581480399Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:43.670075834Z {"timestamp": "2026-12-04T23:56:43.669654+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "a71e9765-4c5f-459a-b3fa-2b7beb5979a9", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.7359039783477783, "status": "SUCCESS", "processing_ms": 82.98576100014543, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:43.674026918Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:46.753984684Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:46.831461047Z {"timestamp": "2026-12-04T23:56:46.831115+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "52e270d2-ce95-4b22-8636-7bc522eb8dbe", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "sepia", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8286720514297485, "status": "SUCCESS", "processing_ms": 72.94659899980616, "output_bytes": 434415, "sha256": "97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:46.835741946Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:49.894703180Z INFO:     172.18.0.3:41472 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:56:49.980112686Z {"timestamp": "2026-12-04T23:56:49.979814+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "3d9a469d-33c6-46ad-b19f-45e2aecdc59f", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.5734400153160095, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 80.2046320000045, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+upsglam-compose-gpu  | 2026-12-04T23:56:49.984666674Z INFO:     172.18.0.3:41478 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:57:02.088617924Z INFO:     127.0.0.1:46416 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:57:23.512515267Z INFO:     172.18.0.3:54166 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:57:23.599058049Z {"timestamp": "2026-12-04T23:57:23.598811+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "66943f62-e7dc-41ec-af24-2a91bde88709", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.32041597366333, "status": "SUCCESS", "processing_ms": 81.64240899986908, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-04T23:57:23.603189293Z INFO:     172.18.0.3:54170 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:57:32.183009605Z INFO:     127.0.0.1:40548 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:58:02.288009307Z INFO:     127.0.0.1:49288 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-04T23:58:32.378684860Z INFO:     127.0.0.1:41958 - "GET /health HTTP/1.1" 200 OK

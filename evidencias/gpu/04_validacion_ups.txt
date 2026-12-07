@@ -1,0 +1,320 @@
+============================================================
+UPSGlam - Validacion Institucional UPS
+============================================================
+GPU: NVIDIA GeForce RTX 3070
+Compute Capability: (8, 6)
+CUDA: (12, 8, 0)
+
+Prueba: logo_opaco
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 255.]
+Resultado CPU:
+[255. 200.   0.]
+Resultado GPU:
+[255. 200.   0.]
+Resultado esperado:
+[255. 200.   0.]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.8766400218009949,
+  "test": "logo_opaco",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: opacidad_50
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 255.]
+Resultado CPU:
+[177.5 175.  100. ]
+Resultado GPU:
+[177.5 175.  100. ]
+Resultado esperado:
+[177.5 175.  100. ]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 0.5,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.08499199897050858,
+  "test": "opacidad_50",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: opacidad_cero
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 0.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.005119999870657921,
+  "test": "opacidad_cero",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: logo_transparente
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.07884799689054489,
+  "test": "logo_transparente",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: alfa_parcial
+Pixel original:
+[100. 150. 200.]
+Pixel logo RGBA:
+[255. 200.   0. 128.]
+Resultado CPU:
+[177.80392 175.09804  99.60784]
+Resultado GPU:
+[177.80392  175.09804   99.607834]
+Resultado esperado:
+[177.80392 175.09804  99.60784]
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 1,
+  "offset_y": 1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.004767999984323978,
+  "test": "alfa_parcial",
+  "max_error": 7.62939453125e-06,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 99.60783386230469,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: logo_en_borde
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 2,
+  "logo_height": 2,
+  "offset_x": 2,
+  "offset_y": 2,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.05222399905323982,
+  "test": "logo_en_borde",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: coordenadas_negativas
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 2,
+  "logo_height": 2,
+  "offset_x": -1,
+  "offset_y": -1,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.051072001457214355,
+  "test": "coordenadas_negativas",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+Prueba: logo_fuera_de_imagen
+{
+  "filter": "ups",
+  "width": 3,
+  "height": 3,
+  "logo_width": 1,
+  "logo_height": 1,
+  "offset_x": 10,
+  "offset_y": 10,
+  "opacity": 1.0,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    1,
+    1,
+    1
+  ],
+  "total_threads": 256,
+  "kernel_ms": 0.03788800165057182,
+  "test": "logo_fuera_de_imagen",
+  "max_error": 0.0,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 100.0,
+  "output_max": 200.0,
+  "status": "PASS"
+}
+
+Prueba: imagen_aleatoria
+{
+  "filter": "ups",
+  "width": 35,
+  "height": 33,
+  "logo_width": 9,
+  "logo_height": 7,
+  "offset_x": 5,
+  "offset_y": 7,
+  "opacity": 0.65,
+  "block": [
+    16,
+    16,
+    1
+  ],
+  "grid": [
+    3,
+    3,
+    1
+  ],
+  "total_threads": 2304,
+  "kernel_ms": 0.03788800165057182,
+  "test": "imagen_aleatoria",
+  "max_error": 1.52587890625e-05,
+  "tolerance": 0.0001,
+  "outside_region_preserved": true,
+  "output_min": 0.0,
+  "output_max": 255.0,
+  "status": "PASS"
+}
+
+============================================================
+Pruebas aprobadas: 9/9
+Validacion: True
+============================================================

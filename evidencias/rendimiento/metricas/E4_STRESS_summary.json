@@ -1,0 +1,20 @@
+﻿{
+    "scenario":  "E4_STRESS",
+    "started_utc":  "2026-12-05T02:02:52.739Z",
+    "finished_utc":  "2026-12-05T02:03:32.5367407Z",
+    "virtual_users":  8,
+    "loops":  10,
+    "expected_attempts":  80,
+    "actual_attempts":  80,
+    "auth_success":  8,
+    "successful_flows":  17,
+    "controlled_rejections":  63,
+    "unexpected_errors":  0,
+    "rejection_percent":  78.75,
+    "unique_successful_jobs":  17,
+    "gpu_samples":  19,
+    "docker_samples":  38,
+    "monitoring_ok":  true,
+    "jmeter_exit_code":  0,
+    "valid":  true
+}

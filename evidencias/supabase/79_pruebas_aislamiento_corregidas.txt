@@ -1,0 +1,112 @@
+=================================================================
+UPSGlam - Aislamiento de eventos Realtime
+=================================================================
+Fecha UTC: 2026-12-04T00:01:09.551396+00:00
+[PASS] ISO-01 - Autenticacion de dos usuarios
+[PASS] ISO-02 - Conexion WebSocket autenticada
+[SYSTEM] {"status": "ok", "extension": "postgres_changes"}
+Suscripcion PostgreSQL confirmada: True
+[PASS] ISO-03 - Suscripcion general al esquema public
+[{"id": 74307548, "event": "*", "schema": "public"}]
+[EVENTO REALTIME] {"schema": "public", "table": "posts", "operation": "INSERT"}
+[PASS] ISO-04 - Control positivo inicial: INSERT posts
+{"receiver": "B", "table": "posts", "operation": "INSERT", "record": {"id": "fc59152b-389f-473c-9595-2ff71ae5b6ba", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Isolation-406e923fdd624f759c6ad205e60b0208", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-04T00:01:02.713236+00:00", "updated_at": "2026-12-04T00:01:02.713236+00:00"}, "latency_ms": 630.644}
+[PASS] ISO-05 - Modificacion temporal de profiles
+[PASS] ISO-06 - Ausencia de eventos de tablas privadas
+{"observation_seconds": 10, "observed_events": 0, "unexpected_private_events": []}
+[EVENTO REALTIME] {"schema": "public", "table": "posts", "operation": "UPDATE"}
+[PASS] ISO-07 - Control positivo posterior: UPDATE posts
+{"receiver": "B", "table": "posts", "operation": "UPDATE", "record": {"id": "fc59152b-389f-473c-9595-2ff71ae5b6ba", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Isolation-406e923fdd624f759c6ad205e60b0208-updated", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-04T00:01:02.713236+00:00", "updated_at": "2026-12-04T00:01:14.093747+00:00"}, "latency_ms": 744.733}
+ERROR: UnboundLocalError
+
+=================================================================
+RESUMEN DE AISLAMIENTO REALTIME
+=================================================================
+[
+  {
+    "test": "ISO-01",
+    "description": "Autenticacion de dos usuarios",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-02",
+    "description": "Conexion WebSocket autenticada",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-03",
+    "description": "Suscripcion general al esquema public",
+    "result": "PASS",
+    "detail": [
+      {
+        "id": 74307548,
+        "event": "*",
+        "schema": "public"
+      }
+    ]
+  },
+  {
+    "test": "ISO-04",
+    "description": "Control positivo inicial: INSERT posts",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "INSERT",
+      "record": {
+        "id": "fc59152b-389f-473c-9595-2ff71ae5b6ba",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Isolation-406e923fdd624f759c6ad205e60b0208",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-04T00:01:02.713236+00:00",
+        "updated_at": "2026-12-04T00:01:02.713236+00:00"
+      },
+      "latency_ms": 630.644
+    }
+  },
+  {
+    "test": "ISO-05",
+    "description": "Modificacion temporal de profiles",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "ISO-06",
+    "description": "Ausencia de eventos de tablas privadas",
+    "result": "PASS",
+    "detail": {
+      "observation_seconds": 10,
+      "observed_events": 0,
+      "unexpected_private_events": []
+    }
+  },
+  {
+    "test": "ISO-07",
+    "description": "Control positivo posterior: UPDATE posts",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "UPDATE",
+      "record": {
+        "id": "fc59152b-389f-473c-9595-2ff71ae5b6ba",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Isolation-406e923fdd624f759c6ad205e60b0208-updated",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-04T00:01:02.713236+00:00",
+        "updated_at": "2026-12-04T00:01:14.093747+00:00"
+      },
+      "latency_ms": 744.733
+    }
+  }
+]
+
+Pruebas esperadas: 9
+Pruebas ejecutadas: 7
+Pruebas aprobadas: 7
+Pruebas fallidas: 0
+Pruebas pendientes: 2
+Validacion: False
+=================================================================

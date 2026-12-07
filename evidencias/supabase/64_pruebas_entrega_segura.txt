@@ -1,0 +1,414 @@
+=================================================================
+UPSGlam - Seguridad de entrega de imagenes
+=================================================================
+Fecha UTC: 2026-12-03T22:54:16.396468+00:00
+[PASS] SEC-01 - Autenticacion de A
+[PASS] SEC-02 - Autenticacion de B
+[PASS] SEC-03 - RPC autoriza resultado propio de A
+{"http_status": 200}
+[PASS] SEC-04 - RPC autoriza resultado propio de B
+{"http_status": 200}
+[PASS] SEC-05 - RPC rechaza resultado privado ajeno
+{"http_status": 200}
+[PASS] SEC-06 - RPC rechaza procesamiento inexistente
+{"http_status": 200}
+[PASS] SEC-07 - RPC rechaza usuario inexistente
+{"http_status": 200}
+[PASS] SEC-08 - Cliente autenticado no ejecuta RPC
+{"http_status": 403}
+[PASS] SEC-09 - Cliente anonimo no ejecuta RPC
+{"http_status": 401}
+[PASS] SEC-10 - A no descarga directamente su resultado
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+[PASS] SEC-11 - B no descarga directamente su resultado
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+[PASS] SEC-12 - A no descarga resultado de B
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+[PASS] SEC-13 - B no descarga resultado de A
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+[PASS] SEC-14 - A conserva acceso a su original
+{"normal": {"status": 200, "bytes": 47481, "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c", "cache": "HIT", "error": null}, "fresh": {"status": 200, "bytes": 47481, "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c", "cache": "HIT", "error": null}}
+[PASS] SEC-15 - B conserva acceso a su original
+{"normal": {"status": 200, "bytes": 47481, "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c", "cache": "HIT", "error": null}, "fresh": {"status": 200, "bytes": 47481, "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c", "cache": "HIT", "error": null}}
+[PASS] SEC-16 - Servidor descarga resultado de A
+{"normal": {"status": 200, "bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296", "cache": "HIT", "error": null}, "fresh": {"status": 200, "bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296", "cache": "HIT", "error": null}}
+[PASS] SEC-17 - Servidor descarga resultado de B
+{"normal": {"status": 200, "bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a", "cache": "HIT", "error": null}, "fresh": {"status": 200, "bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a", "cache": "HIT", "error": null}}
+[PASS] SEC-18 - RPC autoriza resultado publicado
+{"http_status": 200}
+[PASS] SEC-19 - Storage bloquea resultado publicado
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+[PASS] SEC-20 - RPC revoca acceso inmediatamente
+{"http_status": 200}
+[PASS] SEC-21 - Antigua ruta HTTP permanece bloqueada
+{"normal": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}, "fresh": {"status": 400, "bytes": 88, "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c", "cache": "BYPASS", "error": {"statusCode": "404", "error": "not_found", "message": "Object not found", "code": "NoSuchKey"}}}
+
+Limpieza correcta: True
+
+=================================================================
+RESUMEN DE SEGURIDAD
+=================================================================
+[
+  {
+    "test": "SEC-01",
+    "description": "Autenticacion de A",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "SEC-02",
+    "description": "Autenticacion de B",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "SEC-03",
+    "description": "RPC autoriza resultado propio de A",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-04",
+    "description": "RPC autoriza resultado propio de B",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-05",
+    "description": "RPC rechaza resultado privado ajeno",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-06",
+    "description": "RPC rechaza procesamiento inexistente",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-07",
+    "description": "RPC rechaza usuario inexistente",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-08",
+    "description": "Cliente autenticado no ejecuta RPC",
+    "result": "PASS",
+    "detail": {
+      "http_status": 403
+    }
+  },
+  {
+    "test": "SEC-09",
+    "description": "Cliente anonimo no ejecuta RPC",
+    "result": "PASS",
+    "detail": {
+      "http_status": 401
+    }
+  },
+  {
+    "test": "SEC-10",
+    "description": "A no descarga directamente su resultado",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  },
+  {
+    "test": "SEC-11",
+    "description": "B no descarga directamente su resultado",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  },
+  {
+    "test": "SEC-12",
+    "description": "A no descarga resultado de B",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  },
+  {
+    "test": "SEC-13",
+    "description": "B no descarga resultado de A",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  },
+  {
+    "test": "SEC-14",
+    "description": "A conserva acceso a su original",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 200,
+        "bytes": 47481,
+        "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c",
+        "cache": "HIT",
+        "error": null
+      },
+      "fresh": {
+        "status": 200,
+        "bytes": 47481,
+        "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c",
+        "cache": "HIT",
+        "error": null
+      }
+    }
+  },
+  {
+    "test": "SEC-15",
+    "description": "B conserva acceso a su original",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 200,
+        "bytes": 47481,
+        "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c",
+        "cache": "HIT",
+        "error": null
+      },
+      "fresh": {
+        "status": 200,
+        "bytes": 47481,
+        "sha256": "b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c",
+        "cache": "HIT",
+        "error": null
+      }
+    }
+  },
+  {
+    "test": "SEC-16",
+    "description": "Servidor descarga resultado de A",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 200,
+        "bytes": 416007,
+        "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+        "cache": "HIT",
+        "error": null
+      },
+      "fresh": {
+        "status": 200,
+        "bytes": 416007,
+        "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+        "cache": "HIT",
+        "error": null
+      }
+    }
+  },
+  {
+    "test": "SEC-17",
+    "description": "Servidor descarga resultado de B",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 200,
+        "bytes": 466143,
+        "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a",
+        "cache": "HIT",
+        "error": null
+      },
+      "fresh": {
+        "status": 200,
+        "bytes": 466143,
+        "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a",
+        "cache": "HIT",
+        "error": null
+      }
+    }
+  },
+  {
+    "test": "SEC-18",
+    "description": "RPC autoriza resultado publicado",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-19",
+    "description": "Storage bloquea resultado publicado",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  },
+  {
+    "test": "SEC-20",
+    "description": "RPC revoca acceso inmediatamente",
+    "result": "PASS",
+    "detail": {
+      "http_status": 200
+    }
+  },
+  {
+    "test": "SEC-21",
+    "description": "Antigua ruta HTTP permanece bloqueada",
+    "result": "PASS",
+    "detail": {
+      "normal": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      },
+      "fresh": {
+        "status": 400,
+        "bytes": 88,
+        "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+        "cache": "BYPASS",
+        "error": {
+          "statusCode": "404",
+          "error": "not_found",
+          "message": "Object not found",
+          "code": "NoSuchKey"
+        }
+      }
+    }
+  }
+]
+
+Pruebas esperadas: 21
+Pruebas ejecutadas: 21
+Pruebas aprobadas: 21
+Pruebas fallidas: 0
+Limpieza correcta: True
+Validacion: True
+=================================================================

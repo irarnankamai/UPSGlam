@@ -1,0 +1,538 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.3.5, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /workspace
+plugins: platformdirs-4.12.4, anyio-4.16.0
+collecting ... collected 21 items
+
+tests/test_rest_api.py::test_valid_filters[mean] {
+  "request_id": "cb0d5558-39b7-45c9-b326-5063b6f9df1e",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "mean",
+  "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549",
+  "reference_match": true,
+  "metrics": {
+    "filter": "mean",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 1.7532800436019897,
+    "processing_ms": 78.72298099937325,
+    "status": "SUCCESS"
+  },
+  "http_ms": 146.36199699998542
+}
+PASSED
+tests/test_rest_api.py::test_valid_filters[sharpen] {
+  "request_id": "8edee0df-1d56-4136-8997-c0ba1a52e4e0",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "sharpen",
+  "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507",
+  "reference_match": true,
+  "metrics": {
+    "filter": "sharpen",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 1.8993279933929443,
+    "processing_ms": 61.8289759995605,
+    "status": "SUCCESS"
+  },
+  "http_ms": 95.42258600049536
+}
+PASSED
+tests/test_rest_api.py::test_valid_filters[laplacian] {
+  "request_id": "c2028a64-bdac-48e1-bb04-4b344b0dcdc8",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "laplacian",
+  "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9",
+  "reference_match": true,
+  "metrics": {
+    "filter": "laplacian",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 1.9666880369186401,
+    "processing_ms": 63.21201500031748,
+    "status": "SUCCESS"
+  },
+  "http_ms": 96.29960200072674
+}
+PASSED
+tests/test_rest_api.py::test_valid_filters[gaussian] {
+  "request_id": "b4186108-9113-4df3-afa3-cbb880abcce6",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "gaussian",
+  "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+  "reference_match": true,
+  "metrics": {
+    "filter": "gaussian",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 2.0670080184936523,
+    "processing_ms": 79.68363899999531,
+    "status": "SUCCESS"
+  },
+  "http_ms": 110.77555999963806
+}
+PASSED
+tests/test_rest_api.py::test_valid_filters[sepia] {
+  "request_id": "4758e9d4-126f-4d93-b573-b392d507d5fc",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "sepia",
+  "sha256": "97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa",
+  "reference_match": true,
+  "metrics": {
+    "filter": "sepia",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 2.0108799934387207,
+    "processing_ms": 67.05183400026726,
+    "status": "SUCCESS"
+  },
+  "http_ms": 96.29492900057812
+}
+PASSED
+tests/test_rest_api.py::test_valid_filters[ups] {
+  "request_id": "469b1461-095a-40e6-91eb-3f192291fef4",
+  "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+  "filter": "ups",
+  "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a",
+  "reference_match": true,
+  "metrics": {
+    "filter": "ups",
+    "width": 415,
+    "height": 739,
+    "block": [
+      16,
+      16,
+      1
+    ],
+    "grid": [
+      26,
+      47,
+      1
+    ],
+    "total_threads": 312832,
+    "kernel_ms": 0.5724160075187683,
+    "processing_ms": 73.62562400066963,
+    "status": "SUCCESS",
+    "logo_width": 103,
+    "logo_height": 31,
+    "offset_x": 304,
+    "offset_y": 700,
+    "opacity": 0.85
+  },
+  "http_ms": 103.0669729998408
+}
+PASSED
+tests/test_rest_api.py::test_missing_key PASSED
+tests/test_rest_api.py::test_invalid_key PASSED
+tests/test_rest_api.py::test_invalid_filter PASSED
+tests/test_rest_api.py::test_empty_image PASSED
+tests/test_rest_api.py::test_corrupted_image PASSED
+tests/test_rest_api.py::test_unsupported_format PASSED
+tests/test_rest_api.py::test_invalid_uuid PASSED
+tests/test_rest_api.py::test_invalid_opacity PASSED
+tests/test_rest_api.py::test_invalid_logo_width PASSED
+tests/test_rest_api.py::test_incompatible_parameter PASSED
+tests/test_rest_api.py::test_file_too_large PASSED
+tests/test_rest_api.py::test_request_too_large PASSED
+tests/test_rest_api.py::test_concurrent_requests [
+  {
+    "request_id": "db3323ff-95d7-4691-a961-0838f3be8d9c",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "mean",
+    "http_status": 200,
+    "http_ms": 176.0084259994983,
+    "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549",
+    "reference_match": true,
+    "metrics": {
+      "filter": "mean",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.2056000232696533,
+      "processing_ms": 109.78023799998482,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "0e507000-8499-4293-bb83-b6ae9bc7bc1a",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "sharpen",
+    "http_status": 200,
+    "http_ms": 142.69160000003467,
+    "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507",
+    "reference_match": true,
+    "metrics": {
+      "filter": "sharpen",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.078399896621704,
+      "processing_ms": 74.92394699966098,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "c0db5397-0ba7-405e-b778-2c592efb6aa3",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "laplacian",
+    "http_status": 200,
+    "http_ms": 161.5652369991949,
+    "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9",
+    "reference_match": true,
+    "metrics": {
+      "filter": "laplacian",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.0948479175567627,
+      "processing_ms": 92.60454000013851,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "bcb23ba9-7acc-4b9a-bbf8-a635f5f43f02",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "gaussian",
+    "http_status": 200,
+    "http_ms": 197.81344000057288,
+    "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+    "reference_match": true,
+    "metrics": {
+      "filter": "gaussian",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.169248104095459,
+      "processing_ms": 130.56802500068443,
+      "status": "SUCCESS"
+    }
+  }
+]
+PASSED
+tests/test_rest_api.py::test_saturation [
+  {
+    "request_id": "22d94b98-0228-498b-854c-a8527d661ea5",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "mean",
+    "http_status": 429,
+    "http_ms": 203.18469099947833
+  },
+  {
+    "request_id": "1a0f7766-9fb3-4770-b5c9-29edb7c61182",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "sharpen",
+    "http_status": 200,
+    "http_ms": 267.32626399916626,
+    "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507",
+    "reference_match": true,
+    "metrics": {
+      "filter": "sharpen",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.151776075363159,
+      "processing_ms": 84.99647799999366,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "342cf47a-4680-4a5d-baf2-79d65b56db76",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "laplacian",
+    "http_status": 200,
+    "http_ms": 253.06420300057653,
+    "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9",
+    "reference_match": true,
+    "metrics": {
+      "filter": "laplacian",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.0863680839538574,
+      "processing_ms": 86.60456999950839,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "9f11cddd-1de1-4d3a-b38b-f03a44d66fbd",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "gaussian",
+    "http_status": 429,
+    "http_ms": 230.55462100001023
+  },
+  {
+    "request_id": "81abb422-30c7-425b-be0b-15a63e7937d4",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "sepia",
+    "http_status": 429,
+    "http_ms": 224.97438899972622
+  },
+  {
+    "request_id": "3510b1e4-1a29-44ef-9128-5d5e33293071",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "ups",
+    "http_status": 429,
+    "http_ms": 234.83063300045615
+  },
+  {
+    "request_id": "1059d737-e3a6-4830-94e3-b7bf2a5b46e4",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "mean",
+    "http_status": 200,
+    "http_ms": 239.61259400039125,
+    "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549",
+    "reference_match": true,
+    "metrics": {
+      "filter": "mean",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 1.8748480081558228,
+      "processing_ms": 103.02635400057625,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "623ea7b8-5ac8-41c7-818a-800ec7828ba6",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "sharpen",
+    "http_status": 429,
+    "http_ms": 203.0664579997392
+  },
+  {
+    "request_id": "718d83fa-894a-4b83-9daf-24a587de1859",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "laplacian",
+    "http_status": 200,
+    "http_ms": 318.4955760007142,
+    "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9",
+    "reference_match": true,
+    "metrics": {
+      "filter": "laplacian",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.1325440406799316,
+      "processing_ms": 74.71367600010126,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "6a63a462-7de2-4905-94c2-430a25dbe31e",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "gaussian",
+    "http_status": 429,
+    "http_ms": 231.70496099919546
+  },
+  {
+    "request_id": "c29f6a64-a630-4958-bb9f-90c54dbdc1bc",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "sepia",
+    "http_status": 429,
+    "http_ms": 229.8886050002693
+  },
+  {
+    "request_id": "aeae633a-257e-491f-9049-8746aafc5c15",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "ups",
+    "http_status": 429,
+    "http_ms": 215.6275219995223
+  },
+  {
+    "request_id": "5f729535-1bc1-486a-94b0-44b391e29441",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "mean",
+    "http_status": 200,
+    "http_ms": 290.00861999975314,
+    "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549",
+    "reference_match": true,
+    "metrics": {
+      "filter": "mean",
+      "width": 415,
+      "height": 739,
+      "block": [
+        16,
+        16,
+        1
+      ],
+      "grid": [
+        26,
+        47,
+        1
+      ],
+      "total_threads": 312832,
+      "kernel_ms": 2.0034239292144775,
+      "processing_ms": 90.06931200019608,
+      "status": "SUCCESS"
+    }
+  },
+  {
+    "request_id": "1f540a4e-551e-4aec-a9c9-9fd076a3f866",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "sharpen",
+    "http_status": 429,
+    "http_ms": 215.77416000036465
+  },
+  {
+    "request_id": "5efdfb78-10a8-469a-8f1e-eae587cc81d2",
+    "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3",
+    "filter": "laplacian",
+    "http_status": 429,
+    "http_ms": 218.2912859998396
+  },
+  {
+    "request_id": "d392b784-96fa-426c-844e-5797fd5d342e",
+    "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da",
+    "filter": "gaussian",
+    "http_status": 429,
+    "http_ms": 196.8629390003116
+  }
+]
+{
+  "total_requests": 16,
+  "successful": 5,
+  "rejected": 11,
+  "unexpected_errors": 0,
+  "saturation_observed": true
+}
+PASSED
+tests/test_rest_api.py::test_recovery PASSED
+
+--------- generated xml file: /workspace/assets/output/rest_tests.xml ----------
+============================== 21 passed in 1.98s ==============================

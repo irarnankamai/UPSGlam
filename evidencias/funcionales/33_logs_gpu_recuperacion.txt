@@ -1,0 +1,58 @@
+upsglam-compose-gpu  | 2026-12-05T00:16:35.642914383Z INFO:     127.0.0.1:50006 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:17:05.719022027Z INFO:     127.0.0.1:50002 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:17:35.815137110Z INFO:     127.0.0.1:41220 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:18:05.900331412Z INFO:     127.0.0.1:36724 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:18:35.987088654Z INFO:     127.0.0.1:52078 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:19:06.087467133Z INFO:     127.0.0.1:58576 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:19:36.174730418Z INFO:     127.0.0.1:35176 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:20:06.265946371Z INFO:     127.0.0.1:56104 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:20:36.353851953Z INFO:     127.0.0.1:59086 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:21:06.433286952Z INFO:     127.0.0.1:58478 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:21:36.496385370Z INFO:     127.0.0.1:47876 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:22:06.589285124Z INFO:     127.0.0.1:44594 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:22:36.687239655Z INFO:     127.0.0.1:55516 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:22:55.546198878Z INFO:     Shutting down
+upsglam-compose-gpu  | 2026-12-05T00:22:55.646824049Z INFO:     Waiting for application shutdown.
+upsglam-compose-gpu  | 2026-12-05T00:22:55.647398494Z {"timestamp": "2026-12-05T00:22:55.647074+00:00", "level": "INFO", "logger": "upsglam", "message": "Closing CUDA engine"}
+upsglam-compose-gpu  | 2026-12-05T00:22:55.826558088Z {"timestamp": "2026-12-05T00:22:55.826262+00:00", "level": "INFO", "logger": "upsglam", "message": "UPSGlam GPU Service stopped"}
+upsglam-compose-gpu  | 2026-12-05T00:22:55.826621412Z INFO:     Application shutdown complete.
+upsglam-compose-gpu  | 2026-12-05T00:22:55.826801737Z INFO:     Finished server process [1]
+upsglam-compose-gpu  | 2026-12-05T00:29:41.612465622Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:41.612494836Z ==========
+upsglam-compose-gpu  | 2026-12-05T00:29:41.612504500Z == CUDA ==
+upsglam-compose-gpu  | 2026-12-05T00:29:41.612586236Z ==========
+upsglam-compose-gpu  | 2026-12-05T00:29:41.615805433Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:41.615824235Z CUDA Version 12.8.1
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617090384Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617101412Z Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617780499Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617789399Z This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617791256Z By pulling and using the container, you accept the terms and conditions of this license:
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617792943Z https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617796215Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:41.617797451Z A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+upsglam-compose-gpu  | 2026-12-05T00:29:41.628022589Z 
+upsglam-compose-gpu  | 2026-12-05T00:29:42.039745828Z INFO:     Started server process [1]
+upsglam-compose-gpu  | 2026-12-05T00:29:42.039764008Z INFO:     Waiting for application startup.
+upsglam-compose-gpu  | 2026-12-05T00:29:42.039816328Z {"timestamp": "2026-12-05T00:29:42.039691+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+upsglam-compose-gpu  | 2026-12-05T00:29:42.284334703Z {"timestamp": "2026-12-05T00:29:42.284127+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+upsglam-compose-gpu  | 2026-12-05T00:29:42.284363458Z INFO:     Application startup complete.
+upsglam-compose-gpu  | 2026-12-05T00:29:42.284637000Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+upsglam-compose-gpu  | 2026-12-05T00:29:46.706478392Z INFO:     127.0.0.1:42758 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:30:13.375918875Z INFO:     172.18.0.3:42036 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:30:16.808235171Z INFO:     127.0.0.1:47306 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:30:46.899457633Z INFO:     127.0.0.1:38280 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:31:16.999719619Z INFO:     127.0.0.1:46426 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:31:47.084479930Z INFO:     127.0.0.1:59952 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:32:17.148683820Z INFO:     127.0.0.1:56768 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:32:47.244584296Z INFO:     127.0.0.1:57562 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:33:17.337521018Z INFO:     127.0.0.1:34068 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:33:47.417737791Z INFO:     127.0.0.1:53750 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:34:17.498035512Z INFO:     127.0.0.1:40440 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:34:26.744291716Z INFO:     172.18.0.3:33066 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:34:26.839180417Z {"timestamp": "2026-12-05T00:34:26.838915+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "fd54b2a4-ccae-4450-84ec-e7b5b069c406", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.281823992729187, "status": "SUCCESS", "processing_ms": 80.7161200000337, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T00:34:26.843924513Z INFO:     172.18.0.3:33076 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:34:47.594136233Z INFO:     127.0.0.1:52734 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:35:17.686439681Z INFO:     127.0.0.1:32836 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:35:47.756814196Z INFO:     127.0.0.1:35070 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T00:36:17.842211143Z INFO:     127.0.0.1:55846 - "GET /health HTTP/1.1" 200 OK

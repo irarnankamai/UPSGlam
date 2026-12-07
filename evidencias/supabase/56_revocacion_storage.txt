@@ -1,0 +1,61 @@
+=================================================================
+UPSGlam - Revocacion de acceso a Storage
+=================================================================
+Fecha UTC: 2026-12-03T22:13:06.496276+00:00
+[PASS] REV-01 - Imagen inicialmente privada
+[PASS] REV-02 - Publicacion creada
+[PASS] REV-03 - Descarga publicada correcta
+{
+  "http_status": 200,
+  "cache_bypass_requested": false,
+  "response_bytes": 416007,
+  "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+  "headers": {
+    "Content-Type": "image/png",
+    "Content-Length": "416007",
+    "Cache-Control": "private, no-cache",
+    "Age": null,
+    "CF-Cache-Status": "HIT",
+    "X-Cache": null,
+    "ETag": "\"e06d0359af3c5e9ebc9dcc2f10d5055f\"",
+    "Vary": "Authorization, apikey",
+    "Date": "Thu, 03 Dec 2026 22:12:57 GMT"
+  }
+}
+[PASS] REV-04 - Solicitud de eliminacion correcta
+
+Mediciones posteriores a la eliminacion:
+{"normal_request_start_s": 0.0, "normal_response_s": 0.546, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 0.546, "bypass_response_s": 1.041, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 2.043, "normal_response_s": 2.551, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 2.551, "bypass_response_s": 3.029, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 4.031, "normal_response_s": 4.564, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 4.564, "bypass_response_s": 4.942, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 5.943, "normal_response_s": 6.507, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 6.507, "bypass_response_s": 6.944, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 7.946, "normal_response_s": 8.458, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 8.458, "bypass_response_s": 8.851, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 9.853, "normal_response_s": 10.343, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 10.343, "bypass_response_s": 10.705, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 11.706, "normal_response_s": 12.261, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 12.261, "bypass_response_s": 12.66, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 13.661, "normal_response_s": 14.159, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 14.159, "bypass_response_s": 14.514, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 15.516, "normal_response_s": 16.052, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 16.052, "bypass_response_s": 16.445, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 17.446, "normal_response_s": 17.941, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 17.941, "bypass_response_s": 18.332, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 19.334, "normal_response_s": 19.839, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 19.839, "bypass_response_s": 20.222, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 21.224, "normal_response_s": 21.756, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 21.756, "bypass_response_s": 22.2, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 23.202, "normal_response_s": 23.736, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 23.736, "bypass_response_s": 24.392, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 25.394, "normal_response_s": 25.905, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 25.905, "bypass_response_s": 26.254, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 27.255, "normal_response_s": 27.8, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 27.8, "bypass_response_s": 28.174, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+{"normal_request_start_s": 29.175, "normal_response_s": 29.715, "normal_http": 200, "normal_cache": "HIT", "normal_image_received": true, "normal_denied": false, "bypass_request_start_s": 29.715, "bypass_response_s": 30.046, "bypass_http": 400, "bypass_cache": "BYPASS", "bypass_image_received": false, "bypass_denied": true}
+
+=================================================================
+RESUMEN DE REVOCACION
+=================================================================
+{
+  "samples": 16,
+  "immediate_normal_denied": false,
+  "immediate_bypass_denied": true,
+  "first_denied_normal_s": null,
+  "first_denied_bypass_s": 1.041,
+  "stable_revocation": false,
+  "all_requests_denied": false,
+  "publication_deleted": true,
+  "owner_access_preserved": true
+}
+
+Validacion estricta: False
+Limpieza correcta: True

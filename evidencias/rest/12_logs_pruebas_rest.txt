@@ -1,0 +1,216 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+{"timestamp": "2026-12-03T17:55:40.900399+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+{"timestamp": "2026-12-03T17:55:42.245624+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52812 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43038 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33890 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43414 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T17:57:15.399372+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "11111111-1111-4111-8111-111111111111", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 3.634335994720459, "status": "SUCCESS", "processing_ms": 92.1427749999566, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     172.17.0.1:47888 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54796 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51782 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47030 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56334 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T17:59:21.004352+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "33333333-3333-4333-8333-333333333333", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.5703679919242859, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 84.25794999993741, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+INFO:     172.17.0.1:50006 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42966 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59576 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40184 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48512 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:01:19.719193+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "44444444-4444-4444-8444-444444444444", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     172.17.0.1:59868 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:35228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59394 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35818 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33232 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48466 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34736 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59204 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58640 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56190 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36652 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58502 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40664 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39790 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33602 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39688 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:00.567070+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "b6f5d18f-f5d8-484b-a451-d4ed19eabb6f", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.9608319997787476, "status": "SUCCESS", "processing_ms": 84.40364399939426, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:35656 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:00.709795+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "de9fe4d8-09fa-47d5-8fee-941fccc00e00", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.6893759965896606, "status": "SUCCESS", "processing_ms": 70.04603299992596, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:35666 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:00.836847+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "e3674357-85f9-46af-b442-db06e8f8cb46", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.9833600521087646, "status": "SUCCESS", "processing_ms": 66.86416000047757, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:35682 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:00.987755+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "e0177f44-38c1-40af-a329-3f8fbe72d501", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.1136960983276367, "status": "SUCCESS", "processing_ms": 85.20323500033555, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:35684 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.113271+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "6206fd6b-027b-46a0-846a-05ebe0972abb", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "sepia", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8261760473251343, "status": "SUCCESS", "processing_ms": 75.07628700022906, "output_bytes": 434415, "sha256": "97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa"}}
+INFO:     127.0.0.1:35690 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.251059+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "477fe5b1-8ae4-4649-a2ee-4bba8a03358c", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.719871997833252, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 79.91678300004423, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+INFO:     127.0.0.1:35696 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.301371+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "e4454bed-c257-460e-8658-0012b4fe96d0", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     127.0.0.1:35712 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+{"timestamp": "2026-12-03T18:10:01.330596+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "8b39cfdf-f498-44ba-9946-da4e1d79e5f5", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     127.0.0.1:35718 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+{"timestamp": "2026-12-03T18:10:01.358404+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "7108ccca-18a2-4130-81ac-0a82a483d24e", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "invalid", "status": "REJECTED", "error_code": "INVALID_FILTER", "http_status": 422}}
+INFO:     127.0.0.1:35734 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:01.388574+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "1ec1ee27-a15b-4b78-bf62-3172edda5b2d", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "EMPTY_IMAGE", "http_status": 400}}
+INFO:     127.0.0.1:35736 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:01.453131+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "de0fd2df-0449-4f55-a7c4-301a88c07cfa", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "INVALID_IMAGE", "http_status": 400}}
+INFO:     127.0.0.1:35750 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:01.486282+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "ddf5f2a5-4ad3-469d-b6b6-4cedf2a8eac9", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "UNSUPPORTED_FORMAT", "http_status": 415}}
+INFO:     127.0.0.1:35754 - "POST /api/v1/process HTTP/1.1" 415 Unsupported Media Type
+INFO:     127.0.0.1:35764 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:01.548831+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "18e20702-5026-47f3-a0ee-eabf0742406e", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "ups", "status": "REJECTED", "error_code": "INVALID_OPACITY", "http_status": 422}}
+INFO:     127.0.0.1:35780 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:01.579923+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "ae2a94b2-3876-4d92-8d2b-948918d6f443", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "ups", "status": "REJECTED", "error_code": "INVALID_LOGO_WIDTH", "http_status": 422}}
+INFO:     127.0.0.1:35784 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:01.611091+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "f7f83a2a-cbd5-403f-a151-8956f7a77ad0", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "gaussian", "status": "REJECTED", "error_code": "INVALID_PARAMETERS", "http_status": 400}}
+INFO:     127.0.0.1:35796 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:01.695644+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "c7a6be17-a8ee-48b4-979e-5b044353115e", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "FILE_TOO_LARGE", "http_status": 413}}
+INFO:     127.0.0.1:35798 - "POST /api/v1/process HTTP/1.1" 413 Request Entity Too Large
+INFO:     127.0.0.1:35814 - "POST /api/v1/process HTTP/1.1" 413 Request Entity Too Large
+{"timestamp": "2026-12-03T18:10:01.885788+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "53ea7049-3c76-4aea-a3c3-1eb028249e19", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0847361087799072, "status": "SUCCESS", "processing_ms": 89.16447299998254, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:35830 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.893041+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "cac673eb-94c8-478d-89e6-2ccc8f97832e", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8632320165634155, "status": "SUCCESS", "processing_ms": 97.2631039994667, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:35820 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.898468+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "73f53364-9dbe-4f85-afa3-f3a011047686", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0847039222717285, "status": "SUCCESS", "processing_ms": 100.18775800017465, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:35832 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:01.924077+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "8789a99e-4456-4537-9152-678fc737de0c", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.2366399765014648, "status": "SUCCESS", "processing_ms": 115.74362400006066, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:35846 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:02.125047+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "d3f25468-44a2-46be-96b4-ffa9b1d220ed", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "gaussian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35874 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.127090+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "e8278191-2e87-4f08-b848-abbbc22f53cf", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "sepia", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35886 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.129392+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "3d786bfc-0cf4-4633-99c3-d3f68acc7117", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "ups", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35898 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.131217+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "b6b18390-42d7-4f67-bf1b-abb768ea5154", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "ups", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35914 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.141228+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "b6b63382-124c-416d-9546-8ef8a8e7126d", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "gaussian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35930 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.142043+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "50aa2212-4dc9-4b3e-96a0-d99b898b7749", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35936 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.142895+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "26d14976-11e1-4490-a94d-cf6add46bd52", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35948 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.145241+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "251d2a85-a4f5-4eee-93df-565264ca450a", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "sepia", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35958 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.154669+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "b4618e62-0376-4fb7-b804-f7160193b431", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "laplacian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35966 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.155500+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "e29e6a7e-248d-40ff-ac85-43c300acc7cc", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "sharpen", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35976 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.156288+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "c2f8207b-0061-4a5d-90c4-e4e96c5a5bf6", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "sharpen", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35980 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.157473+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "12d0634c-a462-441e-9ece-235a76fb6ed5", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "laplacian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:35994 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:02.166783+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "b977ddb6-634f-47e2-a28e-619d93f4f4b1", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.4072320461273193, "status": "SUCCESS", "processing_ms": 87.01872799974808, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:35850 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:02.191140+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "2c5c1e8f-e3d9-481d-989d-8b0024d9f19b", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.4582080841064453, "status": "SUCCESS", "processing_ms": 89.6991319996232, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:35866 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:02.208040+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "33544c0b-8c5c-4461-8805-062d899be6b7", "user_id": "0dd6e21b-1d56-440e-b70f-c8d0875a31bd", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.1236159801483154, "status": "SUCCESS", "processing_ms": 103.83209999963583, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:35868 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:02.224132+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "36b0277e-93b7-4ebe-b2fe-53e5119b3066", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.9340159893035889, "status": "SUCCESS", "processing_ms": 107.7105099993787, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:35872 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36002 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:02.370459+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "e3ea26b4-79e4-488d-9b8b-3a79fe8f1aac", "user_id": "3aef7558-8030-4d6e-8e64-2095524153ec", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8250240087509155, "status": "SUCCESS", "processing_ms": 77.54418300010002, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:36004 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50620 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44210 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:57.833094+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "cb0d5558-39b7-45c9-b326-5063b6f9df1e", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.7532800436019897, "status": "SUCCESS", "processing_ms": 78.72298099937325, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:38132 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:57.955317+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "8edee0df-1d56-4136-8997-c0ba1a52e4e0", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8993279933929443, "status": "SUCCESS", "processing_ms": 61.8289759995605, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:38140 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.070595+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "c2028a64-bdac-48e1-bb04-4b344b0dcdc8", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.9666880369186401, "status": "SUCCESS", "processing_ms": 63.21201500031748, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:38150 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.198196+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "b4186108-9113-4df3-afa3-cbb880abcce6", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0670080184936523, "status": "SUCCESS", "processing_ms": 79.68363899999531, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:38154 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.308401+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "4758e9d4-126f-4d93-b573-b392d507d5fc", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "sepia", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0108799934387207, "status": "SUCCESS", "processing_ms": 67.05183400026726, "output_bytes": 434415, "sha256": "97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa"}}
+INFO:     127.0.0.1:38164 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.424486+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "469b1461-095a-40e6-91eb-3f192291fef4", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.5724160075187683, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 73.62562400066963, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+INFO:     127.0.0.1:38174 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.470690+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "f9bf580b-27fb-495a-8188-c92e8dea31fb", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     127.0.0.1:38178 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+{"timestamp": "2026-12-03T18:10:58.495559+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "ac5544f5-d6ab-442d-8a7b-089d5775ef23", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     127.0.0.1:38186 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+{"timestamp": "2026-12-03T18:10:58.520843+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "cb3afb34-6623-43ec-a827-ebf861f7224d", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "invalid", "status": "REJECTED", "error_code": "INVALID_FILTER", "http_status": 422}}
+INFO:     127.0.0.1:38194 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:58.545799+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "c4878483-53cc-4706-b82a-03573b57b80b", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "EMPTY_IMAGE", "http_status": 400}}
+INFO:     127.0.0.1:38202 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:58.571649+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "aa016ac0-aa08-4654-9a34-7711455c7ebb", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "INVALID_IMAGE", "http_status": 400}}
+INFO:     127.0.0.1:38210 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:58.603734+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "4196c215-bfe6-4f82-b69f-c1a4682cfe2b", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "UNSUPPORTED_FORMAT", "http_status": 415}}
+INFO:     127.0.0.1:38222 - "POST /api/v1/process HTTP/1.1" 415 Unsupported Media Type
+INFO:     127.0.0.1:38232 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:58.660264+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "e1a0842f-c3fa-480e-b3ba-85552f677e47", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "ups", "status": "REJECTED", "error_code": "INVALID_OPACITY", "http_status": 422}}
+INFO:     127.0.0.1:38238 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:58.689545+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "7d9a744d-3689-437a-8136-3424a8b97191", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "ups", "status": "REJECTED", "error_code": "INVALID_LOGO_WIDTH", "http_status": 422}}
+INFO:     127.0.0.1:38244 - "POST /api/v1/process HTTP/1.1" 422 Unprocessable Entity
+{"timestamp": "2026-12-03T18:10:58.715576+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "a2d39a9f-cf2d-463e-9576-489e424f731f", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "gaussian", "status": "REJECTED", "error_code": "INVALID_PARAMETERS", "http_status": 400}}
+INFO:     127.0.0.1:38254 - "POST /api/v1/process HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-03T18:10:58.790891+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "ae5f10c7-50a5-490f-8ae1-9077563f278a", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "FILE_TOO_LARGE", "http_status": 413}}
+INFO:     127.0.0.1:38270 - "POST /api/v1/process HTTP/1.1" 413 Request Entity Too Large
+INFO:     127.0.0.1:38284 - "POST /api/v1/process HTTP/1.1" 413 Request Entity Too Large
+{"timestamp": "2026-12-03T18:10:58.973051+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "0e507000-8499-4293-bb83-b6ae9bc7bc1a", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.078399896621704, "status": "SUCCESS", "processing_ms": 74.92394699966098, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:38326 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:58.992507+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "c0db5397-0ba7-405e-b778-2c592efb6aa3", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0948479175567627, "status": "SUCCESS", "processing_ms": 92.60454000013851, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:38300 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.010006+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "db3323ff-95d7-4691-a961-0838f3be8d9c", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.2056000232696533, "status": "SUCCESS", "processing_ms": 109.78023799998482, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:38308 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.031194+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "bcb23ba9-7acc-4b9a-bbf8-a635f5f43f02", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.169248104095459, "status": "SUCCESS", "processing_ms": 130.56802500068443, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:38316 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.258825+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "d392b784-96fa-426c-844e-5797fd5d342e", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "gaussian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38380 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.265398+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "623ea7b8-5ac8-41c7-818a-800ec7828ba6", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "sharpen", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38386 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.270985+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "22d94b98-0228-498b-854c-a8527d661ea5", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38394 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.279989+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "5efdfb78-10a8-469a-8f1e-eae587cc81d2", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "laplacian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38406 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.282659+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "aeae633a-257e-491f-9049-8746aafc5c15", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "ups", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38418 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.284966+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "1f540a4e-551e-4aec-a9c9-9fd076a3f866", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "sharpen", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38430 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.287703+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "81abb422-30c7-425b-be0b-15a63e7937d4", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "sepia", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38440 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.289935+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "c29f6a64-a630-4958-bb9f-90c54dbdc1bc", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "sepia", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38456 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.293371+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "6a63a462-7de2-4905-94c2-430a25dbe31e", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "gaussian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38472 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.295035+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "9f11cddd-1de1-4d3a-b38b-f03a44d66fbd", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "gaussian", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38476 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.296697+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "3510b1e4-1a29-44ef-9128-5d5e33293071", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "ups", "status": "REJECTED", "error_code": "SERVICE_BUSY", "http_status": 429}}
+INFO:     127.0.0.1:38480 - "POST /api/v1/process HTTP/1.1" 429 Too Many Requests
+{"timestamp": "2026-12-03T18:10:59.296973+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "1059d737-e3a6-4830-94e3-b7bf2a5b46e4", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8748480081558228, "status": "SUCCESS", "processing_ms": 103.02635400057625, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:38330 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.307932+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "342cf47a-4680-4a5d-baf2-79d65b56db76", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0863680839538574, "status": "SUCCESS", "processing_ms": 86.60456999950839, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:38344 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.317633+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "1a0f7766-9fb3-4770-b5c9-29edb7c61182", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.151776075363159, "status": "SUCCESS", "processing_ms": 84.99647799999366, "output_bytes": 643234, "sha256": "1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507"}}
+INFO:     127.0.0.1:38360 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.347413+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "5f729535-1bc1-486a-94b0-44b391e29441", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.0034239292144775, "status": "SUCCESS", "processing_ms": 90.06931200019608, "output_bytes": 406877, "sha256": "36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549"}}
+INFO:     127.0.0.1:38368 - "POST /api/v1/process HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.377512+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "718d83fa-894a-4b83-9daf-24a587de1859", "user_id": "b7d812c0-d8fa-48d1-80ae-596db6257dc3", "filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.1325440406799316, "status": "SUCCESS", "processing_ms": 74.71367600010126, "output_bytes": 610247, "sha256": "b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9"}}
+INFO:     127.0.0.1:38482 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38494 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:10:59.525771+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "7eea0526-30b6-4eb1-bf95-32da008146b9", "user_id": "63ccd869-a1c4-4d35-a0e1-0b39f45e39da", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.1099839210510254, "status": "SUCCESS", "processing_ms": 74.20923100016807, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     127.0.0.1:38500 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55866 - "GET /health HTTP/1.1" 200 OK

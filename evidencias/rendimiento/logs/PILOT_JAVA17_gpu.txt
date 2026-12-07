@@ -1,0 +1,24 @@
+upsglam-compose-gpu  | 2026-12-05T01:08:53.614778810Z INFO:     127.0.0.1:54888 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:09:23.708105268Z INFO:     127.0.0.1:36526 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:09:24.829521806Z INFO:     172.18.0.3:45410 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:09:53.795472959Z INFO:     127.0.0.1:46922 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:10:23.876166643Z INFO:     127.0.0.1:33702 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:10:53.969354819Z INFO:     127.0.0.1:38220 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:11:24.050114142Z INFO:     127.0.0.1:59540 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:11:54.164271996Z INFO:     127.0.0.1:35642 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:12:24.243731079Z INFO:     127.0.0.1:34802 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:12:54.339177982Z INFO:     127.0.0.1:50220 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:13:24.444485003Z INFO:     127.0.0.1:42008 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:13:54.535270565Z INFO:     127.0.0.1:37896 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:14:24.638622177Z INFO:     127.0.0.1:42144 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:14:54.733839014Z INFO:     127.0.0.1:43006 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:15:24.820424140Z INFO:     127.0.0.1:47802 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:15:54.909107519Z INFO:     127.0.0.1:36422 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:16:25.001444821Z INFO:     127.0.0.1:38066 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:16:55.120872893Z INFO:     127.0.0.1:52126 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:24.615236436Z INFO:     172.18.0.3:48868 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:24.723087860Z {"timestamp": "2026-12-05T01:17:24.722684+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "ca22df56-3373-4198-afda-0d763f3244e5", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.464927911758423, "status": "SUCCESS", "processing_ms": 97.96104799988825, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T01:17:24.730184773Z INFO:     172.18.0.3:48872 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:25.205023075Z INFO:     127.0.0.1:37038 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:55.294799486Z INFO:     127.0.0.1:55950 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:18:25.390214173Z INFO:     127.0.0.1:41684 - "GET /health HTTP/1.1" 200 OK

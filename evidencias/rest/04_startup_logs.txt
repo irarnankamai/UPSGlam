@@ -1,0 +1,56 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+{"timestamp": "2026-12-03T17:17:48.318542+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+{"timestamp": "2026-12-03T17:17:49.984314+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:35192 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55654 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59782 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33788 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33788 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55206 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33794 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60320 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:54820 - "GET /api/v1/filters HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40470 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48414 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43200 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48564 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48564 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34198 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51096 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52960 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40792 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46186 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42296 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55926 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38946 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:42844 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:52968 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55602 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:45254 - "GET /api/v1/filters HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35694 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54320 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34668 - "GET /docs HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34668 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46494 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:57978 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46030 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50842 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+INFO:     172.17.0.1:40730 - "GET /api/v1/filters HTTP/1.1" 200 OK

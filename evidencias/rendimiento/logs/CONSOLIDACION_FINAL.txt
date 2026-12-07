@@ -1,0 +1,21 @@
+=================================================================
+UPSGlam - CONSOLIDACION EXPERIMENTAL
+=================================================================
+PILOT: 1/1 exitos, 0 rechazos, 0 errores
+E0_WARMUP: 3/3 exitos, 0 rechazos, 0 errores
+E1_LOW: 10/10 exitos, 0 rechazos, 0 errores
+E2_MODERATE: 20/20 exitos, 0 rechazos, 0 errores
+E3_HIGH: 19/40 exitos, 21 rechazos, 0 errores
+E4_STRESS: 17/80 exitos, 63 rechazos, 0 errores
+E5_RECOVERY: 5/5 exitos, 0 rechazos, 0 errores
+E6_REPEAT: 20/20 exitos, 0 rechazos, 0 errores
+-----------------------------------------------------------------
+intentos: 179
+exitos: 95
+rechazos_controlados: 84
+errores_inesperados: 0
+Identificadores unicos: 95
+Archivos consolidados: 5
+Graficas generadas: 11
+VALIDACION ESTADISTICA CORRECTA
+=================================================================

@@ -1,0 +1,37 @@
+﻿2026-12-05T02:02:29.6936896Z ARMED: waiting for E4 JTL (120 seconds maximum)
+2026-12-05T02:02:56.8983565Z E4 JTL detected
+2026-12-05T02:02:56.9336083Z CHECK elapsed=0,0s temp=50,0C vram=15,09% sample_age=0,9s
+2026-12-05T02:02:58.0819692Z CHECK elapsed=1,2s temp=50,0C vram=15,09% sample_age=2,1s
+2026-12-05T02:02:59.1331383Z CHECK elapsed=2,2s temp=50,0C vram=15,03% sample_age=1,1s
+2026-12-05T02:03:00.1953585Z CHECK elapsed=3,3s temp=50,0C vram=15,03% sample_age=2,2s
+2026-12-05T02:03:01.2539712Z CHECK elapsed=4,4s temp=50,0C vram=15,53% sample_age=1,3s
+2026-12-05T02:03:02.3053279Z CHECK elapsed=5,4s temp=50,0C vram=15,43% sample_age=0,3s
+2026-12-05T02:03:03.3588093Z CHECK elapsed=6,5s temp=50,0C vram=15,43% sample_age=1,4s
+2026-12-05T02:03:04.4142054Z CHECK elapsed=7,5s temp=50,0C vram=15,04% sample_age=0,4s
+2026-12-05T02:03:05.4894927Z CHECK elapsed=8,6s temp=50,0C vram=15,04% sample_age=1,5s
+2026-12-05T02:03:06.5508469Z CHECK elapsed=9,7s temp=50,0C vram=15,09% sample_age=0,5s
+2026-12-05T02:03:07.6126443Z CHECK elapsed=10,7s temp=50,0C vram=15,09% sample_age=1,6s
+2026-12-05T02:03:08.6750922Z CHECK elapsed=11,8s temp=50,0C vram=15,22% sample_age=0,7s
+2026-12-05T02:03:09.7344415Z CHECK elapsed=12,8s temp=50,0C vram=15,22% sample_age=1,7s
+2026-12-05T02:03:10.7885288Z CHECK elapsed=13,9s temp=50,0C vram=15,22% sample_age=0,8s
+2026-12-05T02:03:11.8443482Z CHECK elapsed=14,9s temp=50,0C vram=15,22% sample_age=1,8s
+2026-12-05T02:03:12.9087213Z CHECK elapsed=16,0s temp=50,0C vram=15,22% sample_age=0,9s
+2026-12-05T02:03:13.9622518Z CHECK elapsed=17,1s temp=50,0C vram=15,22% sample_age=1,9s
+2026-12-05T02:03:15.0131266Z CHECK elapsed=18,1s temp=50,0C vram=15,17% sample_age=1,0s
+2026-12-05T02:03:16.0632395Z CHECK elapsed=19,2s temp=50,0C vram=15,17% sample_age=2,0s
+2026-12-05T02:03:17.1170554Z CHECK elapsed=20,2s temp=50,0C vram=15,17% sample_age=1,1s
+2026-12-05T02:03:18.1656568Z CHECK elapsed=21,3s temp=50,0C vram=15,17% sample_age=2,1s
+2026-12-05T02:03:19.2150231Z CHECK elapsed=22,3s temp=50,0C vram=15,15% sample_age=1,2s
+2026-12-05T02:03:20.2673019Z CHECK elapsed=23,4s temp=50,0C vram=15,15% sample_age=2,2s
+2026-12-05T02:03:21.3129522Z CHECK elapsed=24,4s temp=50,0C vram=15,15% sample_age=1,2s
+2026-12-05T02:03:22.3594302Z CHECK elapsed=25,5s temp=50,0C vram=15,15% sample_age=0,3s
+2026-12-05T02:03:23.4015664Z CHECK elapsed=26,5s temp=50,0C vram=15,15% sample_age=1,3s
+2026-12-05T02:03:24.4577949Z CHECK elapsed=27,6s temp=50,0C vram=15,28% sample_age=0,4s
+2026-12-05T02:03:25.5125441Z CHECK elapsed=28,6s temp=50,0C vram=15,28% sample_age=1,4s
+2026-12-05T02:03:26.5836991Z CHECK elapsed=29,7s temp=50,0C vram=15,21% sample_age=0,5s
+2026-12-05T02:03:27.6414151Z CHECK elapsed=30,7s temp=50,0C vram=15,21% sample_age=1,5s
+2026-12-05T02:03:28.6943197Z CHECK elapsed=31,8s temp=50,0C vram=15,20% sample_age=0,6s
+2026-12-05T02:03:29.7663978Z CHECK elapsed=32,9s temp=50,0C vram=15,20% sample_age=1,7s
+2026-12-05T02:03:30.8393312Z CHECK elapsed=33,9s temp=50,0C vram=15,20% sample_age=0,7s
+2026-12-05T02:03:31.8951832Z CHECK elapsed=35,0s temp=50,0C vram=15,20% sample_age=1,8s
+2026-12-05T02:03:32.9592557Z RUNNER_SUMMARY_CREATED

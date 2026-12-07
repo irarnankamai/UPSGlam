@@ -1,0 +1,243 @@
+=================================================================
+UPSGlam - Pruebas Supabase Realtime
+Version corregida - UUID generados por PostgreSQL
+=================================================================
+Fecha UTC: 2026-12-03T23:21:46.755926+00:00
+Identidades verificadas: True
+[PASS] RT-01 - Conexion WebSocket de A
+[PASS] RT-02 - Conexion WebSocket de B
+[PASS] RT-03 - Suscripcion autenticada de A
+["comments", "likes", "posts"]
+[PASS] RT-04 - Suscripcion autenticada de B
+["comments", "likes", "posts"]
+Publicacion generada por PostgreSQL: 90bf5385-504e-43f0-a20d-6731baa8e3ea
+[PASS] RT-05 - B recibe nueva publicacion de A
+{"receiver": "B", "table": "posts", "operation": "INSERT", "record": {"id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Realtime-c19efdc5eae24bdfb78c50043dd5985c", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-03T23:21:37.766781+00:00", "updated_at": "2026-12-03T23:21:37.766781+00:00"}, "latency_ms": 994.097}
+[PASS] RT-06 - B recibe publicacion actualizada
+{"receiver": "B", "table": "posts", "operation": "UPDATE", "record": {"id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c", "caption": "Realtime-c19efdc5eae24bdfb78c50043dd5985c-actualizada", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "created_at": "2026-12-03T23:21:37.766781+00:00", "updated_at": "2026-12-03T23:21:38.744011+00:00"}, "latency_ms": 551.128}
+[PASS] RT-07 - A recibe like de B
+{"receiver": "A", "table": "likes", "operation": "INSERT", "record": {"post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "created_at": "2026-12-03T23:21:39.320436+00:00"}, "latency_ms": 549.453}
+[PASS] RT-08 - A recibe eliminacion de like
+{"receiver": "A", "table": "likes", "operation": "DELETE", "record": {"post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759"}, "latency_ms": 544.036}
+Comentario generado por PostgreSQL: 32dcc3a8-0a58-428a-946b-5ddb8bd06c4d
+[PASS] RT-09 - A recibe comentario de B
+{"receiver": "A", "table": "comments", "operation": "INSERT", "record": {"id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d", "content": "Comentario de prueba Realtime", "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "created_at": "2026-12-03T23:21:40.340266+00:00", "updated_at": "2026-12-03T23:21:40.340266+00:00"}, "latency_ms": 549.169}
+[PASS] RT-10 - A recibe comentario actualizado
+{"receiver": "A", "table": "comments", "operation": "UPDATE", "record": {"id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d", "content": "Comentario de prueba Realtime actualizado", "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea", "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759", "created_at": "2026-12-03T23:21:40.340266+00:00", "updated_at": "2026-12-03T23:21:40.848495+00:00"}, "latency_ms": 546.708}
+[PASS] RT-11 - A recibe eliminacion de comentario
+{"receiver": "A", "table": "comments", "operation": "DELETE", "record": {"id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d"}, "latency_ms": 558.384}
+[PASS] RT-12 - B recibe eliminacion de publicacion
+{"receiver": "B", "table": "posts", "operation": "DELETE", "record": {"id": "90bf5385-504e-43f0-a20d-6731baa8e3ea"}, "latency_ms": 545.042}
+[PASS] RT-13 - Suscripciones limitadas a tablas sociales
+{"tables_A": ["comments", "likes", "posts"], "tables_B": ["comments", "likes", "posts"], "unexpected": [], "scope": "subscription_scope"}
+[PASS] RT-14 - Limpieza y conservacion de registros
+{"social_clean": true, "records_preserved": true}
+
+=================================================================
+RESUMEN DE PRUEBAS REALTIME
+=================================================================
+[
+  {
+    "test": "RT-01",
+    "description": "Conexion WebSocket de A",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "RT-02",
+    "description": "Conexion WebSocket de B",
+    "result": "PASS",
+    "detail": null
+  },
+  {
+    "test": "RT-03",
+    "description": "Suscripcion autenticada de A",
+    "result": "PASS",
+    "detail": [
+      "comments",
+      "likes",
+      "posts"
+    ]
+  },
+  {
+    "test": "RT-04",
+    "description": "Suscripcion autenticada de B",
+    "result": "PASS",
+    "detail": [
+      "comments",
+      "likes",
+      "posts"
+    ]
+  },
+  {
+    "test": "RT-05",
+    "description": "B recibe nueva publicacion de A",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "INSERT",
+      "record": {
+        "id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Realtime-c19efdc5eae24bdfb78c50043dd5985c",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-03T23:21:37.766781+00:00",
+        "updated_at": "2026-12-03T23:21:37.766781+00:00"
+      },
+      "latency_ms": 994.097
+    }
+  },
+  {
+    "test": "RT-06",
+    "description": "B recibe publicacion actualizada",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "UPDATE",
+      "record": {
+        "id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "job_id": "960aaf5e-24eb-4e3a-bd33-e2c8f5a0596c",
+        "caption": "Realtime-c19efdc5eae24bdfb78c50043dd5985c-actualizada",
+        "user_id": "431d9f46-6039-4099-b16f-f53f57d99987",
+        "created_at": "2026-12-03T23:21:37.766781+00:00",
+        "updated_at": "2026-12-03T23:21:38.744011+00:00"
+      },
+      "latency_ms": 551.128
+    }
+  },
+  {
+    "test": "RT-07",
+    "description": "A recibe like de B",
+    "result": "PASS",
+    "detail": {
+      "receiver": "A",
+      "table": "likes",
+      "operation": "INSERT",
+      "record": {
+        "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759",
+        "created_at": "2026-12-03T23:21:39.320436+00:00"
+      },
+      "latency_ms": 549.453
+    }
+  },
+  {
+    "test": "RT-08",
+    "description": "A recibe eliminacion de like",
+    "result": "PASS",
+    "detail": {
+      "receiver": "A",
+      "table": "likes",
+      "operation": "DELETE",
+      "record": {
+        "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759"
+      },
+      "latency_ms": 544.036
+    }
+  },
+  {
+    "test": "RT-09",
+    "description": "A recibe comentario de B",
+    "result": "PASS",
+    "detail": {
+      "receiver": "A",
+      "table": "comments",
+      "operation": "INSERT",
+      "record": {
+        "id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d",
+        "content": "Comentario de prueba Realtime",
+        "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759",
+        "created_at": "2026-12-03T23:21:40.340266+00:00",
+        "updated_at": "2026-12-03T23:21:40.340266+00:00"
+      },
+      "latency_ms": 549.169
+    }
+  },
+  {
+    "test": "RT-10",
+    "description": "A recibe comentario actualizado",
+    "result": "PASS",
+    "detail": {
+      "receiver": "A",
+      "table": "comments",
+      "operation": "UPDATE",
+      "record": {
+        "id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d",
+        "content": "Comentario de prueba Realtime actualizado",
+        "post_id": "90bf5385-504e-43f0-a20d-6731baa8e3ea",
+        "user_id": "7a19f001-84b8-4bb1-bc8f-91b1d6f06759",
+        "created_at": "2026-12-03T23:21:40.340266+00:00",
+        "updated_at": "2026-12-03T23:21:40.848495+00:00"
+      },
+      "latency_ms": 546.708
+    }
+  },
+  {
+    "test": "RT-11",
+    "description": "A recibe eliminacion de comentario",
+    "result": "PASS",
+    "detail": {
+      "receiver": "A",
+      "table": "comments",
+      "operation": "DELETE",
+      "record": {
+        "id": "32dcc3a8-0a58-428a-946b-5ddb8bd06c4d"
+      },
+      "latency_ms": 558.384
+    }
+  },
+  {
+    "test": "RT-12",
+    "description": "B recibe eliminacion de publicacion",
+    "result": "PASS",
+    "detail": {
+      "receiver": "B",
+      "table": "posts",
+      "operation": "DELETE",
+      "record": {
+        "id": "90bf5385-504e-43f0-a20d-6731baa8e3ea"
+      },
+      "latency_ms": 545.042
+    }
+  },
+  {
+    "test": "RT-13",
+    "description": "Suscripciones limitadas a tablas sociales",
+    "result": "PASS",
+    "detail": {
+      "tables_A": [
+        "comments",
+        "likes",
+        "posts"
+      ],
+      "tables_B": [
+        "comments",
+        "likes",
+        "posts"
+      ],
+      "unexpected": [],
+      "scope": "subscription_scope"
+    }
+  },
+  {
+    "test": "RT-14",
+    "description": "Limpieza y conservacion de registros",
+    "result": "PASS",
+    "detail": {
+      "social_clean": true,
+      "records_preserved": true
+    }
+  }
+]
+
+Pruebas esperadas: 14
+Pruebas ejecutadas: 14
+Pruebas aprobadas: 14
+Pruebas fallidas: 0
+Pruebas pendientes: 0
+Validacion: True
+=================================================================

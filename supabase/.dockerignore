@@ -1,0 +1,5 @@
+**
+
+!Dockerfile.tests
+!requirements-test.txt
+!.dockerignore

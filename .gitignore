@@ -1,0 +1,73 @@
+
+# Credenciales y variables de entorno
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credenciales privadas
+*.pem
+*.key
+*.p12
+*.jks
+credentials.json
+secrets.json
+key.properties
+
+# Java
+**/target/
+
+# Python
+**/__pycache__/
+*.pyc
+**/.venv/
+**/venv/
+**/.pytest_cache/
+
+# Flutter y Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/local.properties
+mobile-flutter/config/app_config.json
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# Datos temporales de pruebas Supabase
+supabase/seeds/storage_fixture.json
+
+# Configuracion privada de Apache JMeter
+tests/jmeter/data/*.local.properties
+tests/jmeter/data/*.local.json
+tests/jmeter/data/*.local.csv
+tests/jmeter/data/tokens.json
+tests/jmeter/data/credentials.csv
+tests/jmeter/data/runtime/
+
+# Archivos temporales de JMeter
+jmeter.log
+jmeter-server.log
+*.hprof
+hs_err_pid*.log
+
+# Archivos binarios de distribucion
+# Los APK se publican mediante GitHub Releases
+/releases/*.apk
+
+
+
+# Registros experimentales de JMeter
+!/evidencias/rendimiento/logs/*.log
+
+
+# Registro general de Android conservado localmente
+/evidencias/entrega/15_apk_logcat.txt

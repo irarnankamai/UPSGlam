@@ -1,0 +1,152 @@
+=================================================================
+UPSGlam - Seguridad de Storage y RLS
+=================================================================
+Fecha UTC: 2026-12-03T21:45:29.412582+00:00
+Identidades verificadas: True
+
+[PASS] ST-01 - Usuario A descarga su imagen original | HTTP: 200
+[PASS] ST-02 - Usuario B descarga su imagen original | HTTP: 200
+[PASS] ST-03 - Usuario A descarga su resultado | HTTP: 200
+[PASS] ST-04 - Usuario B descarga su resultado | HTTP: 200
+[PASS] ST-05 - Usuario A no descarga original de B | HTTP: 400
+[PASS] ST-06 - Usuario B no descarga original de A | HTTP: 400
+[PASS] ST-07 - Usuario A no descarga resultado privado de B | HTTP: 400
+[PASS] ST-08 - Usuario B no descarga resultado privado de A | HTTP: 400
+[PASS] ST-09 - Usuario anonimo no descarga original | HTTP: 400
+[PASS] ST-10 - Usuario anonimo no descarga resultado | HTTP: 400
+[PASS] ST-11 - Insercion directa de archivo rechazada | HTTP: 400
+[PASS] ST-12 - Actualizacion directa de archivo rechazada | HTTP: 400
+[PASS] ST-13 - Eliminacion directa rechazada y archivo conservado | HTTP: 200
+[PASS] ST-14 - Integridad SHA256 del original A | HTTP: 200
+[PASS] ST-15 - Integridad SHA256 del original B | HTTP: 200
+[PASS] ST-16 - Integridad SHA256 del resultado A | HTTP: 200
+[PASS] ST-17 - Integridad SHA256 del resultado B | HTTP: 200
+[PASS] ST-18 - Usuario A consulta solamente su historial | HTTP: 200
+[PASS] ST-19 - Usuario B consulta solamente su historial | HTTP: 200
+
+=================================================================
+RESUMEN DE PRUEBAS STORAGE Y RLS
+=================================================================
+[
+  {
+    "test": "ST-01",
+    "description": "Usuario A descarga su imagen original",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-02",
+    "description": "Usuario B descarga su imagen original",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-03",
+    "description": "Usuario A descarga su resultado",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-04",
+    "description": "Usuario B descarga su resultado",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-05",
+    "description": "Usuario A no descarga original de B",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-06",
+    "description": "Usuario B no descarga original de A",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-07",
+    "description": "Usuario A no descarga resultado privado de B",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-08",
+    "description": "Usuario B no descarga resultado privado de A",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-09",
+    "description": "Usuario anonimo no descarga original",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-10",
+    "description": "Usuario anonimo no descarga resultado",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-11",
+    "description": "Insercion directa de archivo rechazada",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-12",
+    "description": "Actualizacion directa de archivo rechazada",
+    "http_status": 400,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-13",
+    "description": "Eliminacion directa rechazada y archivo conservado",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-14",
+    "description": "Integridad SHA256 del original A",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-15",
+    "description": "Integridad SHA256 del original B",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-16",
+    "description": "Integridad SHA256 del resultado A",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-17",
+    "description": "Integridad SHA256 del resultado B",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-18",
+    "description": "Usuario A consulta solamente su historial",
+    "http_status": 200,
+    "result": "PASS"
+  },
+  {
+    "test": "ST-19",
+    "description": "Usuario B consulta solamente su historial",
+    "http_status": 200,
+    "result": "PASS"
+  }
+]
+
+Pruebas esperadas: 19
+Pruebas ejecutadas: 19
+Pruebas aprobadas: 19
+Pruebas fallidas: 0
+Validacion: True
+=================================================================

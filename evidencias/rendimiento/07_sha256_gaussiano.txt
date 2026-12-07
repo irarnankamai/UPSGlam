@@ -1,0 +1,3 @@
+SHA256 hash de gpu-service\assets\output\04_gaussian.png:
+80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+CertUtil: -hashfile comando completado correctamente.

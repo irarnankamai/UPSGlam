@@ -1,0 +1,70 @@
+UPSGlam - Procesamiento HTTP real 2026-12-04T23:56:26.735187+00:00
+{"test": "PROC-01", "description": "Login A", "result": "PASS", "detail": {"http": 200}}
+{"test": "PROC-02", "description": "Login B", "result": "PASS", "detail": {"http": 200}}
+JOB_TRACKED 7491fd27-2c8d-445c-9699-86a157cff95c 431d9f46-6039-4099-b16f-f53f57d99987
+HTTP mean 200 elapsed_ms 3640.416 code None
+{"test": "PROC-03", "description": "Filtro mean", "result": "PASS", "detail": {}}
+JOB_TRACKED d9341592-c3b8-41c5-b2fb-c0ec29c178c0 7a19f001-84b8-4bb1-bc8f-91b1d6f06759
+HTTP sharpen 200 elapsed_ms 4503.188 code None
+{"test": "PROC-04", "description": "Filtro sharpen", "result": "PASS", "detail": {}}
+JOB_TRACKED 1e1ae0ef-cbc6-4a0a-8a79-5af7722ef3eb 431d9f46-6039-4099-b16f-f53f57d99987
+HTTP laplacian 200 elapsed_ms 3200.083 code None
+{"test": "PROC-05", "description": "Filtro laplacian", "result": "PASS", "detail": {}}
+JOB_TRACKED a71e9765-4c5f-459a-b3fa-2b7beb5979a9 7a19f001-84b8-4bb1-bc8f-91b1d6f06759
+HTTP gaussian 200 elapsed_ms 3277.998 code None
+{"test": "PROC-06", "description": "Filtro gaussian", "result": "PASS", "detail": {}}
+JOB_TRACKED 52e270d2-ce95-4b22-8636-7bc522eb8dbe 431d9f46-6039-4099-b16f-f53f57d99987
+HTTP sepia 200 elapsed_ms 3102.791 code None
+{"test": "PROC-07", "description": "Filtro sepia", "result": "PASS", "detail": {}}
+JOB_TRACKED 3d9a469d-33c6-46ad-b19f-45e2aecdc59f 7a19f001-84b8-4bb1-bc8f-91b1d6f06759
+HTTP ups 200 elapsed_ms 2993.345 code None
+{"test": "PROC-08", "description": "Filtro ups", "result": "PASS", "detail": {}}
+{"test": "PROC-09", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 401, "expected": 401, "code": null}}
+{"test": "PROC-10", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 401, "expected": 401, "code": null}}
+JOB_TRACKED 81a2f6a5-2dae-44b3-bac2-4b080a05c1fc 431d9f46-6039-4099-b16f-f53f57d99987
+{"test": "PROC-11", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 422, "expected": 422, "code": "INVALID_FILTER"}}
+{"test": "PROC-12", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 400, "expected": 400, "code": "EMPTY_IMAGE"}}
+JOB_TRACKED b0f70709-b357-4c55-830a-559b6596e3f9 431d9f46-6039-4099-b16f-f53f57d99987
+{"test": "PROC-13", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 415, "expected": 415, "code": "UNSUPPORTED_FORMAT"}}
+JOB_TRACKED 68d449c8-f6a9-4b63-9ae7-c07e01bcb9b9 431d9f46-6039-4099-b16f-f53f57d99987
+{"test": "PROC-14", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 422, "expected": 422, "code": "INVALID_IMAGE"}}
+{"test": "PROC-15", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 400, "expected": 400, "code": "MISSING_FIELD"}}
+JOB_TRACKED ae591302-5827-4d71-bbaf-ff38217efae4 431d9f46-6039-4099-b16f-f53f57d99987
+{"test": "PROC-16", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 422, "expected": 422, "code": "INVALID_OPACITY"}}
+JOB_TRACKED bccf5e1f-b51c-4558-87ff-347b2a328447 431d9f46-6039-4099-b16f-f53f57d99987
+{"test": "PROC-17", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 400, "expected": 400, "code": "INVALID_PARAMETERS"}}
+{"test": "PROC-18", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 400, "expected": 400, "code": "UNKNOWN_FIELD"}}
+{"test": "PROC-19", "description": "Solicitud negativa", "result": "PASS", "detail": {"http": 400, "expected": 400, "code": "DUPLICATE_FIELD"}}
+{"test": "PROC-20", "description": "Metricas CUDA", "result": "PASS", "detail": {"metrics": [{"filter": "mean", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.6767040491104126, "processing_ms": 81.02486200004932, "status": "SUCCESS", "logo_width": null, "logo_height": null, "offset_x": null, "offset_y": null, "opacity": null}, {"filter": "sharpen", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.749951958656311, "processing_ms": 67.08969500004969, "status": "SUCCESS", "logo_width": null, "logo_height": null, "offset_x": null, "offset_y": null, "opacity": null}, {"filter": "laplacian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.634783983230591, "processing_ms": 72.22127199975148, "status": "SUCCESS", "logo_width": null, "logo_height": null, "offset_x": null, "offset_y": null, "opacity": null}, {"filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.7359039783477783, "processing_ms": 82.98576100014543, "status": "SUCCESS", "logo_width": null, "logo_height": null, "offset_x": null, "offset_y": null, "opacity": null}, {"filter": "sepia", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8286720514297485, "processing_ms": 72.94659899980616, "status": "SUCCESS", "logo_width": null, "logo_height": null, "offset_x": null, "offset_y": null, "opacity": null}, {"filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.5734400153160095, "processing_ms": 80.2046320000045, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85}]}}
+DB_FLOAT_ROUNDING job.kernel_ms 1.67670404911041 1.6767040491104126
+DB_FLOAT_ROUNDING job.processing_ms 81.0248620000493 81.02486200004932
+DB_CHECK {"job_id": "7491fd27-2c8d-445c-9699-86a157cff95c", "filter": "mean", "differences": []}
+DB_FLOAT_ROUNDING job.kernel_ms 1.74995195865631 1.749951958656311
+DB_FLOAT_ROUNDING job.processing_ms 67.0896950000497 67.08969500004969
+DB_CHECK {"job_id": "d9341592-c3b8-41c5-b2fb-c0ec29c178c0", "filter": "sharpen", "differences": []}
+DB_FLOAT_ROUNDING job.kernel_ms 2.63478398323059 2.634783983230591
+DB_FLOAT_ROUNDING job.processing_ms 72.2212719997515 72.22127199975148
+DB_CHECK {"job_id": "1e1ae0ef-cbc6-4a0a-8a79-5af7722ef3eb", "filter": "laplacian", "differences": []}
+DB_FLOAT_ROUNDING job.kernel_ms 1.73590397834778 1.7359039783477783
+DB_FLOAT_ROUNDING job.processing_ms 82.9857610001454 82.98576100014543
+DB_CHECK {"job_id": "a71e9765-4c5f-459a-b3fa-2b7beb5979a9", "filter": "gaussian", "differences": []}
+DB_FLOAT_ROUNDING job.kernel_ms 1.82867205142975 1.8286720514297485
+DB_FLOAT_ROUNDING job.processing_ms 72.9465989998062 72.94659899980616
+DB_CHECK {"job_id": "52e270d2-ce95-4b22-8636-7bc522eb8dbe", "filter": "sepia", "differences": []}
+DB_FLOAT_ROUNDING job.kernel_ms 0.57344001531601 0.5734400153160095
+DB_CHECK {"job_id": "3d9a469d-33c6-46ad-b19f-45e2aecdc59f", "filter": "ups", "differences": []}
+{"test": "PROC-21", "description": "Persistencia PostgreSQL", "result": "PASS", "detail": {"checks": [true, true, true, true, true, true]}}
+{"test": "PROC-22", "description": "Integridad Storage y SHA256", "result": "PASS", "detail": {}}
+{"test": "PROC-23", "description": "Aislamiento RLS y Storage", "result": "PASS", "detail": {}}
+JOB_TRACKED 66943f62-e7dc-41ec-af24-2a91bde88709 7a19f001-84b8-4bb1-bc8f-91b1d6f06759
+HTTP gaussian 200 elapsed_ms 2946.952 code None
+DB_FLOAT_ROUNDING job.processing_ms 81.6424089998691 81.64240899986908
+DB_CHECK {"job_id": "66943f62-e7dc-41ec-af24-2a91bde88709", "filter": "gaussian", "differences": []}
+{"test": "PROC-24", "description": "Recuperacion tras entradas invalidas", "result": "PASS", "detail": {"http_response": true, "metrics": true, "database": true, "storage": true}}
+{"test": "PROC-25", "description": "Limpieza y preservacion de registros previos", "result": "PASS", "detail": {}}
+Pruebas esperadas: 25
+Pruebas ejecutadas: 25 
+Pruebas aprobadas: 25 
+Pruebas fallidas: 0 
+Pruebas pendientes: 0 
+Validacion: True

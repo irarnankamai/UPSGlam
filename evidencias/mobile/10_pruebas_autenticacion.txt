@@ -1,0 +1,5 @@
+00:00 +0: loading C:/dev/UPSGlam/mobile-flutter/test/widget_test.dart
+00:00 +0: Muestra inicio de sesión
+00:00 +1: Rechaza formulario vacío
+00:00 +2: Permite cambiar a registro
+00:00 +3: All tests passed!

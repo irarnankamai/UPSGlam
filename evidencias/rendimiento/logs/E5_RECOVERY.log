@@ -1,0 +1,57 @@
+2026-12-04 21:12:40,275 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-04 21:12:40,291 INFO o.a.j.JMeter: Loading user properties from: C:\JMeter\apache-jmeter-5.6.3\bin\user.properties
+2026-12-04 21:12:40,291 INFO o.a.j.JMeter: Loading system properties from: C:\JMeter\apache-jmeter-5.6.3\bin\system.properties
+2026-12-04 21:12:40,292 INFO o.a.j.JMeter: Loading additional properties from: tests/jmeter/data/performance.local.properties
+2026-12-04 21:12:40,292 INFO o.a.j.JMeter: Setting JMeter property: test.scenario=E5_RECOVERY
+2026-12-04 21:12:40,292 INFO o.a.j.JMeter: Setting JMeter property: test.threads=1
+2026-12-04 21:12:40,293 INFO o.a.j.JMeter: Setting JMeter property: test.loops=5
+2026-12-04 21:12:40,294 INFO o.a.j.JMeter: Setting JMeter property: test.rampup=1
+2026-12-04 21:12:40,294 INFO o.a.j.JMeter: Setting JMeter property: jmeterengine.nongui.port=4445
+2026-12-04 21:12:40,294 INFO o.a.j.JMeter: Setting JMeter property: jmeterengine.nongui.maxport=4445
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: java.version=17.0.21.1
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: os.version=10.0
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-04 21:12:40,300 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-04 21:12:40,301 INFO o.a.j.JMeter: Available Processors =24
+2026-12-04 21:12:40,307 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-04 21:12:40,307 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-04 21:12:40,307 INFO o.a.j.JMeter: JMeterHome=C:\JMeter\apache-jmeter-5.6.3
+2026-12-04 21:12:40,307 INFO o.a.j.JMeter: user.dir  =C:\dev\UPSGlam
+2026-12-04 21:12:40,307 INFO o.a.j.JMeter: PWD       =C:\dev\UPSGlam
+2026-12-04 21:12:40,308 INFO o.a.j.JMeter: IP: 172.16.12.196 Name: DESKTOP-NUNHAAB FullName: host.docker.internal
+2026-12-04 21:12:40,319 INFO o.a.j.s.FileServer: Default base='C:\dev\UPSGlam'
+2026-12-04 21:12:40,321 INFO o.a.j.s.FileServer: Set new base='C:\dev\UPSGlam\tests\jmeter\plans'
+2026-12-04 21:12:40,481 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-04 21:12:40,498 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-04 21:12:40,500 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-04 21:12:40,502 INFO o.a.j.s.SaveService: Loading file: tests\jmeter\plans\upsglam-performance.jmx
+2026-12-04 21:12:40,540 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-04 21:12:40,552 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-04 21:12:40,552 INFO o.a.j.s.SampleEvent: List of sample_variables: [scenario, user_alias, user_id, job_id, filter, kernel_ms, processing_ms, process_http_ms, download_http_ms, process_status, download_status, output_sha256, integrity_ok, outcome, error_code]
+2026-12-04 21:12:40,552 INFO o.a.j.s.SampleEvent: List of sample_variables: [scenario, user_alias, user_id, job_id, filter, kernel_ms, processing_ms, process_http_ms, download_http_ms, process_status, download_status, output_sha256, integrity_ok, outcome, error_code]
+2026-12-04 21:12:40,555 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-04 21:12:40,555 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-04 21:12:40,701 INFO o.a.j.JMeter: Running test (1796436760701)
+2026-12-04 21:12:40,709 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : UPSGlam Virtual Users
+2026-12-04 21:12:40,710 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group UPSGlam Virtual Users.
+2026-12-04 21:12:40,710 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-04 21:12:40,710 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-12-04 21:12:40,713 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-04 21:12:40,713 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-04 21:12:40,714 INFO o.a.j.t.JMeterThread: Thread started: UPSGlam Virtual Users 1-1
+2026-12-04 21:12:40,715 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-04 21:12:40,715 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-04 21:12:40,715 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-04 21:12:40,715 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-04 21:13:00,985 INFO o.a.j.r.Summariser: summary +      5 in 00:00:20 =    0.2/s Avg:  3644 Min:  2432 Max:  5205 Err:     0 (0.00%) Active: 1 Started: 1 Finished: 0
+2026-12-04 21:13:05,384 INFO o.a.j.t.JMeterThread: Thread is done: UPSGlam Virtual Users 1-1
+2026-12-04 21:13:05,384 INFO o.a.j.t.JMeterThread: Thread finished: UPSGlam Virtual Users 1-1
+2026-12-04 21:13:05,384 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-04 21:13:05,386 INFO o.a.j.r.Summariser: summary +      1 in 00:00:04 =    0.2/s Avg:  3894 Min:  3894 Max:  3894 Err:     0 (0.00%) Active: 0 Started: 1 Finished: 1
+2026-12-04 21:13:05,387 INFO o.a.j.r.Summariser: summary =      6 in 00:00:25 =    0.2/s Avg:  3685 Min:  2432 Max:  5205 Err:     0 (0.00%)

@@ -1,0 +1,156 @@
+=================================================================
+UPSGlam - Diagnostico Storage y cache HTTP
+=================================================================
+Fecha UTC: 2026-12-03T22:10:01.080558+00:00
+Identidades verificadas: True
+Procesamiento A sin publicar: True
+
+-----------------------------------------------------------------
+{
+  "http_status": 400,
+  "cache_bypass_requested": false,
+  "response_bytes": 88,
+  "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "88",
+    "Cache-Control": null,
+    "Age": null,
+    "CF-Cache-Status": "BYPASS",
+    "X-Cache": null,
+    "ETag": null,
+    "Vary": null,
+    "Date": "Thu, 03 Dec 2026 22:09:51 GMT"
+  },
+  "error_body": "{\"statusCode\":\"404\",\"error\":\"not_found\",\"message\":\"Object not found\",\"code\":\"NoSuchKey\"}",
+  "test": "DIAG-01",
+  "description": "Usuario B - descarga normal",
+  "matches_original_result": false,
+  "validation": "PASS"
+}
+
+-----------------------------------------------------------------
+{
+  "http_status": 400,
+  "cache_bypass_requested": true,
+  "response_bytes": 88,
+  "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "88",
+    "Cache-Control": null,
+    "Age": null,
+    "CF-Cache-Status": "BYPASS",
+    "X-Cache": null,
+    "ETag": null,
+    "Vary": null,
+    "Date": "Thu, 03 Dec 2026 22:09:52 GMT"
+  },
+  "error_body": "{\"statusCode\":\"404\",\"error\":\"not_found\",\"message\":\"Object not found\",\"code\":\"NoSuchKey\"}",
+  "test": "DIAG-02",
+  "description": "Usuario B - evitar cache",
+  "matches_original_result": false,
+  "validation": "PASS"
+}
+
+-----------------------------------------------------------------
+{
+  "http_status": 200,
+  "cache_bypass_requested": false,
+  "response_bytes": 416007,
+  "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+  "headers": {
+    "Content-Type": "image/png",
+    "Content-Length": "416007",
+    "Cache-Control": "private, no-cache",
+    "Age": null,
+    "CF-Cache-Status": "HIT",
+    "X-Cache": null,
+    "ETag": "\"e06d0359af3c5e9ebc9dcc2f10d5055f\"",
+    "Vary": "Authorization, apikey",
+    "Date": "Thu, 03 Dec 2026 22:09:52 GMT"
+  },
+  "test": "DIAG-03",
+  "description": "Usuario A - descarga normal",
+  "matches_original_result": true,
+  "validation": "PASS"
+}
+
+-----------------------------------------------------------------
+{
+  "http_status": 200,
+  "cache_bypass_requested": true,
+  "response_bytes": 416007,
+  "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296",
+  "headers": {
+    "Content-Type": "image/png",
+    "Content-Length": "416007",
+    "Cache-Control": "private, no-cache",
+    "Age": null,
+    "CF-Cache-Status": "HIT",
+    "X-Cache": null,
+    "ETag": "\"e06d0359af3c5e9ebc9dcc2f10d5055f\"",
+    "Vary": "Authorization, apikey",
+    "Date": "Thu, 03 Dec 2026 22:09:53 GMT"
+  },
+  "test": "DIAG-04",
+  "description": "Usuario A - evitar cache",
+  "matches_original_result": true,
+  "validation": "PASS"
+}
+
+-----------------------------------------------------------------
+{
+  "http_status": 400,
+  "cache_bypass_requested": false,
+  "response_bytes": 88,
+  "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "88",
+    "Cache-Control": null,
+    "Age": null,
+    "CF-Cache-Status": "BYPASS",
+    "X-Cache": null,
+    "ETag": null,
+    "Vary": null,
+    "Date": "Thu, 03 Dec 2026 22:09:54 GMT"
+  },
+  "error_body": "{\"statusCode\":\"404\",\"error\":\"not_found\",\"message\":\"Object not found\",\"code\":\"NoSuchKey\"}",
+  "test": "DIAG-05",
+  "description": "Usuario B - nueva descarga normal",
+  "matches_original_result": false,
+  "validation": "PASS"
+}
+
+-----------------------------------------------------------------
+{
+  "http_status": 400,
+  "cache_bypass_requested": true,
+  "response_bytes": 88,
+  "sha256": "9d2505709301f205e4135106c7c92c66a58d85a1009b5b823475c6a047de1a9c",
+  "headers": {
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "88",
+    "Cache-Control": null,
+    "Age": null,
+    "CF-Cache-Status": "BYPASS",
+    "X-Cache": null,
+    "ETag": null,
+    "Vary": null,
+    "Date": "Thu, 03 Dec 2026 22:09:55 GMT"
+  },
+  "error_body": "{\"statusCode\":\"404\",\"error\":\"not_found\",\"message\":\"Object not found\",\"code\":\"NoSuchKey\"}",
+  "test": "DIAG-06",
+  "description": "Usuario B - nueva solicitud sin cache",
+  "matches_original_result": false,
+  "validation": "PASS"
+}
+
+=================================================================
+RESUMEN DEL DIAGNOSTICO
+=================================================================
+Pruebas ejecutadas: 6
+Pruebas aprobadas: 6
+Pruebas fallidas: 0
+Validacion: True

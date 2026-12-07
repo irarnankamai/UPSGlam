@@ -1,0 +1,37 @@
+[√] Flutter (Channel stable, 3.50.1, on Microsoft Windows [Versi¢n 10.0.26200.9711], locale es-EC) [219ms]
+    • Flutter version 3.50.1 on channel stable at C:\dev\flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision ae9b586f34 (2 weeks ago), 2026-11-18 17:01:07 -0800
+    • Engine revision 4d35714800
+    • Dart version 3.14.0
+    • DevTools version 2.61.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-record-use, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[√] Windows Version (Windows 11 or higher, 25H2, 2009) [1.484ms]
+
+[√] Android toolchain - develop for Android devices (Android SDK version 37.0.0) [282ms]
+    • Android SDK at C:\Users\Oficina\AppData\Local\Android\Sdk
+    • Emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+    • Platform android-37.0, build-tools 37.0.0
+    • Java binary at: C:\Program Files\Android\Android Studio\jbr\bin\java
+      This JDK is specified in your Flutter configuration.
+      To change the current JDK, run: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 25.0.4.1+-16960414-b635.79)
+    • All Android licenses accepted.
+
+[X] Chrome - develop for the web (Cannot find Chrome executable at .\Google\Chrome\Application\chrome.exe) [59ms]
+    ! Cannot find Chrome. Try setting CHROME_EXECUTABLE to a Chrome executable.
+
+[√] Visual Studio - develop Windows apps (Visual Studio Community 2022 17.14.18 (October 2025)) [58ms]
+    • Visual Studio at C:\Program Files\Microsoft Visual Studio\2022\Community
+    • Visual Studio Community 2022 version 17.14.36616.10
+    • Windows 10 SDK version 10.0.26100.0
+
+[√] Connected device (2 available) [103ms]
+    • Windows (desktop) • windows • windows-x64    • Microsoft Windows [Versi¢n 10.0.26200.9711]
+    • Edge (web)        • edge    • web-javascript • Microsoft Edge 155.0.4283.62
+
+[√] Network resources [905ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 1 category.

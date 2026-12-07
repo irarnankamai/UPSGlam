@@ -1,0 +1,20 @@
+﻿{
+    "scenario":  "E1_LOW",
+    "started_utc":  "2026-12-05T01:35:29.540Z",
+    "finished_utc":  "2026-12-05T01:36:28.6594401Z",
+    "virtual_users":  1,
+    "loops":  10,
+    "expected_attempts":  10,
+    "actual_attempts":  10,
+    "auth_success":  1,
+    "successful_flows":  10,
+    "controlled_rejections":  0,
+    "unexpected_errors":  0,
+    "rejection_percent":  0,
+    "unique_successful_jobs":  10,
+    "gpu_samples":  29,
+    "docker_samples":  58,
+    "monitoring_ok":  true,
+    "jmeter_exit_code":  0,
+    "valid":  true
+}

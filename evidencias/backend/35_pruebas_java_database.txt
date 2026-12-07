@@ -1,0 +1,266 @@
+=============================================
+UPSGlam - Backend Java
+Variables de entorno cargadas correctamente
+Credenciales protegidas
+Accion: test
+=============================================
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldBase has been called by com.google.inject.internal.aop.HiddenClassDefiner (file:/C:/Maven/apache-maven-3.9.11/lib/guice-5.1.0-classes.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.inject.internal.aop.HiddenClassDefiner
+WARNING: sun.misc.Unsafe::staticFieldBase will be removed in a future release
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< ec.edu.ups:upsglam-backend >---------------------
+[INFO] Building UPSGlam Backend 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ upsglam-backend ---
+[INFO] Deleting C:\dev\UPSGlam\backend-java\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ upsglam-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ upsglam-backend ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 39 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ upsglam-backend ---
+[INFO] skip non existing resourceDirectory C:\dev\UPSGlam\backend-java\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ upsglam-backend ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ upsglam-backend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ec.edu.ups.upsglam.client.SupabaseDatabaseClientTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.531 s -- in ec.edu.ups.upsglam.client.SupabaseDatabaseClientTest
+[INFO] Running ec.edu.ups.upsglam.client.SupabaseStorageClientTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in ec.edu.ups.upsglam.client.SupabaseStorageClientTest
+[INFO] Running ec.edu.ups.upsglam.controller.SystemControllerTest
+11:32:19.206 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 9.0.3.Final
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.551 s -- in ec.edu.ups.upsglam.controller.SystemControllerTest
+[INFO] Running ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+11:32:19.470 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest]: GpuProcessingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:32:19.502 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+11:32:19.521 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest]: GpuProcessingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:32:19.522 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+==========================================
+UPSGlam - Integracion Java CUDA
+Fecha UTC: 2026-12-04T16:32:19.532660700Z
+Imagen: original.jpg
+Bytes originales: 47481
+SHA-256 original: b2954cd7209c7a43ebf7197ad7badcece64d5711b45fcc3072c4236af843ff5c
+==========================================
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-04T11:32:19.689-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : Starting GpuProcessingIntegrationTest using Java 25.0.5.1 with PID 9880 (started by Oficina in C:\dev\UPSGlam\backend-java)
+2026-12-04T11:32:19.690-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T11:32:20.434-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.i.GpuProcessingIntegrationTest   : Started GpuProcessingIntegrationTest in 0.884 seconds (process running for 2.576)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Oficina\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[PASS] Filtro CUDA: ups
+request_id=e927055f-9dac-40fc-a196-4f396c31be92
+user_id=23d69840-086d-4068-9e9a-3a8c658fc374
+filter=ups
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=0.577535987
+processing_ms=77.878526000
+java_elapsed_ms=358.199800000
+output_bytes=466143
+output_sha256=73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a
+reference_sha256=73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a
+identical_hash=true
+different_pixels=0
+validation=PASS
+logo_width=103
+logo_height=31
+offset_x=304
+offset_y=700
+opacity=0.850000
+
+[PASS] Filtro CUDA: laplacian
+request_id=1cabfada-99a7-443c-a3af-3b8983709da4
+user_id=4b0bbbbe-a0e1-407c-8627-d8d271aa77d8
+filter=laplacian
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.101344109
+processing_ms=66.924019000
+java_elapsed_ms=100.579400000
+output_bytes=610247
+output_sha256=b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9
+reference_sha256=b1e054a092bc841589cd1687af71be1ff53c78a6f8afcb2cd7f974023df9b2e9
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: gaussian
+request_id=b4722c95-413b-4e71-9a0a-40e052ed24aa
+user_id=23d69840-086d-4068-9e9a-3a8c658fc374
+filter=gaussian
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=1.761279941
+processing_ms=79.342402000
+java_elapsed_ms=108.996300000
+output_bytes=416007
+output_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+reference_sha256=80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: sharpen
+request_id=0f2fc896-b72d-492b-80e8-d4b4496ad827
+user_id=4b0bbbbe-a0e1-407c-8627-d8d271aa77d8
+filter=sharpen
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.100352049
+processing_ms=62.058534000
+java_elapsed_ms=93.378600000
+output_bytes=643234
+output_sha256=1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507
+reference_sha256=1b03692f058c0c03a3717dca18690f0b04411eeee65c62823df5717c411df507
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: mean
+request_id=cc0f3f57-4c86-4f24-985b-8f57da4c1c3a
+user_id=4b0bbbbe-a0e1-407c-8627-d8d271aa77d8
+filter=mean
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.147903919
+processing_ms=78.659353000
+java_elapsed_ms=104.159900000
+output_bytes=406877
+output_sha256=36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549
+reference_sha256=36443a4b19c1c59f315550c0b2d6974776a1525cb40f5ce679f4ac6b31a2e549
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[PASS] Filtro CUDA: sepia
+request_id=3e27fdec-9424-4375-bf74-6187611adf3f
+user_id=23d69840-086d-4068-9e9a-3a8c658fc374
+filter=sepia
+status=SUCCESS
+width=415
+height=739
+block_x=16
+block_y=16
+block_z=1
+grid_x=26
+grid_y=47
+grid_z=1
+total_threads=312832
+kernel_ms=2.139775991
+processing_ms=70.346146000
+java_elapsed_ms=94.999500000
+output_bytes=434415
+output_sha256=97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa
+reference_sha256=97dc287f04729b06c0084126adc46885da5e4460da62af99534aef6d9fed30aa
+identical_hash=true
+different_pixels=0
+validation=PASS
+
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.401 s -- in ec.edu.ups.upsglam.integration.GpuProcessingIntegrationTest
+[INFO] Running ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+2026-12-04T11:32:21.861-05:00  INFO 9880 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.UpsGlamBackendApplicationTests]: UpsGlamBackendApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T11:32:21.869-05:00  INFO 9880 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+2026-12-04T11:32:21.870-05:00  INFO 9880 --- [upsglam-backend] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.edu.ups.upsglam.UpsGlamBackendApplicationTests]: UpsGlamBackendApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-04T11:32:21.871-05:00  INFO 9880 --- [upsglam-backend] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.edu.ups.upsglam.UpsGlamBackendApplication for test class ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v4.0.10)
+
+2026-12-04T11:32:21.889-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : Starting UpsGlamBackendApplicationTests using Java 25.0.5.1 with PID 9880 (started by Oficina in C:\dev\UPSGlam\backend-java)
+2026-12-04T11:32:21.889-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T11:32:22.227-05:00  INFO 9880 --- [upsglam-backend] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-12-04T11:32:22.262-05:00  INFO 9880 --- [upsglam-backend] [           main] e.e.u.u.UpsGlamBackendApplicationTests   : Started UpsGlamBackendApplicationTests in 0.388 seconds (process running for 4.404)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.406 s -- in ec.edu.ups.upsglam.UpsGlamBackendApplicationTests
+[INFO] Running ec.edu.ups.upsglam.validation.FilterInputValidatorTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in ec.edu.ups.upsglam.validation.FilterInputValidatorTest
+[INFO] Running ec.edu.ups.upsglam.validation.GpuResponseValidatorTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.030 s -- in ec.edu.ups.upsglam.validation.GpuResponseValidatorTest
+[INFO] Running ec.edu.ups.upsglam.validation.ImageInputValidatorTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in ec.edu.ups.upsglam.validation.ImageInputValidatorTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 92, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  8.228 s
+[INFO] Finished at: 2026-12-04T11:32:22-05:00
+[INFO] ------------------------------------------------------------------------

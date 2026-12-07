@@ -1,0 +1,48 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.8.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+{"timestamp": "2026-12-03T17:55:40.900399+00:00", "level": "INFO", "logger": "upsglam", "message": "Starting UPSGlam GPU Service"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+{"timestamp": "2026-12-03T17:55:42.245624+00:00", "level": "INFO", "logger": "upsglam", "message": "CUDA engine initialized", "data": {"gpu": "NVIDIA GeForce RTX 3070", "compute_capability": [8, 6], "cuda_version": [12, 8, 0], "memory_bytes": 8589410304, "filters": ["mean", "sharpen", "laplacian", "gaussian", "sepia", "ups"]}}
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52812 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:43038 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33890 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43414 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T17:57:15.399372+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "11111111-1111-4111-8111-111111111111", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 3.634335994720459, "status": "SUCCESS", "processing_ms": 92.1427749999566, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+INFO:     172.17.0.1:47888 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54796 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51782 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47030 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56334 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T17:59:21.004352+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "33333333-3333-4333-8333-333333333333", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "ups", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 0.5703679919242859, "status": "SUCCESS", "logo_width": 103, "logo_height": 31, "offset_x": 304, "offset_y": 700, "opacity": 0.85, "processing_ms": 84.25794999993741, "output_bytes": 466143, "sha256": "73f936413177ddedafde0ee2682eba2569c7b5a7327dbed7d2c6b46a7d21434a"}}
+INFO:     172.17.0.1:50006 - "POST /api/v1/process HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42966 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59576 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40184 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48512 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-03T18:01:19.719193+00:00", "level": "WARNING", "logger": "upsglam", "message": "Image processing rejected", "data": {"request_id": "44444444-4444-4444-8444-444444444444", "user_id": "22222222-2222-4222-8222-222222222222", "filter": "mean", "status": "REJECTED", "error_code": "UNAUTHORIZED", "http_status": 401}}
+INFO:     172.17.0.1:59868 - "POST /api/v1/process HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:35228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59394 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35818 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33232 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48466 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34736 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59204 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,32 @@
+upsglam-compose-gpu  | 2026-12-05T01:12:54.339177982Z INFO:     127.0.0.1:50220 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:13:24.444485003Z INFO:     127.0.0.1:42008 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:13:54.535270565Z INFO:     127.0.0.1:37896 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:14:24.638622177Z INFO:     127.0.0.1:42144 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:14:54.733839014Z INFO:     127.0.0.1:43006 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:15:24.820424140Z INFO:     127.0.0.1:47802 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:15:54.909107519Z INFO:     127.0.0.1:36422 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:16:25.001444821Z INFO:     127.0.0.1:38066 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:16:55.120872893Z INFO:     127.0.0.1:52126 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:24.615236436Z INFO:     172.18.0.3:48868 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:24.723087860Z {"timestamp": "2026-12-05T01:17:24.722684+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "ca22df56-3373-4198-afda-0d763f3244e5", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.464927911758423, "status": "SUCCESS", "processing_ms": 97.96104799988825, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T01:17:24.730184773Z INFO:     172.18.0.3:48872 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:25.205023075Z INFO:     127.0.0.1:37038 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:17:55.294799486Z INFO:     127.0.0.1:55950 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:18:25.390214173Z INFO:     127.0.0.1:41684 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:18:55.505025559Z INFO:     127.0.0.1:38192 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:19:25.580831194Z INFO:     127.0.0.1:46818 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:19:55.652029839Z INFO:     127.0.0.1:44544 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:20:25.731180788Z INFO:     127.0.0.1:50258 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:20:55.816541091Z INFO:     127.0.0.1:47714 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:22.028722009Z INFO:     172.18.0.3:48282 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:22.119390599Z {"timestamp": "2026-12-05T01:21:22.119063+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "b70b5284-9675-46cf-bd6e-218681707ee6", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 2.029247999191284, "status": "SUCCESS", "processing_ms": 82.47827900049742, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T01:21:22.123569981Z INFO:     172.18.0.3:48298 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:25.901767537Z INFO:     127.0.0.1:42626 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:26.678966822Z INFO:     172.18.0.3:48282 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:26.763503808Z {"timestamp": "2026-12-05T01:21:26.763249+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "db2aaa51-4019-4d55-88b3-238766b941fa", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.8570239543914795, "status": "SUCCESS", "processing_ms": 80.63354800106026, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T01:21:26.767555960Z INFO:     172.18.0.3:48298 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:31.074214556Z INFO:     172.18.0.3:48282 - "GET /api/v1/gpu/info HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:31.159643802Z {"timestamp": "2026-12-05T01:21:31.159381+00:00", "level": "INFO", "logger": "upsglam", "message": "Image processing completed", "data": {"request_id": "bd17f727-7845-4528-aa76-1d873bd70ae0", "user_id": "431d9f46-6039-4099-b16f-f53f57d99987", "filter": "gaussian", "width": 415, "height": 739, "block": [16, 16, 1], "grid": [26, 47, 1], "total_threads": 312832, "kernel_ms": 1.7454400062561035, "status": "SUCCESS", "processing_ms": 81.1561909995362, "output_bytes": 416007, "sha256": "80ff02d6f2d3d09d5cda7ba82d081b53d3b5a62abe6d90b027935a81e24ee296"}}
+upsglam-compose-gpu  | 2026-12-05T01:21:31.163792586Z INFO:     172.18.0.3:48298 - "POST /api/v1/process HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:21:55.982745916Z INFO:     127.0.0.1:33668 - "GET /health HTTP/1.1" 200 OK
+upsglam-compose-gpu  | 2026-12-05T01:22:26.065609837Z INFO:     127.0.0.1:40502 - "GET /health HTTP/1.1" 200 OK

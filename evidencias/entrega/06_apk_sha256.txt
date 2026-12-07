@@ -1,0 +1,3 @@
+SHA256 hash de releases\UPSGlam-v1.0.0.apk:
+e9377a40b1ab8c14dbb5929395310f182985957ccec8bc623b6db7c58803cb88
+CertUtil: -hashfile comando completado correctamente.

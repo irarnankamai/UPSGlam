@@ -1,0 +1,19 @@
+=================================================================
+UPSGlam - Preparacion de datos Storage
+=================================================================
+Fecha UTC: 2026-12-03T21:28:06.144208+00:00
+[PASS] Archivo y metricas: gaussian
+[PASS] Archivo y metricas: ups
+[PASS] Tablas iniciales vacias
+[PASS] Identidades independientes
+[PASS] Usuario A | Filtro: gaussian | Kernel: 0.116800 ms
+[PASS] Usuario B | Filtro: ups | Kernel: 0.022528 ms
+
+=================================================================
+Usuarios preparados: 2
+Imagenes originales: 2
+Procesamientos exitosos: 2
+Archivos almacenados: 4
+Manifiesto: storage_fixture.json
+Validacion: True
+=================================================================

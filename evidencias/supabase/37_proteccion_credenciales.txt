@@ -1,0 +1,3 @@
+.gitignore:2:.env	gpu-service/.env
+backend-java/.gitignore:36:.env	backend-java/.env
+.gitignore:2:.env	supabase/.env

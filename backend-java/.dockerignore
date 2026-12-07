@@ -1,0 +1,21 @@
+
+# Excluir todo por defecto.
+**
+
+# Archivos necesarios para compilar.
+!Dockerfile
+!.dockerignore
+!pom.xml
+!mvnw
+!.mvn/
+!.mvn/**
+!src/
+!src/**
+
+# Excluir credenciales y claves.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks

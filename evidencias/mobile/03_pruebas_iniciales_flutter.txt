@@ -1,0 +1,3 @@
+00:00 +0: loading C:/dev/UPSGlam/mobile-flutter/test/widget_test.dart
+00:00 +0: Counter increments smoke test
+00:00 +1: All tests passed!
